@@ -17,6 +17,6 @@ jobs:
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add index.html data.json
+          git add index.html data.json summaries.json
           git diff --cached --quiet || git commit -m "chore: hourly update $(date -u +%F-%H)"
           git push
