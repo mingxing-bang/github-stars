@@ -1,17 +1,17 @@
 {
- "updated_at": "2026-12-22 19:37（北京时间）",
+ "updated_at": "2026-12-22 20:07（北京时间）",
  "daily": [
   {
    "full_name": "NVIDIA/NOCA",
    "url": "https://github.com/NVIDIA/NOCA",
    "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
    "language": "Python",
-   "stars": 7120,
-   "forks": 676,
+   "stars": 7187,
+   "forks": 680,
    "period_stars": 3282,
    "intro": [
     "定位：NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-    "元数据：主要语言 Python，总星数 7,120，Fork 676。",
+    "元数据：主要语言 Python，总星数 7,187，Fork 680。",
     "为什么火：今日涨星 +3,282，登上 GitHub Trending。"
    ]
   },
@@ -20,12 +20,12 @@
    "url": "https://github.com/google/GNM",
    "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
    "language": "Python",
-   "stars": 7638,
-   "forks": 676,
+   "stars": 7674,
+   "forks": 678,
    "period_stars": 2300,
    "intro": [
     "定位：An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-    "元数据：主要语言 Python，总星数 7,638，Fork 676。",
+    "元数据：主要语言 Python，总星数 7,674，Fork 678。",
     "为什么火：今日涨星 +2,300，登上 GitHub Trending。"
    ]
   },
@@ -34,12 +34,12 @@
    "url": "https://github.com/deepseek-ai/3FS",
    "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
    "language": "C++",
-   "stars": 11889,
-   "forks": 1277,
+   "stars": 11906,
+   "forks": 1278,
    "period_stars": 568,
    "intro": [
     "定位：A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-    "元数据：主要语言 C++，总星数 11,889，Fork 1,277。",
+    "元数据：主要语言 C++，总星数 11,906，Fork 1,278。",
     "为什么火：今日涨星 +568，登上 GitHub Trending。"
    ]
   },
@@ -48,12 +48,12 @@
    "url": "https://github.com/kalil0321/reverse-api-engineer",
    "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
    "language": "Python",
-   "stars": 6926,
-   "forks": 726,
+   "stars": 6967,
+   "forks": 728,
    "period_stars": 341,
    "intro": [
     "定位：Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-    "元数据：主要语言 Python，总星数 6,926，Fork 726。",
+    "元数据：主要语言 Python，总星数 6,967，Fork 728。",
     "为什么火：今日涨星 +341，登上 GitHub Trending。"
    ]
   },
@@ -62,12 +62,12 @@
    "url": "https://github.com/google/skills",
    "description": "Agent Skills for Google products and technologies",
    "language": "Python",
-   "stars": 26526,
-   "forks": 2225,
+   "stars": 26530,
+   "forks": 2226,
    "period_stars": 109,
    "intro": [
     "定位：Agent Skills for Google products and technologies",
-    "元数据：主要语言 Python，总星数 26,526，Fork 2,225。",
+    "元数据：主要语言 Python，总星数 26,530，Fork 2,226。",
     "为什么火：今日涨星 +109，登上 GitHub Trending。"
    ]
   },
@@ -76,12 +76,12 @@
    "url": "https://github.com/sickn33/agentic-awesome-skills",
    "description": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
    "language": "Python",
-   "stars": 53960,
-   "forks": 7749,
+   "stars": 53981,
+   "forks": 7752,
    "period_stars": 826,
    "intro": [
     "定位：3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-    "元数据：主要语言 Python，总星数 53,960，Fork 7,749。",
+    "元数据：主要语言 Python，总星数 53,981，Fork 7,752。",
     "为什么火：今日涨星 +826，登上 GitHub Trending。"
    ]
   },
@@ -90,12 +90,12 @@
    "url": "https://github.com/HKUDS/Vibe-Trading",
    "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
    "language": "Python",
-   "stars": 42074,
-   "forks": 6728,
+   "stars": 42100,
+   "forks": 6730,
    "period_stars": 829,
    "intro": [
     "定位：\"Vibe-Trading: Your Personal Trading Agent\"",
-    "元数据：主要语言 Python，总星数 42,074，Fork 6,728。",
+    "元数据：主要语言 Python，总星数 42,100，Fork 6,730。",
     "为什么火：今日涨星 +829，登上 GitHub Trending。"
    ]
   },
@@ -104,12 +104,12 @@
    "url": "https://github.com/NVIDIA/garak",
    "description": "the LLM vulnerability scanner",
    "language": "Python",
-   "stars": 12231,
+   "stars": 12245,
    "forks": 1855,
    "period_stars": 1024,
    "intro": [
     "定位：the LLM vulnerability scanner",
-    "元数据：主要语言 Python，总星数 12,231，Fork 1,855。",
+    "元数据：主要语言 Python，总星数 12,245，Fork 1,855。",
     "为什么火：今日涨星 +1,024，登上 GitHub Trending。"
    ]
   },
@@ -118,11 +118,11 @@
    "url": "https://github.com/google-research/harness2",
    "description": "",
    "language": "Python",
-   "stars": 31955,
+   "stars": 31970,
    "forks": 3169,
    "period_stars": 941,
    "intro": [
-    "元数据：主要语言 Python，总星数 31,955，Fork 3,169。",
+    "元数据：主要语言 Python，总星数 31,970，Fork 3,169。",
     "为什么火：今日涨星 +941，登上 GitHub Trending。"
    ]
   },
@@ -131,12 +131,12 @@
    "url": "https://github.com/alibaba/open-code-review",
    "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
    "language": "Go",
-   "stars": 59803,
+   "stars": 59818,
    "forks": 4637,
    "period_stars": 55,
    "intro": [
     "定位：Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-    "元数据：主要语言 Go，总星数 59,803，Fork 4,637。",
+    "元数据：主要语言 Go，总星数 59,818，Fork 4,637。",
     "为什么火：今日涨星 +55，登上 GitHub Trending。"
    ]
   },
@@ -145,12 +145,12 @@
    "url": "https://github.com/openhackai/OpenHack",
    "description": "The #1 Open Source Pentest Harness",
    "language": "TypeScript",
-   "stars": 4575,
-   "forks": 717,
+   "stars": 4592,
+   "forks": 716,
    "period_stars": 1088,
    "intro": [
     "定位：The #1 Open Source Pentest Harness",
-    "元数据：主要语言 TypeScript，总星数 4,575，Fork 717。",
+    "元数据：主要语言 TypeScript，总星数 4,592，Fork 716。",
     "为什么火：今日涨星 +1,088，登上 GitHub Trending。"
    ]
   },
@@ -159,12 +159,12 @@
    "url": "https://github.com/MengTo/Skills",
    "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
    "language": "HTML",
-   "stars": 12843,
+   "stars": 12862,
    "forks": 1379,
    "period_stars": 918,
    "intro": [
     "定位：Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
-    "元数据：主要语言 HTML，总星数 12,843，Fork 1,379。",
+    "元数据：主要语言 HTML，总星数 12,862，Fork 1,379。",
     "为什么火：今日涨星 +918，登上 GitHub Trending。"
    ]
   },
@@ -173,12 +173,12 @@
    "url": "https://github.com/1jehuang/jcode",
    "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
    "language": "Rust",
-   "stars": 23607,
-   "forks": 2771,
+   "stars": 23608,
+   "forks": 2770,
    "period_stars": 336,
    "intro": [
     "定位：High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-    "元数据：主要语言 Rust，总星数 23,607，Fork 2,771。",
+    "元数据：主要语言 Rust，总星数 23,608，Fork 2,770。",
     "为什么火：今日涨星 +336，登上 GitHub Trending。"
    ]
   },
@@ -187,12 +187,12 @@
    "url": "https://github.com/twbs/bootstrap",
    "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
    "language": "JavaScript",
-   "stars": 175241,
+   "stars": 175249,
    "forks": 78668,
    "period_stars": 16,
    "intro": [
     "定位：The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
-    "元数据：主要语言 JavaScript，总星数 175,241，Fork 78,668。",
+    "元数据：主要语言 JavaScript，总星数 175,249，Fork 78,668。",
     "为什么火：今日涨星 +16，登上 GitHub Trending。"
    ]
   },
@@ -201,12 +201,12 @@
    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
    "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
    "language": "Python",
-   "stars": 166689,
+   "stars": 166717,
    "forks": 17470,
    "period_stars": 415,
    "intro": [
     "定位：An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-    "元数据：主要语言 Python，总星数 166,689，Fork 17,470。",
+    "元数据：主要语言 Python，总星数 166,717，Fork 17,470。",
     "为什么火：今日涨星 +415，登上 GitHub Trending。"
    ]
   },
@@ -215,12 +215,12 @@
    "url": "https://github.com/fastrepl/anarlog",
    "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
    "language": "Rust",
-   "stars": 12909,
+   "stars": 12920,
    "forks": 990,
    "period_stars": 803,
    "intro": [
     "定位：Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-    "元数据：主要语言 Rust，总星数 12,909，Fork 990。",
+    "元数据：主要语言 Rust，总星数 12,920，Fork 990。",
     "为什么火：今日涨星 +803，登上 GitHub Trending。"
    ]
   },
@@ -229,12 +229,12 @@
    "url": "https://github.com/earendil-works/pi",
    "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
    "language": "TypeScript",
-   "stars": 128271,
+   "stars": 128293,
    "forks": 16691,
    "period_stars": 310,
    "intro": [
     "定位：AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-    "元数据：主要语言 TypeScript，总星数 128,271，Fork 16,691。",
+    "元数据：主要语言 TypeScript，总星数 128,293，Fork 16,691。",
     "为什么火：今日涨星 +310，登上 GitHub Trending。"
    ]
   },
@@ -243,12 +243,12 @@
    "url": "https://github.com/Jakubantalik/transitions.dev",
    "description": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
    "language": "HTML",
-   "stars": 7212,
-   "forks": 349,
+   "stars": 7225,
+   "forks": 350,
    "period_stars": 110,
    "intro": [
     "定位：UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
-    "元数据：主要语言 HTML，总星数 7,212，Fork 349。",
+    "元数据：主要语言 HTML，总星数 7,225，Fork 350。",
     "为什么火：今日涨星 +110，登上 GitHub Trending。"
    ]
   },
@@ -257,12 +257,12 @@
    "url": "https://github.com/vitejs/vite",
    "description": "Next generation frontend tooling. It's fast!",
    "language": "TypeScript",
-   "stars": 84639,
-   "forks": 9465,
+   "stars": 84650,
+   "forks": 9464,
    "period_stars": 32,
    "intro": [
     "定位：Next generation frontend tooling. It's fast!",
-    "元数据：主要语言 TypeScript，总星数 84,639，Fork 9,465。",
+    "元数据：主要语言 TypeScript，总星数 84,650，Fork 9,464。",
     "为什么火：今日涨星 +32，登上 GitHub Trending。"
    ]
   },
@@ -271,12 +271,12 @@
    "url": "https://github.com/Leonxlnx/cinetic",
    "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
    "language": "TypeScript",
-   "stars": 9782,
-   "forks": 612,
+   "stars": 9816,
+   "forks": 613,
    "period_stars": 1932,
    "intro": [
     "定位：Cinematic launch films and motion design from code, directed by your coding agent.",
-    "元数据：主要语言 TypeScript，总星数 9,782，Fork 612。",
+    "元数据：主要语言 TypeScript，总星数 9,816，Fork 613。",
     "为什么火：今日涨星 +1,932，登上 GitHub Trending。"
    ]
   },
@@ -285,12 +285,12 @@
    "url": "https://github.com/hacksider/Deep-Live-Cam",
    "description": "real time face swap and one-click video deepfake with only a single image",
    "language": "Python",
-   "stars": 100300,
-   "forks": 14724,
+   "stars": 100322,
+   "forks": 14726,
    "period_stars": 412,
    "intro": [
     "定位：real time face swap and one-click video deepfake with only a single image",
-    "元数据：主要语言 Python，总星数 100,300，Fork 14,724。",
+    "元数据：主要语言 Python，总星数 100,322，Fork 14,726。",
     "为什么火：今日涨星 +412，登上 GitHub Trending。"
    ]
   }
@@ -301,12 +301,12 @@
    "url": "https://github.com/Leonxlnx/cinetic",
    "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
    "language": "TypeScript",
-   "stars": 9785,
-   "forks": 612,
+   "stars": 9819,
+   "forks": 614,
    "period_stars": 6203,
    "intro": [
     "定位：Cinematic launch films and motion design from code, directed by your coding agent.",
-    "元数据：主要语言 TypeScript，总星数 9,785，Fork 612。",
+    "元数据：主要语言 TypeScript，总星数 9,819，Fork 614。",
     "为什么火：本周涨星 +6,203，登上 GitHub Trending。"
    ]
   },
@@ -315,12 +315,12 @@
    "url": "https://github.com/openai/plugins",
    "description": "OpenAI Plugins",
    "language": "JavaScript",
-   "stars": 12711,
+   "stars": 12719,
    "forks": 1486,
    "period_stars": 3891,
    "intro": [
     "定位：OpenAI Plugins",
-    "元数据：主要语言 JavaScript，总星数 12,711，Fork 1,486。",
+    "元数据：主要语言 JavaScript，总星数 12,719，Fork 1,486。",
     "为什么火：本周涨星 +3,891，登上 GitHub Trending。"
    ]
   },
@@ -329,12 +329,12 @@
    "url": "https://github.com/shanraisshan/claude-code-best-practice",
    "description": "from vibe coding to agentic engineering - practice makes claude perfect",
    "language": "HTML",
-   "stars": 74992,
+   "stars": 75000,
    "forks": 7260,
    "period_stars": 4857,
    "intro": [
     "定位：from vibe coding to agentic engineering - practice makes claude perfect",
-    "元数据：主要语言 HTML，总星数 74,992，Fork 7,260。",
+    "元数据：主要语言 HTML，总星数 75,000，Fork 7,260。",
     "为什么火：本周涨星 +4,857，登上 GitHub Trending。"
    ]
   },
@@ -343,12 +343,12 @@
    "url": "https://github.com/BitterSecurity/Decepticon",
    "description": "Autonomous Hacking Agent for Red Team",
    "language": "Python",
-   "stars": 22248,
-   "forks": 3755,
+   "stars": 22264,
+   "forks": 3758,
    "period_stars": 8514,
    "intro": [
     "定位：Autonomous Hacking Agent for Red Team",
-    "元数据：主要语言 Python，总星数 22,248，Fork 3,755。",
+    "元数据：主要语言 Python，总星数 22,264，Fork 3,758。",
     "为什么火：本周涨星 +8,514，登上 GitHub Trending。"
    ]
   },
@@ -357,12 +357,12 @@
    "url": "https://github.com/deepseek-ai/3FS",
    "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
    "language": "C++",
-   "stars": 11891,
-   "forks": 1277,
+   "stars": 11906,
+   "forks": 1278,
    "period_stars": 830,
    "intro": [
     "定位：A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-    "元数据：主要语言 C++，总星数 11,891，Fork 1,277。",
+    "元数据：主要语言 C++，总星数 11,906，Fork 1,278。",
     "为什么火：本周涨星 +830，登上 GitHub Trending。"
    ]
   },
@@ -371,12 +371,12 @@
    "url": "https://github.com/danieldaeschle/rusty-teams",
    "description": "A fast, native Microsoft Teams chat client.",
    "language": "Rust",
-   "stars": 3693,
-   "forks": 401,
+   "stars": 3697,
+   "forks": 402,
    "period_stars": 2750,
    "intro": [
     "定位：A fast, native Microsoft Teams chat client.",
-    "元数据：主要语言 Rust，总星数 3,693，Fork 401。",
+    "元数据：主要语言 Rust，总星数 3,697，Fork 402。",
     "为什么火：本周涨星 +2,750，登上 GitHub Trending。"
    ]
   },
@@ -385,12 +385,12 @@
    "url": "https://github.com/Ray-lea/Argus",
    "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
    "language": "Rust",
-   "stars": 32157,
+   "stars": 32203,
    "forks": 1069,
    "period_stars": 11237,
    "intro": [
     "定位：现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-    "元数据：主要语言 Rust，总星数 32,157，Fork 1,069。",
+    "元数据：主要语言 Rust，总星数 32,203，Fork 1,069。",
     "为什么火：本周涨星 +11,237，登上 GitHub Trending。"
    ]
   },
@@ -399,12 +399,12 @@
    "url": "https://github.com/google-gemini/gemini-skills",
    "description": "Skills for the Gemini API, SDK and model/agent interactions",
    "language": "Python",
-   "stars": 7689,
+   "stars": 7693,
    "forks": 765,
    "period_stars": 2247,
    "intro": [
     "定位：Skills for the Gemini API, SDK and model/agent interactions",
-    "元数据：主要语言 Python，总星数 7,689，Fork 765。",
+    "元数据：主要语言 Python，总星数 7,693，Fork 765。",
     "为什么火：本周涨星 +2,247，登上 GitHub Trending。"
    ]
   },
@@ -413,12 +413,12 @@
    "url": "https://github.com/twobirdsfly/Hentai-Park",
    "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
    "language": "TypeScript",
-   "stars": 24149,
+   "stars": 24168,
    "forks": 2362,
    "period_stars": 9060,
    "intro": [
     "定位：跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-    "元数据：主要语言 TypeScript，总星数 24,149，Fork 2,362。",
+    "元数据：主要语言 TypeScript，总星数 24,168，Fork 2,362。",
     "为什么火：本周涨星 +9,060，登上 GitHub Trending。"
    ]
   },
@@ -427,12 +427,12 @@
    "url": "https://github.com/fastrepl/anarlog",
    "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
    "language": "Rust",
-   "stars": 12910,
+   "stars": 12920,
    "forks": 990,
    "period_stars": 2079,
    "intro": [
     "定位：Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-    "元数据：主要语言 Rust，总星数 12,910，Fork 990。",
+    "元数据：主要语言 Rust，总星数 12,920，Fork 990。",
     "为什么火：本周涨星 +2,079，登上 GitHub Trending。"
    ]
   },
@@ -441,12 +441,12 @@
    "url": "https://github.com/mattpocock/skills",
    "description": "Skills for Real Engineers. Straight from my .agents directory.",
    "language": "Shell",
-   "stars": 355071,
+   "stars": 355080,
    "forks": 30060,
    "period_stars": 7815,
    "intro": [
     "定位：Skills for Real Engineers. Straight from my .agents directory.",
-    "元数据：主要语言 Shell，总星数 355,071，Fork 30,060。",
+    "元数据：主要语言 Shell，总星数 355,080，Fork 30,060。",
     "为什么火：本周涨星 +7,815，登上 GitHub Trending。"
    ]
   },
@@ -455,12 +455,12 @@
    "url": "https://github.com/commaai/openpilot",
    "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
    "language": "Python",
-   "stars": 66504,
+   "stars": 66505,
    "forks": 11685,
    "period_stars": 2104,
    "intro": [
     "定位：openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-    "元数据：主要语言 Python，总星数 66,504，Fork 11,685。",
+    "元数据：主要语言 Python，总星数 66,505，Fork 11,685。",
     "为什么火：本周涨星 +2,104，登上 GitHub Trending。"
    ]
   },
@@ -469,12 +469,12 @@
    "url": "https://github.com/sickn33/agentic-awesome-skills",
    "description": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
    "language": "Python",
-   "stars": 53963,
-   "forks": 7749,
+   "stars": 53982,
+   "forks": 7752,
    "period_stars": 1921,
    "intro": [
     "定位：3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-    "元数据：主要语言 Python，总星数 53,963，Fork 7,749。",
+    "元数据：主要语言 Python，总星数 53,982，Fork 7,752。",
     "为什么火：本周涨星 +1,921，登上 GitHub Trending。"
    ]
   },
@@ -483,12 +483,12 @@
    "url": "https://github.com/horizon-rust/horizon",
    "description": "Minecraft 26.3 rewritten in Rust.",
    "language": "Rust",
-   "stars": 15663,
+   "stars": 15666,
    "forks": 2626,
    "period_stars": 3261,
    "intro": [
     "定位：Minecraft 26.3 rewritten in Rust.",
-    "元数据：主要语言 Rust，总星数 15,663，Fork 2,626。",
+    "元数据：主要语言 Rust，总星数 15,666，Fork 2,626。",
     "为什么火：本周涨星 +3,261，登上 GitHub Trending。"
    ]
   },
@@ -497,12 +497,12 @@
    "url": "https://github.com/0x4m4/hexstrike-ai",
    "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
    "language": "Python",
-   "stars": 16322,
+   "stars": 16326,
    "forks": 3348,
    "period_stars": 1794,
    "intro": [
     "定位：HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
-    "元数据：主要语言 Python，总星数 16,322，Fork 3,348。",
+    "元数据：主要语言 Python，总星数 16,326，Fork 3,348。",
     "为什么火：本周涨星 +1,794，登上 GitHub Trending。"
    ]
   },
@@ -511,12 +511,12 @@
    "url": "https://github.com/HKUDS/Vibe-Trading",
    "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
    "language": "Python",
-   "stars": 42075,
-   "forks": 6728,
+   "stars": 42100,
+   "forks": 6730,
    "period_stars": 1452,
    "intro": [
     "定位：\"Vibe-Trading: Your Personal Trading Agent\"",
-    "元数据：主要语言 Python，总星数 42,075，Fork 6,728。",
+    "元数据：主要语言 Python，总星数 42,100，Fork 6,730。",
     "为什么火：本周涨星 +1,452，登上 GitHub Trending。"
    ]
   }
@@ -527,12 +527,12 @@
    "url": "https://github.com/BaaRai/ARTEX",
    "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
    "language": "Go",
-   "stars": 49276,
-   "forks": 17747,
+   "stars": 49303,
+   "forks": 17756,
    "period_stars": 34294,
    "intro": [
     "定位：ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-    "元数据：主要语言 Go，总星数 49,276，Fork 17,747。",
+    "元数据：主要语言 Go，总星数 49,303，Fork 17,756。",
     "为什么火：本月涨星 +34,294，登上 GitHub Trending。"
    ]
   },
@@ -541,12 +541,12 @@
    "url": "https://github.com/openai/plugins",
    "description": "OpenAI Plugins",
    "language": "JavaScript",
-   "stars": 12711,
+   "stars": 12719,
    "forks": 1486,
    "period_stars": 4655,
    "intro": [
     "定位：OpenAI Plugins",
-    "元数据：主要语言 JavaScript，总星数 12,711，Fork 1,486。",
+    "元数据：主要语言 JavaScript，总星数 12,719，Fork 1,486。",
     "为什么火：本月涨星 +4,655，登上 GitHub Trending。"
    ]
   },
@@ -555,12 +555,12 @@
    "url": "https://github.com/elementalsouls/Claude-BugHunter",
    "description": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
    "language": "Python",
-   "stars": 40283,
-   "forks": 3507,
+   "stars": 40288,
+   "forks": 3508,
    "period_stars": 25257,
    "intro": [
     "定位：A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-    "元数据：主要语言 Python，总星数 40,283，Fork 3,507。",
+    "元数据：主要语言 Python，总星数 40,288，Fork 3,508。",
     "为什么火：本月涨星 +25,257，登上 GitHub Trending。"
    ]
   },
@@ -569,12 +569,12 @@
    "url": "https://github.com/p-e-w/heretic",
    "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
    "language": "Python",
-   "stars": 49571,
-   "forks": 11165,
+   "stars": 49572,
+   "forks": 11169,
    "period_stars": 7051,
    "intro": [
     "定位：Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-    "元数据：主要语言 Python，总星数 49,571，Fork 11,165。",
+    "元数据：主要语言 Python，总星数 49,572，Fork 11,169。",
     "为什么火：本月涨星 +7,051，登上 GitHub Trending。"
    ]
   },
@@ -583,12 +583,12 @@
    "url": "https://github.com/stablyai/orca",
    "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
    "language": "TypeScript",
-   "stars": 203807,
-   "forks": 13222,
+   "stars": 203861,
+   "forks": 13226,
    "period_stars": 70792,
    "intro": [
     "定位：Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-    "元数据：主要语言 TypeScript，总星数 203,807，Fork 13,222。",
+    "元数据：主要语言 TypeScript，总星数 203,861，Fork 13,226。",
     "为什么火：本月涨星 +70,792，登上 GitHub Trending。"
    ]
   },
@@ -597,12 +597,12 @@
    "url": "https://github.com/mvanhorn/last30days-skill",
    "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
    "language": "Python",
-   "stars": 86639,
+   "stars": 86641,
    "forks": 7715,
    "period_stars": 15040,
    "intro": [
     "定位：The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-    "元数据：主要语言 Python，总星数 86,639，Fork 7,715。",
+    "元数据：主要语言 Python，总星数 86,641，Fork 7,715。",
     "为什么火：本月涨星 +15,040，登上 GitHub Trending。"
    ]
   },
@@ -611,12 +611,12 @@
    "url": "https://github.com/VoltAgent/awesome-design-md",
    "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
    "language": "",
-   "stars": 144087,
+   "stars": 144099,
    "forks": 15480,
    "period_stars": 15657,
    "intro": [
     "定位：A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-    "元数据：总星数 144,087，Fork 15,480。",
+    "元数据：总星数 144,099，Fork 15,480。",
     "为什么火：本月涨星 +15,657，登上 GitHub Trending。"
    ]
   },
@@ -625,12 +625,12 @@
    "url": "https://github.com/pingdotgg/t3code",
    "description": "The best way to control Claude Code, Codex and more from any computer or phone",
    "language": "TypeScript",
-   "stars": 108264,
-   "forks": 17994,
+   "stars": 108286,
+   "forks": 17997,
    "period_stars": 39454,
    "intro": [
     "定位：The best way to control Claude Code, Codex and more from any computer or phone",
-    "元数据：主要语言 TypeScript，总星数 108,264，Fork 17,994。",
+    "元数据：主要语言 TypeScript，总星数 108,286，Fork 17,997。",
     "为什么火：本月涨星 +39,454，登上 GitHub Trending。"
    ]
   },
@@ -639,12 +639,12 @@
    "url": "https://github.com/mksglu/context-mode",
    "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
    "language": "JavaScript",
-   "stars": 43818,
+   "stars": 43828,
    "forks": 2887,
    "period_stars": 9475,
    "intro": [
     "定位：Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-    "元数据：主要语言 JavaScript，总星数 43,818，Fork 2,887。",
+    "元数据：主要语言 JavaScript，总星数 43,828，Fork 2,887。",
     "为什么火：本月涨星 +9,475，登上 GitHub Trending。"
    ]
   },
@@ -653,12 +653,12 @@
    "url": "https://github.com/cursor/plugins",
    "description": "Cursor plugin specification and official plugins",
    "language": "TypeScript",
-   "stars": 27056,
-   "forks": 2950,
+   "stars": 27063,
+   "forks": 2952,
    "period_stars": 9011,
    "intro": [
     "定位：Cursor plugin specification and official plugins",
-    "元数据：主要语言 TypeScript，总星数 27,056，Fork 2,950。",
+    "元数据：主要语言 TypeScript，总星数 27,063，Fork 2,952。",
     "为什么火：本月涨星 +9,011，登上 GitHub Trending。"
    ]
   },
@@ -667,12 +667,12 @@
    "url": "https://github.com/MengTo/Skills",
    "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
    "language": "HTML",
-   "stars": 12844,
+   "stars": 12863,
    "forks": 1379,
    "period_stars": 4143,
    "intro": [
     "定位：Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
-    "元数据：主要语言 HTML，总星数 12,844，Fork 1,379。",
+    "元数据：主要语言 HTML，总星数 12,863，Fork 1,379。",
     "为什么火：本月涨星 +4,143，登上 GitHub Trending。"
    ]
   },
@@ -681,12 +681,12 @@
    "url": "https://github.com/HKUDS/CLI-Anything",
    "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
    "language": "Python",
-   "stars": 75277,
-   "forks": 6798,
+   "stars": 75280,
+   "forks": 6799,
    "period_stars": 13616,
    "intro": [
     "定位：\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-    "元数据：主要语言 Python，总星数 75,277，Fork 6,798。",
+    "元数据：主要语言 Python，总星数 75,280，Fork 6,799。",
     "为什么火：本月涨星 +13,616，登上 GitHub Trending。"
    ]
   },
@@ -695,12 +695,12 @@
    "url": "https://github.com/google-labs-code/stitch-skills",
    "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
    "language": "TypeScript",
-   "stars": 18698,
+   "stars": 18699,
    "forks": 1658,
    "period_stars": 7539,
    "intro": [
     "定位：A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-    "元数据：主要语言 TypeScript，总星数 18,698，Fork 1,658。",
+    "元数据：主要语言 TypeScript，总星数 18,699，Fork 1,658。",
     "为什么火：本月涨星 +7,539，登上 GitHub Trending。"
    ]
   },
@@ -709,12 +709,12 @@
    "url": "https://github.com/lemomo-ai/lemo-opuscar",
    "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
    "language": "JavaScript",
-   "stars": 31881,
-   "forks": 4261,
+   "stars": 31892,
+   "forks": 4262,
    "period_stars": 12331,
    "intro": [
     "定位：A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
-    "元数据：主要语言 JavaScript，总星数 31,881，Fork 4,261。",
+    "元数据：主要语言 JavaScript，总星数 31,892，Fork 4,262。",
     "为什么火：本月涨星 +12,331，登上 GitHub Trending。"
    ]
   },
@@ -723,12 +723,12 @@
    "url": "https://github.com/anthropics/skills",
    "description": "Public repository for Agent Skills",
    "language": "Python",
-   "stars": 210738,
+   "stars": 210740,
    "forks": 24602,
    "period_stars": 12731,
    "intro": [
     "定位：Public repository for Agent Skills",
-    "元数据：主要语言 Python，总星数 210,738，Fork 24,602。",
+    "元数据：主要语言 Python，总星数 210,740，Fork 24,602。",
     "为什么火：本月涨星 +12,731，登上 GitHub Trending。"
    ]
   },
@@ -737,12 +737,12 @@
    "url": "https://github.com/obra/superpowers",
    "description": "An agentic skills framework & software development methodology that works.",
    "language": "Shell",
-   "stars": 342094,
-   "forks": 30315,
+   "stars": 342110,
+   "forks": 30316,
    "period_stars": 21084,
    "intro": [
     "定位：An agentic skills framework & software development methodology that works.",
-    "元数据：主要语言 Shell，总星数 342,094，Fork 30,315。",
+    "元数据：主要语言 Shell，总星数 342,110，Fork 30,316。",
     "为什么火：本月涨星 +21,084，登上 GitHub Trending。"
    ]
   },
@@ -751,12 +751,12 @@
    "url": "https://github.com/heygen-com/hyperframes",
    "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
    "language": "TypeScript",
-   "stars": 111817,
-   "forks": 10501,
+   "stars": 111831,
+   "forks": 10504,
    "period_stars": 24240,
    "intro": [
     "定位：Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
-    "元数据：主要语言 TypeScript，总星数 111,817，Fork 10,501。",
+    "元数据：主要语言 TypeScript，总星数 111,831，Fork 10,504。",
     "为什么火：本月涨星 +24,240，登上 GitHub Trending。"
    ]
   }
@@ -767,13 +767,13 @@
    "url": "https://github.com/mattpocock/skills",
    "description": "Skills for Real Engineers. Straight from my .agents directory.",
    "language": "Shell",
-   "stars": 355071,
+   "stars": 355081,
    "forks": 30060,
    "period_stars": 7815,
    "install": "codex plugin marketplace add mattpocock/skills",
    "intro": [
     "定位：Skills for Real Engineers. Straight from my .agents directory.",
-    "元数据：主要语言 Shell，总星数 355,071，Fork 30,060。",
+    "元数据：主要语言 Shell，总星数 355,081，Fork 30,060。",
     "为什么火：近期涨星 +7,815，登上 GitHub Trending。"
    ]
   },
@@ -782,13 +782,13 @@
    "url": "https://github.com/obra/superpowers",
    "description": "An agentic skills framework & software development methodology that works.",
    "language": "Shell",
-   "stars": 342094,
-   "forks": 30315,
+   "stars": 342110,
+   "forks": 30316,
    "period_stars": 21084,
    "install": "/plugin install superpowers@claude-plugins-official",
    "intro": [
     "定位：An agentic skills framework & software development methodology that works.",
-    "元数据：主要语言 Shell，总星数 342,094，Fork 30,315。",
+    "元数据：主要语言 Shell，总星数 342,110，Fork 30,316。",
     "为什么火：近期涨星 +21,084，登上 GitHub Trending。"
    ]
   },
@@ -797,13 +797,13 @@
    "url": "https://github.com/affaan-m/ECC",
    "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
    "language": "JavaScript",
-   "stars": 326579,
-   "forks": 47678,
+   "stars": 326586,
+   "forks": 47679,
    "period_stars": 0,
    "install": "/plugin marketplace add https://github.com/affaan-m/ECC\n/plugin install ecc@ecc",
    "intro": [
     "定位：The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-    "元数据：主要语言 JavaScript，总星数 326,579，Fork 47,678。"
+    "元数据：主要语言 JavaScript，总星数 326,586，Fork 47,679。"
    ]
   },
   {
@@ -811,13 +811,13 @@
    "url": "https://github.com/multica-ai/andrej-karpathy-skills",
    "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
    "language": "",
-   "stars": 242575,
-   "forks": 24153,
+   "stars": 242582,
+   "forks": 24154,
    "period_stars": 0,
    "install": "/plugin marketplace add forrestchang/andrej-karpathy-skills",
    "intro": [
     "定位：A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
-    "元数据：总星数 242,575，Fork 24,153。"
+    "元数据：总星数 242,582，Fork 24,154。"
    ]
   },
   {
@@ -825,13 +825,13 @@
    "url": "https://github.com/anthropics/skills",
    "description": "Public repository for Agent Skills",
    "language": "Python",
-   "stars": 210738,
+   "stars": 210740,
    "forks": 24602,
    "period_stars": 12731,
    "install": "/plugin marketplace add anthropics/skills",
    "intro": [
     "定位：Public repository for Agent Skills",
-    "元数据：主要语言 Python，总星数 210,738，Fork 24,602。",
+    "元数据：主要语言 Python，总星数 210,740，Fork 24,602。",
     "为什么火：近期涨星 +12,731，登上 GitHub Trending。"
    ]
   },
@@ -840,13 +840,13 @@
    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
    "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
    "language": "Python",
-   "stars": 166689,
+   "stars": 166717,
    "forks": 17470,
    "period_stars": 415,
    "install": "/plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill\n/plugin install ui-ux-pro-max@ui-ux-pro-max-skill",
    "intro": [
     "定位：An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-    "元数据：主要语言 Python，总星数 166,689，Fork 17,470。",
+    "元数据：主要语言 Python，总星数 166,717，Fork 17,470。",
     "为什么火：近期涨星 +415，登上 GitHub Trending。"
    ]
   },
@@ -855,13 +855,13 @@
    "url": "https://github.com/Graphify-Labs/graphify",
    "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
    "language": "Python",
-   "stars": 163775,
-   "forks": 15842,
+   "stars": 163780,
+   "forks": 15843,
    "period_stars": 0,
    "install": "pip install graphifyy       # may need PATH setup, see Troubleshooting below",
    "intro": [
     "定位：Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-    "元数据：主要语言 Python，总星数 163,775，Fork 15,842。"
+    "元数据：主要语言 Python，总星数 163,780，Fork 15,843。"
    ]
   },
   {
@@ -869,13 +869,13 @@
    "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
    "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
    "language": "Python",
-   "stars": 148865,
-   "forks": 21976,
+   "stars": 148867,
+   "forks": 21978,
    "period_stars": 0,
    "install": "npx skills add https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/agent_skills/project-graveyard",
    "intro": [
     "定位：100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-    "元数据：主要语言 Python，总星数 148,865，Fork 21,976。"
+    "元数据：主要语言 Python，总星数 148,867，Fork 21,978。"
    ]
   },
   {
@@ -883,13 +883,13 @@
    "url": "https://github.com/Leonxlnx/taste-skill",
    "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
    "language": "JavaScript",
-   "stars": 132255,
-   "forks": 9006,
+   "stars": 132262,
+   "forks": 9008,
    "period_stars": 0,
    "install": "npx skills add Leonxlnx/taste-skill --skill design-taste-frontend",
    "intro": [
     "定位：Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
-    "元数据：主要语言 JavaScript，总星数 132,255，Fork 9,006。"
+    "元数据：主要语言 JavaScript，总星数 132,262，Fork 9,008。"
    ]
   },
   {
@@ -897,13 +897,13 @@
    "url": "https://github.com/JuliusBrussee/caveman",
    "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
    "language": "Go",
-   "stars": 128171,
+   "stars": 128175,
    "forks": 7520,
    "period_stars": 0,
    "install": "npx skills add JuliusBrussee/caveman -g",
    "intro": [
     "定位：why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
-    "元数据：主要语言 Go，总星数 128,171，Fork 7,520。"
+    "元数据：主要语言 Go，总星数 128,175，Fork 7,520。"
    ]
   },
   {
@@ -911,13 +911,13 @@
    "url": "https://github.com/addyosmani/agent-skills",
    "description": "Production-grade engineering skills for AI coding agents.",
    "language": "JavaScript",
-   "stars": 126183,
+   "stars": 126185,
    "forks": 13122,
    "period_stars": 0,
    "install": "npx skills add addyosmani/agent-skills            # install all 26 skills\nnpx skills add addyosmani/agent-skills --list     # browse before installing",
    "intro": [
     "定位：Production-grade engineering skills for AI coding agents.",
-    "元数据：主要语言 JavaScript，总星数 126,183，Fork 13,122。"
+    "元数据：主要语言 JavaScript，总星数 126,185，Fork 13,122。"
    ]
   },
   {
@@ -925,13 +925,13 @@
    "url": "https://github.com/tt-a1i/archify",
    "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
    "language": "JavaScript",
-   "stars": 113173,
-   "forks": 7786,
+   "stars": 113190,
+   "forks": 7788,
    "period_stars": 0,
    "install": "",
    "intro": [
     "定位：Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-    "元数据：主要语言 JavaScript，总星数 113,173，Fork 7,786。"
+    "元数据：主要语言 JavaScript，总星数 113,190，Fork 7,788。"
    ]
   },
   {
@@ -939,13 +939,13 @@
    "url": "https://github.com/cloudflare/security-audit-skill",
    "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
    "language": "JavaScript",
-   "stars": 89518,
+   "stars": 89526,
    "forks": 6174,
    "period_stars": 0,
    "install": "git clone https://github.com/cloudflare/security-audit-skill.git ~/src/security-audit-skill",
    "intro": [
     "定位：A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-    "元数据：主要语言 JavaScript，总星数 89,518，Fork 6,174。"
+    "元数据：主要语言 JavaScript，总星数 89,526，Fork 6,174。"
    ]
   },
   {
@@ -953,13 +953,13 @@
    "url": "https://github.com/mvanhorn/last30days-skill",
    "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
    "language": "Python",
-   "stars": 86639,
+   "stars": 86641,
    "forks": 7715,
    "period_stars": 15040,
    "install": "/plugin marketplace add mvanhorn/last30days-skill\n/plugin install last30days",
    "intro": [
     "定位：The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-    "元数据：主要语言 Python，总星数 86,639，Fork 7,715。",
+    "元数据：主要语言 Python，总星数 86,641，Fork 7,715。",
     "为什么火：近期涨星 +15,040，登上 GitHub Trending。"
    ]
   },
@@ -968,13 +968,13 @@
    "url": "https://github.com/blader/humanizer",
    "description": "Agent skill that removes signs of AI-generated writing from text",
    "language": "Python",
-   "stars": 83420,
-   "forks": 6656,
+   "stars": 83425,
+   "forks": 6657,
    "period_stars": 0,
    "install": "npx skills add blader/humanizer",
    "intro": [
     "定位：Agent skill that removes signs of AI-generated writing from text",
-    "元数据：主要语言 Python，总星数 83,420，Fork 6,656。"
+    "元数据：主要语言 Python，总星数 83,425，Fork 6,657。"
    ]
   },
   {
@@ -982,13 +982,13 @@
    "url": "https://github.com/Nutlope/hallmark",
    "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
    "language": "CSS",
-   "stars": 71995,
-   "forks": 4180,
+   "stars": 71999,
+   "forks": 4181,
    "period_stars": 0,
    "install": "npx skills add nutlope/hallmark -g",
    "intro": [
     "定位：Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
-    "元数据：主要语言 CSS，总星数 71,995，Fork 4,180。"
+    "元数据：主要语言 CSS，总星数 71,999，Fork 4,181。"
    ]
   },
   {
@@ -996,13 +996,13 @@
    "url": "https://github.com/coreyhaines31/marketingskills",
    "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
    "language": "JavaScript",
-   "stars": 67723,
-   "forks": 10159,
+   "stars": 67729,
+   "forks": 10160,
    "period_stars": 0,
    "install": "npx skills add coreyhaines31/marketingskills --all\nnpx skills add coreyhaines31/marketingskills\nnpx skills add coreyhaines31/marketingskills --skill cro copywriting",
    "intro": [
     "定位：Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
-    "元数据：主要语言 JavaScript，总星数 67,723，Fork 10,159。"
+    "元数据：主要语言 JavaScript，总星数 67,729，Fork 10,160。"
    ]
   },
   {
@@ -1010,13 +1010,13 @@
    "url": "https://github.com/ayghri/i-have-adhd",
    "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
    "language": "Python",
-   "stars": 67403,
+   "stars": 67406,
    "forks": 3978,
    "period_stars": 0,
    "install": "Install the i-have-adhd skill/plugin from https://github.com/ayghri/i-have-adhd, refer to the repo's AGENTS.md for instructions.",
    "intro": [
     "定位：A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
-    "元数据：主要语言 Python，总星数 67,403，Fork 3,978。"
+    "元数据：主要语言 Python，总星数 67,406，Fork 3,978。"
    ]
   },
   {
@@ -1038,13 +1038,13 @@
    "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
    "description": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.",
    "language": "Python",
-   "stars": 61336,
-   "forks": 5340,
+   "stars": 61338,
+   "forks": 5341,
    "period_stars": 0,
    "install": "npx skills add K-Dense-AI/scientific-agent-skills",
    "intro": [
     "定位：Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.",
-    "元数据：主要语言 Python，总星数 61,336，Fork 5,340。"
+    "元数据：主要语言 Python，总星数 61,338，Fork 5,341。"
    ]
   },
   {
@@ -1052,13 +1052,13 @@
    "url": "https://github.com/hesreallyhim/awesome-claude-code",
    "description": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top notch developer tooling, and also we have plugins",
    "language": "Python",
-   "stars": 60521,
+   "stars": 60523,
    "forks": 5113,
    "period_stars": 0,
    "install": "",
    "intro": [
     "定位：A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top notch developer tooling, and also we have plugins",
-    "元数据：主要语言 Python，总星数 60,521，Fork 5,113。"
+    "元数据：主要语言 Python，总星数 60,523，Fork 5,113。"
    ]
   },
   {
@@ -1066,13 +1066,13 @@
    "url": "https://github.com/obsidianmd/obsidian-skills",
    "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
    "language": "Shell",
-   "stars": 59586,
-   "forks": 4132,
+   "stars": 59588,
+   "forks": 4133,
    "period_stars": 0,
    "install": "claude plugin marketplace add obsidianmd/obsidian-skills",
    "intro": [
     "定位：Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
-    "元数据：主要语言 Shell，总星数 59,586，Fork 4,132。"
+    "元数据：主要语言 Shell，总星数 59,588，Fork 4,133。"
    ]
   },
   {
@@ -1080,13 +1080,13 @@
    "url": "https://github.com/sickn33/agentic-awesome-skills",
    "description": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
    "language": "Python",
-   "stars": 53963,
-   "forks": 7749,
+   "stars": 53982,
+   "forks": 7752,
    "period_stars": 1921,
    "install": "",
    "intro": [
     "定位：3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-    "元数据：主要语言 Python，总星数 53,963，Fork 7,749。",
+    "元数据：主要语言 Python，总星数 53,982，Fork 7,752。",
     "为什么火：近期涨星 +1,921，登上 GitHub Trending。"
    ]
   },
