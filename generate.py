@@ -125,11 +125,48 @@ def extract_install(full_name):
     return "\n".join(cmds[:3])
 
 
+def load_summaries():
+    path = os.path.join(BASE, "summaries.json")
+    if os.path.exists(path):
+        try:
+            with open(path, encoding="utf-8") as f:
+                return json.load(f)
+        except Exception:
+            return {}
+    return {}
+
+
+def translate_zh(text):
+    """免费翻译兜底（新仓库无中文缓存时用），失败返回空串。"""
+    if not text or re.search(r"[一-鿿]", text):
+        return text
+    q = urllib.request.quote(text[:450])
+    urls = [
+        f"https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=zh-CN&dt=t&q={q}",
+        f"https://api.mymemory.translated.net/get?q={q}&langpair=en|zh-CN",
+    ]
+    for url in urls:
+        try:
+            data = json.loads(fetch(url, {"User-Agent": "Mozilla/5.0"}, timeout=15))
+            if isinstance(data, list):
+                out = "".join(s[0] for s in data[0] if s and s[0])
+            else:
+                out = (data.get("responseData") or {}).get("translatedText", "")
+            if out and re.search(r"[一-鿿]", out):
+                return out.strip()
+        except Exception as e:
+            print(f"[warn] translate failed: {e}", file=sys.stderr)
+    return ""
+
+
 def intro(r, board_label):
-    """无 LLM 时的结构化简介，只用真实元数据，不编造。"""
+    """中文详细介绍：优先用 AI 写的缓存，没有则用中文描述+真实元数据拼。"""
+    if r.get("intro_zh"):
+        return r["intro_zh"]
     parts = []
-    if r["description"]:
-        parts.append(f"定位：{r['description']}")
+    desc = r.get("zh_desc") or r["description"]
+    if desc:
+        parts.append(f"是什么：{desc}")
     meta = []
     if r["language"]:
         meta.append(f"主要语言 {r['language']}")
@@ -150,44 +187,54 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 <title>GitHub 明星榜 · 日/周/月榜与热门 Skill</title>
 <meta name="description" content="每天自动更新的 GitHub Trending 明星榜：日榜、周榜、月榜、热门 Skill，中文简介与安装方式。">
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#0d1117;color:#e6edf3}
-header{padding:24px 16px 8px;max-width:880px;margin:auto}
-h1{margin:0;font-size:26px}.sub{color:#8b949e;font-size:13px;margin-top:6px}
-.tabs{display:flex;gap:8px;flex-wrap:wrap;max-width:880px;margin:14px auto;padding:0 16px}
-.tab{border:1px solid #30363d;background:#161b22;color:#e6edf3;border-radius:999px;padding:8px 18px;cursor:pointer;font-size:15px}
-.tab.on{background:#d29922;color:#111;border-color:#d29922;font-weight:700}
-.bar{display:flex;gap:8px;flex-wrap:wrap;max-width:880px;margin:0 auto 12px;padding:0 16px}
-.bar input,.bar select{background:#161b22;border:1px solid #30363d;color:#e6edf3;border-radius:8px;padding:8px 10px;font-size:14px}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#0a0e14;color:#f2ead9}
+header{padding:28px 16px 4px;max-width:880px;margin:auto}
+.kicker{color:#c9bfa5;font-size:14px}
+h1{margin:6px 0;font-size:40px;letter-spacing:1px}.sub{color:#9a917e;font-size:14px;margin-top:6px;line-height:1.6}
+.sub b{color:#2fd68f}
+.tabs{display:flex;background:#141a24;border:1px solid #232c3a;border-radius:999px;padding:4px;max-width:848px;margin:18px auto 12px;width:calc(100% - 32px)}
+.tab{flex:1;border:none;background:transparent;color:#9a917e;border-radius:999px;padding:11px 4px;cursor:pointer;font-size:16px;white-space:nowrap}
+.tab.on{background:#f5c542;color:#111;font-weight:700}
+.bar{max-width:880px;margin:0 auto 10px;padding:0 16px}
+.bar input{width:100%;background:#141a24;border:1px solid #232c3a;color:#f2ead9;border-radius:14px;padding:13px 16px;font-size:15px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;max-width:880px;margin:0 auto 14px;padding:0 16px}
+.chip{border:1px solid #2a3446;background:#141a24;color:#c9bfa5;border-radius:999px;padding:7px 16px;cursor:pointer;font-size:14px}
+.chip.on{background:#f5c542;color:#111;border-color:#f5c542;font-weight:700}
 main{max-width:880px;margin:auto;padding:0 16px 40px}
-.card{background:#161b22;border:1px solid #30363d;border-radius:12px;padding:14px 16px;margin-bottom:12px}
-.row{display:flex;gap:12px;align-items:flex-start}
-.rank{font-size:22px;font-weight:700;color:#8b949e;min-width:36px}
-.name{font-size:17px;font-weight:600;word-break:break-all}
-.name a{color:#e6edf3;text-decoration:none}.name a:hover{color:#58a6ff}
-.desc{color:#c9d1d9;font-size:14px;margin:6px 0;line-height:1.55}
-.meta{color:#8b949e;font-size:13px;display:flex;gap:14px;flex-wrap:wrap}
-.plus{margin-left:auto;text-align:right;color:#3fb950;font-weight:700;font-size:18px;white-space:nowrap}
-.plus small{display:block;color:#8b949e;font-weight:400;font-size:12px}
-.gh{display:inline-block;margin-top:8px;border:1px solid #30363d;border-radius:999px;padding:4px 14px;color:#e6edf3;text-decoration:none;font-size:13px}
-.detail{display:none;margin-top:10px;border-top:1px solid #30363d;padding-top:10px;font-size:14px;line-height:1.7;color:#c9d1d9}
-.toggle{color:#d29922;cursor:pointer;font-size:13px;background:none;border:none;padding:0;margin-left:10px}
-pre{background:#0d1117;border:1px solid #30363d;border-radius:8px;padding:10px;overflow-x:auto;font-size:13px;white-space:pre-wrap;word-break:break-all}
-.copy{border:1px solid #30363d;background:#21262d;color:#e6edf3;border-radius:6px;padding:3px 10px;cursor:pointer;font-size:12px}
-.sponsor{border:1px dashed #30363d;border-radius:12px;padding:18px;text-align:center;color:#8b949e;margin:16px 0;font-size:14px}
-footer{max-width:880px;margin:auto;padding:0 16px 40px;color:#8b949e;font-size:13px;line-height:1.8}
-footer input{background:#161b22;border:1px solid #30363d;color:#e6edf3;border-radius:8px;padding:8px 10px}
+.card{background:#10151f;border:1px solid #232c3a;border-radius:18px;padding:18px;margin-bottom:14px}
+.card.top{border-color:#8a6d1f}
+.row{display:flex;gap:16px;align-items:flex-start}
+.rank{font-size:44px;font-weight:700;color:#f5c542;font-family:Georgia,serif;line-height:1;min-width:44px;text-align:center}
+.name{font-size:19px;font-weight:600;word-break:break-all}
+.name a{color:#f2ead9;text-decoration:none}.name a:hover{color:#f5c542}
+.desc{color:#c9bfa5;font-size:16px;margin:8px 0;line-height:1.6}
+.meta{color:#9a917e;font-size:14px;display:flex;gap:16px;flex-wrap:wrap;align-items:center}
+.plus{margin-left:auto;text-align:right;color:#2fd68f;font-weight:700;font-size:26px;white-space:nowrap}
+.plus small{display:block;color:#9a917e;font-weight:400;font-size:13px;margin-top:2px}
+.gh{display:inline-block;margin-top:10px;border:1px solid #2a3446;border-radius:999px;padding:6px 16px;color:#f2ead9;text-decoration:none;font-size:14px}
+.detail{display:none;margin-top:12px;border-top:1px solid #232c3a;padding-top:10px;font-size:15px;line-height:1.75;color:#ddd3ba}
+.toggle{color:#f5c542;cursor:pointer;font-size:14px;background:none;border:none;padding:0}
+.bar-track{height:5px;background:#1c2432;border-radius:99px;margin-top:14px;overflow:hidden}
+.bar-fill{height:100%;background:#2fd68f;border-radius:99px}
+pre{background:#0a0e14;border:1px solid #232c3a;border-radius:8px;padding:10px;overflow-x:auto;font-size:13px;white-space:pre-wrap;word-break:break-all}
+.copy{border:1px solid #2a3446;background:#1c2432;color:#f2ead9;border-radius:6px;padding:4px 12px;cursor:pointer;font-size:13px}
+.sponsor{border:1px dashed #2a3446;border-radius:14px;padding:16px;text-align:center;color:#9a917e;margin:0 0 14px;font-size:14px}
+footer{max-width:880px;margin:auto;padding:0 16px 40px;color:#9a917e;font-size:13px;line-height:1.8}
+footer input{background:#141a24;border:1px solid #232c3a;color:#f2ead9;border-radius:8px;padding:8px 10px}
 </style>
 </head>
 <body>
 <header>
-<h1>⭐ GitHub 明星榜</h1>
-<div class="sub">数据来源 GitHub Trending · 更新于 __UPDATED__ · 每天自动刷新</div>
+<div class="kicker">⭐ GitHub Trending · 涨星排行榜</div>
+<h1>今日谁最火</h1>
+<div class="sub">更新于 __UPDATED__ · 每小时自动刷新</div>
+<div class="sub" id="summary"></div>
 </header>
 <nav class="tabs" id="tabs"></nav>
 <div class="bar">
-<input id="q" type="search" placeholder="搜索仓库…" style="flex:1;min-width:160px">
-<select id="lang"><option value="">全部语言</option></select>
+<input id="q" type="search" placeholder="🔍 搜仓库名、关键词、语言…">
 </div>
+<div class="chips" id="langs"></div>
 <main>
 <div class="sponsor">赞助位招租 · 面向开发者的产品想出现在这里？联系站长</div>
 <div id="list"></div>
@@ -199,7 +246,7 @@ footer input{background:#161b22;border:1px solid #30363d;color:#e6edf3;border-ra
 <script>
 const DATA = __DATA__;
 const BOARDS = [["daily","日榜","今日涨星"],["weekly","周榜","本周涨星"],["monthly","月榜","本月涨星"],["skills","热门 Skill","总星数"]];
-let board = "daily";
+let board = "daily", lang = "";
 const tabs = document.getElementById("tabs"), list = document.getElementById("list");
 BOARDS.forEach(([k,label])=>{
   const b=document.createElement("button");b.className="tab"+(k===board?" on":"");b.textContent=label;
@@ -207,22 +254,27 @@ BOARDS.forEach(([k,label])=>{
   tabs.appendChild(b);
 });
 function fillLangs(){
-  const sel=document.getElementById("lang");const cur=sel.value;
-  const langs=[...new Set(DATA[board].map(r=>r.language).filter(Boolean))].sort();
-  sel.innerHTML='<option value="">全部语言</option>'+langs.map(l=>`<option>${l}</option>`).join("");
-  sel.value=langs.includes(cur)?cur:"";
+  const counts={};DATA[board].forEach(r=>{if(r.language)counts[r.language]=(counts[r.language]||0)+1;});
+  const langs=Object.entries(counts).sort((a,b)=>b[1]-a[1]);
+  if(lang&&!counts[lang])lang="";
+  document.getElementById("langs").innerHTML=
+    `<button class="chip${!lang?" on":""}" onclick="lang='';fillLangs();render()">全部</button>`+
+    langs.map(([l,c])=>`<button class="chip${lang===l?" on":""}" onclick="lang='${l}';fillLangs();render()">${l} ${c}</button>`).join("");
 }
 function esc(s){return (s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));}
 function render(){
-  const q=document.getElementById("q").value.toLowerCase(), lang=document.getElementById("lang").value;
+  const q=document.getElementById("q").value.toLowerCase();
   const label=BOARDS.find(b=>b[0]===board)[2];
-  const items=DATA[board].filter(r=>(!lang||r.language===lang)&&(!q||(r.full_name+" "+r.description).toLowerCase().includes(q)));
+  const items=DATA[board].filter(r=>(!lang||r.language===lang)&&(!q||(r.full_name+" "+r.description+" "+(r.zh_desc||"")).toLowerCase().includes(q)));
+  const total=DATA[board].reduce((a,r)=>a+(r.period_stars||0),0);
+  const maxP=Math.max(...DATA[board].map(r=>r.period_stars||r.stars),1);
+  document.getElementById("summary").innerHTML=`本榜 ${DATA[board].length} 个仓库`+(total?` · ${label}合计 <b>+${total.toLocaleString()}</b> 星`:"")+` · 点开任意一条看详细评价`;
   list.innerHTML=items.map((r,i)=>`
-  <article class="card"><div class="row">
+  <article class="card${i===0?" top":""}"><div class="row">
     <div class="rank">${i+1}</div>
     <div style="flex:1;min-width:0">
       <div class="name"><a href="${r.url}" target="_blank" rel="noopener">${esc(r.full_name)}</a></div>
-      <div class="desc">${esc(r.description)||"（暂无描述）"}</div>
+      <div class="desc">${esc(r.zh_desc||r.description)||"（暂无描述）"}</div>
       <div class="meta">${r.language?`<span>● ${esc(r.language)}</span>`:""}<span>★ ${r.stars.toLocaleString()}</span>${r.forks?`<span>⑂ ${r.forks.toLocaleString()}</span>`:""}
       <button class="toggle" onclick="const d=this.closest('.card').querySelector('.detail');d.style.display=d.style.display==='block'?'none':'block'">详细介绍 ▾</button></div>
       <div class="detail">${r.intro.map(p=>`<p>${esc(p)}</p>`).join("")}
@@ -231,10 +283,9 @@ function render(){
       <a class="gh" href="${r.url}" target="_blank" rel="noopener">GitHub 直达 ↗</a>
     </div>
     <div class="plus">${r.period_stars?"+"+r.period_stars.toLocaleString():"★ "+r.stars.toLocaleString()}<small>${r.period_stars?label:"总星数"}</small></div>
-  </div></article>`).join("")||'<p style="color:#8b949e">没有符合条件的仓库。</p>';
+  </div><div class="bar-track"><div class="bar-fill" style="width:${Math.max(3,Math.round(100*(r.period_stars||r.stars)/maxP))}%"></div></div></article>`).join("")||'<p style="color:#8b949e">没有符合条件的仓库。</p>';
 }
 document.getElementById("q").oninput=render;
-document.getElementById("lang").onchange=render;
 fillLangs();render();
 </script>
 </body>
@@ -249,9 +300,23 @@ def main():
     skills = fetch_skills(daily + weekly + monthly)
     labels = {"daily": "今日", "weekly": "本周", "monthly": "本月", "skills": "近期"}
     data = {"daily": daily, "weekly": weekly, "monthly": monthly, "skills": skills}
+    summaries = load_summaries()
+    changed = False
     for k, items in data.items():
         for r in items:
+            s = summaries.get(r["full_name"]) or {}
+            r["zh_desc"] = s.get("zh_desc", "")
+            r["intro_zh"] = s.get("intro", [])
+            if not r["zh_desc"]:
+                zh = translate_zh(r["description"])
+                if zh and zh != r["description"]:
+                    r["zh_desc"] = zh
+                    summaries[r["full_name"]] = {"zh_desc": zh, "intro": r["intro_zh"]}
+                    changed = True
             r["intro"] = intro(r, labels[k])
+    if changed:
+        with open(os.path.join(BASE, "summaries.json"), "w", encoding="utf-8") as f:
+            json.dump(summaries, f, ensure_ascii=False, indent=1)
     updated = datetime.now(CST).strftime("%Y-%m-%d %H:%M（北京时间）")
     payload = {"updated_at": updated, **data}
     with open(os.path.join(BASE, "data.json"), "w", encoding="utf-8") as f:
