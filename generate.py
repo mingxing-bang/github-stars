@@ -288,6 +288,7 @@ function render(){
 document.getElementById("q").oninput=render;
 fillLangs();render();
 </script>
+<script data-goatcounter="https://mingxingbang.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
 """
