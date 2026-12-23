@@ -1,17 +1,19 @@
 #!/usr/bin/env python3
 """GitHub 明星榜静态站生成器。
 
-抓取 GitHub Trending 日/周/月榜 + 热门 Skill 榜（GitHub Search API），
+抓取 GitHub Trending 日/周/月榜 + 新星潜力榜 + 热门 Skill 榜（GitHub Search API），
 生成 data.json 和自包含 index.html（内嵌 CSS/JS，无外部 CDN）。
 仅用 Python 标准库，可在 GitHub Actions 里直接跑。
 """
 import html
 import json
+import math
 import os
 import re
 import sys
 import urllib.error
 import urllib.request
+from collections import Counter
 from datetime import datetime, timezone, timedelta
 
 BASE = os.path.dirname(os.path.abspath(__file__))
@@ -98,6 +100,100 @@ def fetch_skills(trending_all):
     return skills
 
 
+POTENTIAL_EXCLUDE = re.compile(
+    r"(awesome|roadmap|cheat[-_ ]?sheet|interview|curated collection|"
+    r"prompt collection|skills collection|agent skills|claude code skills|"
+    r"unofficial[^.]{0,40}fork|fork concept|fairplay|permasign|delisted apps|3ufpsync|"
+    r"卡网|发卡站)",
+    re.I,
+)
+
+
+def fetch_potential(limit=20):
+    """新星潜力榜：30 天内新建、还没爆但涨势异常强的仓库。
+
+    与 Trending 的区别：Trending 看已经火的；这里用星数分段查询把上限压住
+    （7 天内 ≤2500 星、14 天内 ≤5000 星、30 天内 ≤8000 星），只找刚冒头的。
+    评分 = 日均涨星速度（平滑后）+ Fork 转化率 + 新鲜度/活跃度 + 完整度。
+    反刷星：实测发现有机器人农场批量生成 <1 天、星数雷同（约 513）、
+    Fork 率约 16%、无语言、描述写 Unofficial fork 的仓库，逐条过滤。
+    """
+    now = datetime.now(timezone.utc)
+
+    def day(days_ago):
+        return (now - timedelta(days=days_ago)).date().isoformat()
+
+    queries = [
+        f"created:>={day(7)} stars:50..2500 fork:false archived:false pushed:>={day(7)}",
+        f"created:{day(14)}..{day(8)} stars:100..5000 fork:false archived:false pushed:>={day(7)}",
+        f"created:{day(30)}..{day(15)} stars:300..8000 fork:false archived:false pushed:>={day(10)}",
+    ]
+    found = {}
+    for q in queries:
+        try:
+            url = ("https://api.github.com/search/repositories?q="
+                   + urllib.request.quote(q)
+                   + "&sort=stars&order=desc&per_page=100")
+            data = json.loads(fetch(url, {"Accept": "application/vnd.github+json"}))
+            for it in data.get("items", []):
+                found[it["full_name"]] = it
+        except Exception as e:
+            print(f"[warn] potential search failed: {e}", file=sys.stderr)
+    star_counts = Counter(it["stargazers_count"] for it in found.values())
+    rows = []
+    for it in found.values():
+        desc = (it.get("description") or "").strip()
+        if len(desc) < 12 or not it.get("language"):
+            continue
+        if POTENTIAL_EXCLUDE.search(it["full_name"] + " " + desc):
+            continue
+        created = datetime.fromisoformat(it["created_at"].replace("Z", "+00:00"))
+        pushed = datetime.fromisoformat(it["pushed_at"].replace("Z", "+00:00"))
+        age = max((now - created).total_seconds() / 86400, 0.1)
+        if age < 1 or (age < 3 and star_counts[it["stargazers_count"]] >= 4):
+            continue
+        push_age = max((now - pushed).total_seconds() / 86400, 0)
+        stars, forks = it["stargazers_count"], it["forks_count"]
+        velocity = stars / (age + 2)  # 平滑，避免几小时的新仓靠噪声登顶
+        fork_ratio = forks / stars if stars else 0
+        if fork_ratio > 0.35:
+            continue  # Fork 率过高更像镜像/刷量，不当潜力信号
+        completeness = sum([
+            2 if it.get("topics") else 0,
+            2 if it.get("license") else 0,
+            2 if it.get("homepage") else 0,
+            2 if len(desc) >= 40 else 0,
+            2,  # language 已在上面作为硬门槛
+        ]) / 2
+        score = (
+            min(50, 50 * math.log10(velocity + 1) / math.log10(301))
+            + min(10, 10 * math.log10(stars + 1) / math.log10(5001))
+            + min(15, fork_ratio / 0.12 * 15)
+            + 10 * max(0, 1 - age / 30)
+            + 5 * max(0, 1 - push_age / 10)
+            + completeness
+        )
+        rows.append({
+            "full_name": it["full_name"],
+            "url": it["html_url"],
+            "description": desc,
+            "language": it.get("language") or "",
+            "stars": stars,
+            "forks": forks,
+            "period_stars": round(stars / age),  # 本榜右侧大数字 = 日均涨星
+            "age_days": round(age, 1),
+            "stars_per_day": round(stars / age),
+            "fork_ratio_pct": round(fork_ratio * 100, 1),
+            "pushed_days_ago": round(push_age, 1),
+            "potential_score": round(min(score, 100), 1),
+            "created_at": it["created_at"],
+            "topics": it.get("topics") or [],
+            "license": (it.get("license") or {}).get("spdx_id") or "",
+        })
+    rows.sort(key=lambda x: -x["potential_score"])
+    return rows[:limit]
+
+
 INSTALL_HINTS = ("npx skills add", "/plugin", "marketplace add", "git clone",
                  "pip install", "npm install", "uvx", "skills add")
 
@@ -161,6 +257,23 @@ def translate_zh(text):
 
 def intro(r, board_label):
     """中文详细介绍：优先用 AI 写的缓存，没有则用中文描述+真实元数据拼。"""
+    if r.get("potential_score") is not None:
+        base = list(r.get("intro_zh") or [])
+        if not base:
+            desc = r.get("zh_desc") or r["description"]
+            if desc:
+                base.append(f"是什么：{desc}")
+            base.append(f"元数据：主要语言 {r['language']}，总星数 {r['stars']:,}，Fork {r['forks']:,}。")
+        base.append(
+            f"潜力信号：建仓仅 {r['age_days']} 天，日均涨星约 +{r['stars_per_day']:,}，"
+            f"Fork 率 {r['fork_ratio_pct']}%，最近更新在 {r['pushed_days_ago']} 天前，"
+            f"潜力分 {r['potential_score']}。"
+        )
+        warn = "注意：新仓的功能声明未经本站验证，先看 README、Release 与 Issue 再决定是否采用"
+        if r["fork_ratio_pct"] >= 20:
+            warn += "；Fork 率异常高，也要留意刷量可能"
+        base.append(warn + "。")
+        return base
     if r.get("intro_zh"):
         return r["intro_zh"]
     parts = []
@@ -184,8 +297,8 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GitHub 明星榜 · 日/周/月榜与热门 Skill</title>
-<meta name="description" content="每天自动更新的 GitHub Trending 明星榜：日榜、周榜、月榜、热门 Skill，中文简介与安装方式。">
+<title>GitHub 明星榜 · 日/周/月榜、新星潜力与热门 Skill</title>
+<meta name="description" content="每小时自动更新的 GitHub 明星榜：日榜、新星潜力榜（30天内刚发布、涨势强的新仓）、周榜、月榜、热门 Skill，中文简介与安装方式。">
 <style>
 *{box-sizing:border-box}body{margin:0;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#0a0e14;color:#f2ead9}
 header{padding:28px 16px 4px;max-width:880px;margin:auto}
@@ -193,7 +306,8 @@ header{padding:28px 16px 4px;max-width:880px;margin:auto}
 h1{margin:6px 0;font-size:40px;letter-spacing:1px}.sub{color:#9a917e;font-size:14px;margin-top:6px;line-height:1.6}
 .sub b{color:#2fd68f}
 .tabs{display:flex;background:#141a24;border:1px solid #232c3a;border-radius:999px;padding:4px;max-width:848px;margin:18px auto 12px;width:calc(100% - 32px)}
-.tab{flex:1;border:none;background:transparent;color:#9a917e;border-radius:999px;padding:11px 4px;cursor:pointer;font-size:16px;white-space:nowrap}
+.tab{flex:1;border:none;background:transparent;color:#9a917e;border-radius:999px;padding:11px 2px;cursor:pointer;font-size:15px;white-space:nowrap}
+@media(max-width:560px){.tab{font-size:13px;padding:10px 1px}h1{font-size:34px}.rank{font-size:34px;min-width:34px}.plus{font-size:20px}}
 .tab.on{background:#f5c542;color:#111;font-weight:700}
 .bar{max-width:880px;margin:0 auto 10px;padding:0 16px}
 .bar input{width:100%;background:#141a24;border:1px solid #232c3a;color:#f2ead9;border-radius:14px;padding:13px 16px;font-size:15px}
@@ -241,11 +355,11 @@ footer input{background:#141a24;border:1px solid #232c3a;color:#f2ead9;border-ra
 </main>
 <footer>
 <div>订阅每日榜单（占位）：<input type="email" placeholder="你的邮箱"> <button class="copy" onclick="this.textContent='已记录（演示）'">订阅</button></div>
-<p>榜单数据来自 GitHub Trending 与 GitHub Search API，简介由仓库描述与公开元数据生成，安装命令摘自各仓库 README。</p>
+<p>榜单数据来自 GitHub Trending 与 GitHub Search API，简介由仓库描述与公开元数据生成，安装命令摘自各仓库 README。新星潜力榜只收 30 天内新建仓库，按日均涨星速度、Fork 率、更新活跃度与资料完整度评分，并过滤星数雷同的刷星农场、纯清单/Skill 集合与无语言仓库；潜力分是发现信号，不是质量保证。</p>
 </footer>
 <script>
 const DATA = __DATA__;
-const BOARDS = [["daily","日榜","今日涨星"],["weekly","周榜","本周涨星"],["monthly","月榜","本月涨星"],["skills","热门 Skill","总星数"]];
+const BOARDS = [["daily","日榜","今日涨星"],["potential","🌱 新星潜力","日均涨星"],["weekly","周榜","本周涨星"],["monthly","月榜","本月涨星"],["skills","热门 Skill","总星数"]];
 let board = "daily", lang = "";
 const tabs = document.getElementById("tabs"), list = document.getElementById("list");
 BOARDS.forEach(([k,label])=>{
@@ -268,14 +382,16 @@ function render(){
   const items=DATA[board].filter(r=>(!lang||r.language===lang)&&(!q||(r.full_name+" "+r.description+" "+(r.zh_desc||"")).toLowerCase().includes(q)));
   const total=DATA[board].reduce((a,r)=>a+(r.period_stars||0),0);
   const maxP=Math.max(...DATA[board].map(r=>r.period_stars||r.stars),1);
-  document.getElementById("summary").innerHTML=`本榜 ${DATA[board].length} 个仓库`+(total?` · ${label}合计 <b>+${total.toLocaleString()}</b> 星`:"")+` · 点开任意一条看详细评价`;
+  document.getElementById("summary").innerHTML=board==="potential"
+    ?`🌱 30 天内刚发布、还没爆但涨势强的新仓 ${DATA[board].length} 个 · 按日均涨星、Fork 率、活跃度评分，已过滤刷星农场与纯清单仓库 · 功能声明未经验证，先看详细介绍里的提醒`
+    :`本榜 ${DATA[board].length} 个仓库`+(total?` · ${label}合计 <b>+${total.toLocaleString()}</b> 星`:"")+` · 点开任意一条看详细评价`;
   list.innerHTML=items.map((r,i)=>`
   <article class="card${i===0?" top":""}"><div class="row">
     <div class="rank">${i+1}</div>
     <div style="flex:1;min-width:0">
       <div class="name"><a href="${r.url}" target="_blank" rel="noopener">${esc(r.full_name)}</a></div>
       <div class="desc">${esc(r.zh_desc||r.description)||"（暂无描述）"}</div>
-      <div class="meta">${r.language?`<span>● ${esc(r.language)}</span>`:""}<span>★ ${r.stars.toLocaleString()}</span>${r.forks?`<span>⑂ ${r.forks.toLocaleString()}</span>`:""}
+      <div class="meta">${r.language?`<span>● ${esc(r.language)}</span>`:""}<span>★ ${r.stars.toLocaleString()}</span>${r.forks?`<span>⑂ ${r.forks.toLocaleString()}</span>`:""}${board==="potential"?`<span>🌱 建仓 ${r.age_days} 天</span><span>潜力分 ${r.potential_score}</span><span>Fork 率 ${r.fork_ratio_pct}%</span>`:""}
       <button class="toggle" onclick="const d=this.closest('.card').querySelector('.detail');d.style.display=d.style.display==='block'?'none':'block'">详细介绍 ▾</button></div>
       <div class="detail">${r.intro.map(p=>`<p>${esc(p)}</p>`).join("")}
       ${board==="skills"?(r.install?`<p>简要安装方式：</p><pre>${esc(r.install)}</pre><button class="copy" onclick="navigator.clipboard.writeText(this.previousElementSibling.textContent);this.textContent='已复制'">复制安装命令</button>`:`<p>安装方式：该仓库 README 未给出统一命令，请看仓库说明。</p>`):""}
@@ -299,8 +415,9 @@ def main():
     weekly = fetch_trending("weekly")
     monthly = fetch_trending("monthly")
     skills = fetch_skills(daily + weekly + monthly)
-    labels = {"daily": "今日", "weekly": "本周", "monthly": "本月", "skills": "近期"}
-    data = {"daily": daily, "weekly": weekly, "monthly": monthly, "skills": skills}
+    potential = fetch_potential()
+    labels = {"daily": "今日", "potential": "新星潜力", "weekly": "本周", "monthly": "本月", "skills": "近期"}
+    data = {"daily": daily, "potential": potential, "weekly": weekly, "monthly": monthly, "skills": skills}
     summaries = load_summaries()
     changed = False
     for k, items in data.items():

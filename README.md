@@ -1,6 +1,6 @@
 # GitHub 明星榜（独立部署版）
 
-每天自动更新的 GitHub Trending 明星榜静态站：日榜 / 周榜 / 月榜 / 热门 Skill 四榜，
+每小时自动更新的 GitHub 明星榜静态站：日榜 / 🌱 新星潜力 / 周榜 / 月榜 / 热门 Skill 五榜，
 中文界面，含语言筛选、搜索、结构化简介，Skill 条目带安装方式（摘自仓库 README）与一键复制。
 页面自包含（内嵌 CSS/JS，无外部 CDN），国内打开快。
 
@@ -13,6 +13,10 @@ python3 generate.py   # 仅用标准库，Python 3.9+
 产物：`data.json`（原始数据）+ `index.html`（可直接打开或部署的单文件页面）。
 
 数据来源：`github.com/trending?since=daily|weekly|monthly` 页面解析；
+新星潜力榜用 GitHub Search API 只收 30 天内新建仓库，并按年龄设星数上限
+（7 天 ≤2500、14 天 ≤5000、30 天 ≤8000）避免已爆仓库占榜，按日均涨星速度、
+Fork 率、更新活跃度与资料完整度打潜力分，过滤刷星农场（星数雷同的批量新仓）、
+纯清单/Skill 集合与 Fork 率异常过高者；潜力分是发现信号，不是质量保证。
 热门 Skill 用 GitHub Search API（免 token，限流时自动降级为 Trending 中的 skill 仓库）；
 安装命令从 `raw.githubusercontent.com` 抓 README 提取，提取不到的条目标注「看仓库说明」，不编造。
 
@@ -33,8 +37,8 @@ python3 generate.py   # 仅用标准库，Python 3.9+
 
 ## 每天自动更新（GitHub Actions）
 
-仓库已带 `.github/workflows/update.yml`：每天 UTC 01:30（北京时间 09:30）
-自动跑 `generate.py` 并把新的 `index.html` / `data.json` 提交回仓库，
+仓库已带 `.github/workflows/update.yml`：每小时第 17 分钟
+自动跑 `generate.py` 并把新的 `index.html` / `data.json` / `summaries.json` 提交回仓库，
 Cloudflare Pages / GitHub Pages 随之自动重新部署。也可以在 Actions 页手动触发（workflow_dispatch）。
 
 前置条件：仓库 Settings → Actions → General → Workflow permissions 选
