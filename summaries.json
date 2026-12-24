@@ -1132,5 +1132,14 @@
       "适合谁：喜欢终端小玩具、C++ 音频合成或引擎声浪模拟的开发者与爱好者。",
       "为什么火：终端里听实时合成的引擎声，这种反差感和可玩性很容易被转发分享。"
     ]
+  },
+  "xingrui7878-crypto/LokoSpace-AI-Desktop": {
+    "zh_desc": "多智能体桌面工作台，可群聊协作并开发变现 AI 插件",
+    "intro": [
+      "是什么：LokoSpace AI Desktop，多智能体工作区、Agent Harness 与 AI 插件框架，仓库称可把 Claude Code、Codex 和 DeepSeek Harness 拉进群聊协作。",
+      "亮点：主打智能体群聊、带原生 UI 的 AI 插件开发与商业化，以及 SOP 编排和企业级 FDE 解决方案；主要语言 TypeScript，MIT 协议。",
+      "适合谁：想尝试多 Agent 协作、做 AI 插件，或探索企业级落地（FDE）的开发者与小团队。",
+      "为什么火：多智能体编排加插件变现是当前热门组合，“让几个编码 Agent 在群里一起干活”的卖点也容易传播。"
+    ]
   }
 }
