@@ -1,302 +1,14 @@
 {
- "updated_at": "2026-12-24 18:15（北京时间）",
+ "updated_at": "2026-12-24 20:27（北京时间）",
  "daily": [
-  {
-   "full_name": "mlflow/mlflow",
-   "url": "https://github.com/mlflow/mlflow",
-   "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
-   "language": "Python",
-   "stars": 29994,
-   "forks": 6821,
-   "period_stars": 14,
-   "zh_desc": "面向 Agent 与大模型的开源 AI 工程平台，管调试评估与监控",
-   "intro_zh": [
-    "是什么：MLflow 是面向 Agent、LLM 和机器学习模型的开源 AI 工程平台，帮助不同规模团队调试、评估、监控和优化生产级 AI 应用。",
-    "亮点：同时关注成本控制，以及模型与数据的访问管理，不只做实验记录。",
-    "适合谁：把大模型应用推向生产、需要可观测与评估流程的 AI 团队。",
-    "为什么火：总星数近三万，今日仍登上日榜，经典 MLOps 工具正向 Agent 工程延伸。"
-   ],
-   "intro": [
-    "是什么：MLflow 是面向 Agent、LLM 和机器学习模型的开源 AI 工程平台，帮助不同规模团队调试、评估、监控和优化生产级 AI 应用。",
-    "亮点：同时关注成本控制，以及模型与数据的访问管理，不只做实验记录。",
-    "适合谁：把大模型应用推向生产、需要可观测与评估流程的 AI 团队。",
-    "为什么火：总星数近三万，今日仍登上日榜，经典 MLOps 工具正向 Agent 工程延伸。"
-   ]
-  },
-  {
-   "full_name": "pydantic/pydantic",
-   "url": "https://github.com/pydantic/pydantic",
-   "description": "Data validation using Python type hints",
-   "language": "Python",
-   "stars": 30400,
-   "forks": 3412,
-   "period_stars": 34,
-   "zh_desc": "用 Python 类型提示做数据校验的经典库",
-   "intro_zh": [
-    "是什么：Pydantic 用 Python 类型提示完成数据校验，是 Python 生态里非常基础的一块拼图。",
-    "亮点：把类型声明直接变成运行时校验，减少手写校验逻辑。",
-    "适合谁：写 API、配置解析或数据模型的 Python 开发者。",
-    "为什么火：总星数超过三万，今日仍在日榜，AI 应用的工具调用与结构化输出也离不开它。"
-   ],
-   "intro": [
-    "是什么：Pydantic 用 Python 类型提示完成数据校验，是 Python 生态里非常基础的一块拼图。",
-    "亮点：把类型声明直接变成运行时校验，减少手写校验逻辑。",
-    "适合谁：写 API、配置解析或数据模型的 Python 开发者。",
-    "为什么火：总星数超过三万，今日仍在日榜，AI 应用的工具调用与结构化输出也离不开它。"
-   ]
-  },
-  {
-   "full_name": "apache/kafka",
-   "url": "https://github.com/apache/kafka",
-   "description": "Apache Kafka - A distributed event streaming platform",
-   "language": "Java",
-   "stars": 34529,
-   "forks": 15795,
-   "period_stars": 17,
-   "zh_desc": "Apache 旗下的分布式事件流平台，处理实时数据管道",
-   "intro_zh": [
-    "是什么：Apache Kafka 是分布式事件流平台，用于高吞吐地发布、订阅和处理事件流。",
-    "亮点：总星数超过三万四、Fork 近一万六，是数据基础设施的标志性项目。",
-    "适合谁：做日志管道、实时数据处理和微服务事件通信的后端与数据团队。",
-    "为什么火：今日登上日榜，经典基础设施项目持续被关注。"
-   ],
-   "intro": [
-    "是什么：Apache Kafka 是分布式事件流平台，用于高吞吐地发布、订阅和处理事件流。",
-    "亮点：总星数超过三万四、Fork 近一万六，是数据基础设施的标志性项目。",
-    "适合谁：做日志管道、实时数据处理和微服务事件通信的后端与数据团队。",
-    "为什么火：今日登上日榜，经典基础设施项目持续被关注。"
-   ]
-  },
-  {
-   "full_name": "solidjs/solid",
-   "url": "https://github.com/solidjs/solid",
-   "description": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
-   "language": "TypeScript",
-   "stars": 37272,
-   "forks": 1265,
-   "period_stars": 1,
-   "zh_desc": "声明式、高效灵活的 JavaScript 用户界面库",
-   "intro_zh": [
-    "是什么：SolidJS 是声明式、高效且灵活的 JavaScript 用户界面库。",
-    "亮点：以细粒度响应式著称，描述里同时强调效率与灵活性。",
-    "适合谁：追求性能、想尝试 React 之外前端范式的开发者。",
-    "为什么火：总星数超过三万七，今日仍在日榜，前端框架之争从未停歇。"
-   ],
-   "intro": [
-    "是什么：SolidJS 是声明式、高效且灵活的 JavaScript 用户界面库。",
-    "亮点：以细粒度响应式著称，描述里同时强调效率与灵活性。",
-    "适合谁：追求性能、想尝试 React 之外前端范式的开发者。",
-    "为什么火：总星数超过三万七，今日仍在日榜，前端框架之争从未停歇。"
-   ]
-  },
-  {
-   "full_name": "sveltejs/svelte",
-   "url": "https://github.com/sveltejs/svelte",
-   "description": "web development for the rest of us",
-   "language": "JavaScript",
-   "stars": 90308,
-   "forks": 5442,
-   "period_stars": 24,
-   "zh_desc": "让普通开发者也能轻松上手的前端 Web 框架",
-   "intro_zh": [
-    "是什么：Svelte 自称“为我们其余人而作的 Web 开发”，主打简单直观的前端开发体验。",
-    "亮点：总星数超过九万，在前端框架里人气极高，学习曲线相对友好。",
-    "适合谁：想快速做交互式网页、不想被复杂框架概念绑住的开发者。",
-    "为什么火：今日登上日榜，简洁路线持续吸引前端开发者。"
-   ],
-   "intro": [
-    "是什么：Svelte 自称“为我们其余人而作的 Web 开发”，主打简单直观的前端开发体验。",
-    "亮点：总星数超过九万，在前端框架里人气极高，学习曲线相对友好。",
-    "适合谁：想快速做交互式网页、不想被复杂框架概念绑住的开发者。",
-    "为什么火：今日登上日榜，简洁路线持续吸引前端开发者。"
-   ]
-  },
-  {
-   "full_name": "golang/go",
-   "url": "https://github.com/golang/go",
-   "description": "The Go programming language",
-   "language": "Go",
-   "stars": 138485,
-   "forks": 19596,
-   "period_stars": 45,
-   "zh_desc": "Go 编程语言官方仓库，跟踪语言本身的开发演进",
-   "intro_zh": [
-    "是什么：这是 Go 编程语言的官方仓库，语言本身的开发在此进行。",
-    "亮点：总星数超过十三万八，是 GitHub 上最受关注的编程语言仓库之一。",
-    "适合谁：Go 开发者，以及想跟踪语言演进的人。",
-    "为什么火：今日涨星四十余，云原生时代 Go 的地位稳固。"
-   ],
-   "intro": [
-    "是什么：这是 Go 编程语言的官方仓库，语言本身的开发在此进行。",
-    "亮点：总星数超过十三万八，是 GitHub 上最受关注的编程语言仓库之一。",
-    "适合谁：Go 开发者，以及想跟踪语言演进的人。",
-    "为什么火：今日涨星四十余，云原生时代 Go 的地位稳固。"
-   ]
-  },
-  {
-   "full_name": "dmlc/xgboost",
-   "url": "https://github.com/dmlc/xgboost",
-   "description": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
-   "language": "C++",
-   "stars": 29226,
-   "forks": 9049,
-   "period_stars": 5,
-   "zh_desc": "可扩展的分布式梯度提升库，支持多语言多平台",
-   "intro_zh": [
-    "是什么：XGBoost 是可扩展、可移植的分布式梯度提升（GBDT/GBRT/GBM）库，支持 Python、R、Java、Scala、C 等多种语言。",
-    "亮点：既能在单机运行，也能跑在 Hadoop、Spark、Dask、Flink 和 DataFlow 上。",
-    "适合谁：做表格数据建模、竞赛和工业级机器学习的工程师。",
-    "为什么火：总星数近三万，今日仍在日榜，梯度提升依然是表格任务的主力。"
-   ],
-   "intro": [
-    "是什么：XGBoost 是可扩展、可移植的分布式梯度提升（GBDT/GBRT/GBM）库，支持 Python、R、Java、Scala、C 等多种语言。",
-    "亮点：既能在单机运行，也能跑在 Hadoop、Spark、Dask、Flink 和 DataFlow 上。",
-    "适合谁：做表格数据建模、竞赛和工业级机器学习的工程师。",
-    "为什么火：总星数近三万，今日仍在日榜，梯度提升依然是表格任务的主力。"
-   ]
-  },
-  {
-   "full_name": "vllm-project/vllm",
-   "url": "https://github.com/vllm-project/vllm",
-   "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
-   "language": "Python",
-   "stars": 99506,
-   "forks": 26746,
-   "period_stars": 55,
-   "zh_desc": "高吞吐、省显存的大模型推理与在线服务引擎",
-   "intro_zh": [
-    "是什么：vLLM 是为大语言模型打造的推理与服务引擎，强调高吞吐和显存效率。",
-    "亮点：总星数接近十万、Fork 超过两万六，是开源大模型部署的头部选择。",
-    "适合谁：自建大模型推理服务、关心吞吐与显存成本的团队。",
-    "为什么火：今日涨星五十余登上日榜，大模型推理优化需求持续旺盛。"
-   ],
-   "intro": [
-    "是什么：vLLM 是为大语言模型打造的推理与服务引擎，强调高吞吐和显存效率。",
-    "亮点：总星数接近十万、Fork 超过两万六，是开源大模型部署的头部选择。",
-    "适合谁：自建大模型推理服务、关心吞吐与显存成本的团队。",
-    "为什么火：今日涨星五十余登上日榜，大模型推理优化需求持续旺盛。"
-   ]
-  },
-  {
-   "full_name": "n8n-io/n8n",
-   "url": "https://github.com/n8n-io/n8n",
-   "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-   "language": "TypeScript",
-   "stars": 215321,
-   "forks": 61978,
-   "period_stars": 139,
-   "zh_desc": "带原生 AI 能力的工作流自动化平台，可自托管",
-   "intro_zh": [
-    "是什么：n8n 是公平代码（fair-code）的工作流自动化平台，带原生 AI 能力，把可视化搭建和自定义代码结合起来。",
-    "亮点：可自托管也可上云，号称 400 多个集成；总星数超过二十一万。",
-    "适合谁：想把业务流程和 AI 串起来、又希望数据在自己手里的团队与个人。",
-    "为什么火：今日涨星近一百四十，AI 工作流自动化正当红。"
-   ],
-   "intro": [
-    "是什么：n8n 是公平代码（fair-code）的工作流自动化平台，带原生 AI 能力，把可视化搭建和自定义代码结合起来。",
-    "亮点：可自托管也可上云，号称 400 多个集成；总星数超过二十一万。",
-    "适合谁：想把业务流程和 AI 串起来、又希望数据在自己手里的团队与个人。",
-    "为什么火：今日涨星近一百四十，AI 工作流自动化正当红。"
-   ]
-  },
-  {
-   "full_name": "electron/electron",
-   "url": "https://github.com/electron/electron",
-   "description": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
-   "language": "C++",
-   "stars": 124597,
-   "forks": 18010,
-   "period_stars": 17,
-   "zh_desc": "用 JavaScript 与网页技术构建跨平台桌面应用",
-   "intro_zh": [
-    "是什么：Electron 让你用 JavaScript、HTML 和 CSS 构建跨平台桌面应用。",
-    "亮点：总星数超过十二万四，众多知名桌面应用都基于它。",
-    "适合谁：想用 Web 技术栈交付桌面软件的前端与全栈开发者。",
-    "为什么火：今日登上日榜，跨平台桌面开发的需求长期稳定。"
-   ],
-   "intro": [
-    "是什么：Electron 让你用 JavaScript、HTML 和 CSS 构建跨平台桌面应用。",
-    "亮点：总星数超过十二万四，众多知名桌面应用都基于它。",
-    "适合谁：想用 Web 技术栈交付桌面软件的前端与全栈开发者。",
-    "为什么火：今日登上日榜，跨平台桌面开发的需求长期稳定。"
-   ]
-  },
-  {
-   "full_name": "eslint/eslint",
-   "url": "https://github.com/eslint/eslint",
-   "description": "Find and fix problems in your JavaScript code.",
-   "language": "JavaScript",
-   "stars": 27810,
-   "forks": 5242,
-   "period_stars": 4,
-   "zh_desc": "查找并修复 JavaScript 代码问题的工具",
-   "intro_zh": [
-    "是什么：ESLint 用于查找并修复 JavaScript 代码中的问题，是前端工程化的标配。",
-    "亮点：总星数超过两万七，规则生态成熟，能把代码规范落到自动检查上。",
-    "适合谁：所有写 JavaScript/TypeScript 并在意代码质量的团队。",
-    "为什么火：今日仍在日榜，基础工具的关注度从不缺席。"
-   ],
-   "intro": [
-    "是什么：ESLint 用于查找并修复 JavaScript 代码中的问题，是前端工程化的标配。",
-    "亮点：总星数超过两万七，规则生态成熟，能把代码规范落到自动检查上。",
-    "适合谁：所有写 JavaScript/TypeScript 并在意代码质量的团队。",
-    "为什么火：今日仍在日榜，基础工具的关注度从不缺席。"
-   ]
-  },
-  {
-   "full_name": "ruvnet/RuView",
-   "url": "https://github.com/ruvnet/RuView",
-   "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
-   "language": "Rust",
-   "stars": 110293,
-   "forks": 14196,
-   "period_stars": 649,
-   "zh_desc": "把普通 WiFi 信号变成空间感知与存在检测",
-   "intro_zh": [
-    "是什么：RuView 声称把普通 WiFi 信号转化为实时空间智能、生命体征监测和存在检测，全程不用一像素视频。",
-    "亮点：不用摄像头就能感知空间与人，总星数已超过十一万，今日单日涨星六百多。",
-    "适合谁：做智能家居、安防感知或无线感知研究的人。",
-    "为什么火：无摄像头感知的概念极具传播力，日榜涨星靠前。",
-    "注意：涉及人体与空间感知，部署前请先核实实际效果，并注意隐私与合规边界。"
-   ],
-   "intro": [
-    "是什么：RuView 声称把普通 WiFi 信号转化为实时空间智能、生命体征监测和存在检测，全程不用一像素视频。",
-    "亮点：不用摄像头就能感知空间与人，总星数已超过十一万，今日单日涨星六百多。",
-    "适合谁：做智能家居、安防感知或无线感知研究的人。",
-    "为什么火：无摄像头感知的概念极具传播力，日榜涨星靠前。",
-    "注意：涉及人体与空间感知，部署前请先核实实际效果，并注意隐私与合规边界。"
-   ]
-  },
-  {
-   "full_name": "gohugoio/hugo",
-   "url": "https://github.com/gohugoio/hugo",
-   "description": "The world’s fastest framework for building websites.",
-   "language": "Go",
-   "stars": 91035,
-   "forks": 8495,
-   "period_stars": 14,
-   "zh_desc": "号称全球最快的静态网站构建框架，适合博客文档站",
-   "intro_zh": [
-    "是什么：Hugo 自称全球最快的网站构建框架，是静态站点生成器的代表。",
-    "亮点：总星数超过九万，以构建速度快著称，适合内容型站点。",
-    "适合谁：搭建博客、文档站和企业官网的开发者与写作者。",
-    "为什么火：今日登上日榜，静态站方案依然有大批拥趸。"
-   ],
-   "intro": [
-    "是什么：Hugo 自称全球最快的网站构建框架，是静态站点生成器的代表。",
-    "亮点：总星数超过九万，以构建速度快著称，适合内容型站点。",
-    "适合谁：搭建博客、文档站和企业官网的开发者与写作者。",
-    "为什么火：今日登上日榜，静态站方案依然有大批拥趸。"
-   ]
-  },
   {
    "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
    "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
    "language": "Python",
-   "stars": 169074,
-   "forks": 17640,
-   "period_stars": 1249,
+   "stars": 169186,
+   "forks": 17648,
+   "period_stars": 1267,
    "zh_desc": "为多平台专业 UI/UX 提供设计智能的 AI 技能",
    "intro_zh": [
     "是什么：一个 AI 技能，为跨多平台构建专业 UI/UX 提供设计智能。",
@@ -312,71 +24,47 @@
    ]
   },
   {
-   "full_name": "mongodb/mongo",
-   "url": "https://github.com/mongodb/mongo",
-   "description": "The MongoDB Database",
-   "language": "C++",
-   "stars": 28838,
-   "forks": 5872,
-   "period_stars": 7,
-   "zh_desc": "MongoDB 文档型数据库的官方代码仓库",
+   "full_name": "google-gemini/demolab",
+   "url": "https://github.com/google-gemini/demolab",
+   "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+   "language": "JavaScript",
+   "stars": 8956,
+   "forks": 569,
+   "period_stars": 550,
+   "zh_desc": "复现 Gemini 模型演示的技能、提示词与脚本集",
    "intro_zh": [
-    "是什么：这是 MongoDB 数据库的官方仓库。",
-    "亮点：总星数超过两万八，文档型数据库的代表项目。",
-    "适合谁：使用或研究 MongoDB 的后端开发者与数据库工程师。",
-    "为什么火：今日登上日榜，经典数据库项目持续被关注。"
+    "是什么：Google Gemini 团队放出的演示实验室仓库，收录构建和复现 Gemini 模型演示所用的技能、提示词与脚本。",
+    "亮点：把官方演示背后的提示词和脚本直接开源，照着就能复现、再改成自己的版本。",
+    "适合谁：想学 Gemini 能力边界、做模型演示或二次创作的开发者。",
+    "为什么火：日榜单日新增 550 星，官方演示素材开源对想上手 Gemini 的人很有吸引力。"
    ],
    "intro": [
-    "是什么：这是 MongoDB 数据库的官方仓库。",
-    "亮点：总星数超过两万八，文档型数据库的代表项目。",
-    "适合谁：使用或研究 MongoDB 的后端开发者与数据库工程师。",
-    "为什么火：今日登上日榜，经典数据库项目持续被关注。"
+    "是什么：Google Gemini 团队放出的演示实验室仓库，收录构建和复现 Gemini 模型演示所用的技能、提示词与脚本。",
+    "亮点：把官方演示背后的提示词和脚本直接开源，照着就能复现、再改成自己的版本。",
+    "适合谁：想学 Gemini 能力边界、做模型演示或二次创作的开发者。",
+    "为什么火：日榜单日新增 550 星，官方演示素材开源对想上手 Gemini 的人很有吸引力。"
    ]
   },
   {
-   "full_name": "keycloak/keycloak",
-   "url": "https://github.com/keycloak/keycloak",
-   "description": "Open Source Identity and Access Management For Modern Applications and Services",
-   "language": "Java",
-   "stars": 38711,
-   "forks": 9425,
-   "period_stars": 23,
-   "zh_desc": "面向现代应用与服务的开源身份与访问管理方案",
-   "intro_zh": [
-    "是什么：Keycloak 是面向现代应用与服务的开源身份与访问管理（IAM）方案。",
-    "亮点：总星数超过三万八，把登录、单点登录等身份能力做成可自托管的开源组件。",
-    "适合谁：需要自建账号体系与权限管理的企业与开发者。",
-    "为什么火：今日登上日榜，身份安全是每个系统的刚需。"
-   ],
-   "intro": [
-    "是什么：Keycloak 是面向现代应用与服务的开源身份与访问管理（IAM）方案。",
-    "亮点：总星数超过三万八，把登录、单点登录等身份能力做成可自托管的开源组件。",
-    "适合谁：需要自建账号体系与权限管理的企业与开发者。",
-    "为什么火：今日登上日榜，身份安全是每个系统的刚需。"
-   ]
-  },
-  {
-   "full_name": "kalil0321/reverse-api-engineer",
-   "url": "https://github.com/kalil0321/reverse-api-engineer",
-   "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+   "full_name": "google/skills",
+   "url": "https://github.com/google/skills",
+   "description": "Agent Skills for Google products and technologies",
    "language": "Python",
-   "stars": 9174,
-   "forks": 882,
-   "period_stars": 851,
-   "zh_desc": "把任意网站逆向成带类型 API 客户端的工具",
+   "stars": 27230,
+   "forks": 2260,
+   "period_stars": 265,
+   "zh_desc": "面向 Google 产品与技术的 Agent Skills 集合",
    "intro_zh": [
-    "是什么：将网站逆向工程为带类型的 API 客户端，支持与 Claude Code、Codex、Cursor、OpenCode 配合使用。",
-    "亮点：把网页背后的接口整理成类型化客户端，方便程序化调用；与主流 AI 编程工具集成。",
-    "适合谁：需要抓取或对接无公开 API 网站的开发者。",
-    "为什么火：逆向网站接口是刚需场景，叠加 AI 编程工具生态后传播很快。",
-    "注意：使用时应遵守目标网站的服务条款与法律法规。"
+    "是什么：Google 官方维护的 Agent Skills 仓库，覆盖其产品与技术。",
+    "亮点：官方出品，技能与 Google 产品线对应，适合在 Agent 工作流中直接引用。",
+    "适合谁：使用 Google 产品、希望给 Agent 装上官方技能的开发者。",
+    "为什么火：官方技能仓库天然有背书，Agent Skills 生态正热。"
    ],
    "intro": [
-    "是什么：将网站逆向工程为带类型的 API 客户端，支持与 Claude Code、Codex、Cursor、OpenCode 配合使用。",
-    "亮点：把网页背后的接口整理成类型化客户端，方便程序化调用；与主流 AI 编程工具集成。",
-    "适合谁：需要抓取或对接无公开 API 网站的开发者。",
-    "为什么火：逆向网站接口是刚需场景，叠加 AI 编程工具生态后传播很快。",
-    "注意：使用时应遵守目标网站的服务条款与法律法规。"
+    "是什么：Google 官方维护的 Agent Skills 仓库，覆盖其产品与技术。",
+    "亮点：官方出品，技能与 Google 产品线对应，适合在 Agent 工作流中直接引用。",
+    "适合谁：使用 Google 产品、希望给 Agent 装上官方技能的开发者。",
+    "为什么火：官方技能仓库天然有背书，Agent Skills 生态正热。"
    ]
   },
   {
@@ -384,9 +72,9 @@
    "url": "https://github.com/NVIDIA/NOCA",
    "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
    "language": "Python",
-   "stars": 11613,
-   "forks": 961,
-   "period_stars": 2957,
+   "stars": 11728,
+   "forks": 973,
+   "period_stars": 1654,
    "zh_desc": "面向安全 computer-use 研究的 Agent 实验工具包与 CLI",
    "intro_zh": [
     "是什么：NVIDIA 开源的 Open Computer Agent（NOCA），一个 computer-use Agent 及命令行工具，面向桌面、浏览器和终端工作流。",
@@ -406,9 +94,9 @@
    "url": "https://github.com/earendil-works/pi",
    "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
    "language": "TypeScript",
-   "stars": 129152,
-   "forks": 16785,
-   "period_stars": 526,
+   "stars": 129184,
+   "forks": 16792,
+   "period_stars": 424,
    "zh_desc": "AI Agent 工具包：统一 LLM API 与编码 Agent CLI",
    "intro_zh": [
     "是什么：AI Agent 工具包，包含统一的 LLM API、Agent 循环、TUI 界面和编码 Agent CLI。",
@@ -424,25 +112,95 @@
    ]
   },
   {
-   "full_name": "appwrite/appwrite",
-   "url": "https://github.com/appwrite/appwrite",
-   "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
+   "full_name": "stablyai/orca",
+   "url": "https://github.com/stablyai/orca",
+   "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
    "language": "TypeScript",
-   "stars": 59322,
-   "forks": 5942,
-   "period_stars": 34,
-   "zh_desc": "面向 Agent 与开发者的开源云后端平台",
+   "stars": 209756,
+   "forks": 13615,
+   "period_stars": 3007,
+   "zh_desc": "用自有 AI 订阅运行一支机器人舰队的多端调度平台",
    "intro_zh": [
-    "是什么：Appwrite 自称面向 Agent 与开发者的开源云，包含 Auth、数据库、存储、函数、消息、托管、实时能力与 WAF 等。",
-    "亮点：一站式后端能力打包，总星数接近六万，可自托管。",
-    "适合谁：想快速搭应用后端、又不想被云厂商锁定的开发者。",
-    "为什么火：今日登上日榜，开源 BaaS 与 Agent 概念叠加受关注。"
+    "是什么：Orca 让你用自己的订阅（如 Claude Code、Grok、Agy、Codex）运行一支 bot 舰队，支持桌面、移动端和远程运行时。",
+    "亮点：月榜涨星超过七万，是本期月榜涨星最高的项目之一；多 Agent 编排加多端可用。",
+    "适合谁：同时使用多个 AI 编程订阅、想统一调度的重度用户。",
+    "为什么火：多 Agent 并行是当前最热的开发方式，Orca 正好卡位。"
    ],
    "intro": [
-    "是什么：Appwrite 自称面向 Agent 与开发者的开源云，包含 Auth、数据库、存储、函数、消息、托管、实时能力与 WAF 等。",
-    "亮点：一站式后端能力打包，总星数接近六万，可自托管。",
-    "适合谁：想快速搭应用后端、又不想被云厂商锁定的开发者。",
-    "为什么火：今日登上日榜，开源 BaaS 与 Agent 概念叠加受关注。"
+    "是什么：Orca 让你用自己的订阅（如 Claude Code、Grok、Agy、Codex）运行一支 bot 舰队，支持桌面、移动端和远程运行时。",
+    "亮点：月榜涨星超过七万，是本期月榜涨星最高的项目之一；多 Agent 编排加多端可用。",
+    "适合谁：同时使用多个 AI 编程订阅、想统一调度的重度用户。",
+    "为什么火：多 Agent 并行是当前最热的开发方式，Orca 正好卡位。"
+   ]
+  },
+  {
+   "full_name": "kalil0321/reverse-api-engineer",
+   "url": "https://github.com/kalil0321/reverse-api-engineer",
+   "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+   "language": "Python",
+   "stars": 9307,
+   "forks": 890,
+   "period_stars": 851,
+   "zh_desc": "把任意网站逆向成带类型 API 客户端的工具",
+   "intro_zh": [
+    "是什么：将网站逆向工程为带类型的 API 客户端，支持与 Claude Code、Codex、Cursor、OpenCode 配合使用。",
+    "亮点：把网页背后的接口整理成类型化客户端，方便程序化调用；与主流 AI 编程工具集成。",
+    "适合谁：需要抓取或对接无公开 API 网站的开发者。",
+    "为什么火：逆向网站接口是刚需场景，叠加 AI 编程工具生态后传播很快。",
+    "注意：使用时应遵守目标网站的服务条款与法律法规。"
+   ],
+   "intro": [
+    "是什么：将网站逆向工程为带类型的 API 客户端，支持与 Claude Code、Codex、Cursor、OpenCode 配合使用。",
+    "亮点：把网页背后的接口整理成类型化客户端，方便程序化调用；与主流 AI 编程工具集成。",
+    "适合谁：需要抓取或对接无公开 API 网站的开发者。",
+    "为什么火：逆向网站接口是刚需场景，叠加 AI 编程工具生态后传播很快。",
+    "注意：使用时应遵守目标网站的服务条款与法律法规。"
+   ]
+  },
+  {
+   "full_name": "f/prompts.chat",
+   "url": "https://github.com/f/prompts.chat",
+   "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+   "language": "MDX",
+   "stars": 180782,
+   "forks": 22911,
+   "period_stars": 146,
+   "zh_desc": "社区共创的提示词分享与收藏平台，可自托管",
+   "intro_zh": [
+    "是什么：原 Awesome ChatGPT Prompts，如今是 prompts.chat，一个分享、发现和收藏社区提示词的平台，免费开源。",
+    "亮点：可为组织自托管，数据留在自己手里，隐私更可控；社区积累的提示词量大。",
+    "适合谁：想找现成提示词、或在团队内沉淀提示词库的用户与组织。",
+    "为什么火：总星数已超 18 万，日榜仍在新增，提示词需求长期旺盛。"
+   ],
+   "intro": [
+    "是什么：原 Awesome ChatGPT Prompts，如今是 prompts.chat，一个分享、发现和收藏社区提示词的平台，免费开源。",
+    "亮点：可为组织自托管，数据留在自己手里，隐私更可控；社区积累的提示词量大。",
+    "适合谁：想找现成提示词、或在团队内沉淀提示词库的用户与组织。",
+    "为什么火：总星数已超 18 万，日榜仍在新增，提示词需求长期旺盛。"
+   ]
+  },
+  {
+   "full_name": "hacksider/Deep-Live-Cam",
+   "url": "https://github.com/hacksider/Deep-Live-Cam",
+   "description": "real time face swap and one-click video deepfake with only a single image",
+   "language": "Python",
+   "stars": 101600,
+   "forks": 14826,
+   "period_stars": 447,
+   "zh_desc": "仅凭单张图片即可实时换脸与一键生成视频深伪的工具",
+   "intro_zh": [
+    "是什么：实时换脸和一键视频 deepfake 工具，只需要一张图片即可驱动。",
+    "亮点：门槛极低，总星数已达十万量级。",
+    "适合谁：研究生成式影像技术的开发者。",
+    "为什么火：换脸效果直观、传播性强，长期保持高关注。",
+    "注意：涉及肖像与深伪伦理及法律风险，请勿用于冒充、诈骗等非法用途。"
+   ],
+   "intro": [
+    "是什么：实时换脸和一键视频 deepfake 工具，只需要一张图片即可驱动。",
+    "亮点：门槛极低，总星数已达十万量级。",
+    "适合谁：研究生成式影像技术的开发者。",
+    "为什么火：换脸效果直观、传播性强，长期保持高关注。",
+    "注意：涉及肖像与深伪伦理及法律风险，请勿用于冒充、诈骗等非法用途。"
    ]
   },
   {
@@ -450,9 +208,9 @@
    "url": "https://github.com/alibaba/open-code-review",
    "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
    "language": "Go",
-   "stars": 60608,
-   "forks": 4686,
-   "period_stars": 414,
+   "stars": 60637,
+   "forks": 4691,
+   "period_stars": 440,
    "zh_desc": "阿里规模验证的混合架构 AI 代码审查工具",
    "intro_zh": [
     "是什么：阿里开源的代码审查工具，采用确定性流水线加 LLM Agent 的混合架构，给出精确到行级的评论。",
@@ -468,47 +226,159 @@
    ]
   },
   {
-   "full_name": "mrdoob/three.js",
-   "url": "https://github.com/mrdoob/three.js",
-   "description": "JavaScript 3D Library.",
-   "language": "JavaScript",
-   "stars": 122474,
-   "forks": 37474,
-   "period_stars": 150,
-   "zh_desc": "JavaScript 3D 图形库，网页三维开发标配",
+   "full_name": "BerriAI/litellm",
+   "url": "https://github.com/BerriAI/litellm",
+   "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+   "language": "Python",
+   "stars": 65673,
+   "forks": 14362,
+   "period_stars": 80,
+   "zh_desc": "统一调用上百家大模型 API 的轻量 AI 网关",
    "intro_zh": [
-    "是什么：Three.js 是 JavaScript 3D 库，让网页里的三维图形开发变得可行。",
-    "亮点：总星数超过十二万二、Fork 超过三万七，生态与示例极其丰富。",
-    "适合谁：做网页 3D、数据可视化、互动展示和游戏的开发者。",
-    "为什么火：今日涨星一百五十登上日榜，Web 3D 需求持续增长。"
+    "是什么：LiteLLM 是一个 AI 网关，Rust 核心加 Python SDK，用 OpenAI 格式（或原生格式）统一调用 100 多家大模型 API。",
+    "亮点：自带成本追踪、安全护栏、负载均衡与日志，覆盖 Bedrock、Azure、OpenAI、Anthropic、VertexAI、vLLM 等。",
+    "适合谁：需要多模型接入、统一计费与管控的 AI 应用团队。",
+    "为什么火：总星数超 6.5 万，多模型网关已成 AI 应用标配，持续上榜。"
    ],
    "intro": [
-    "是什么：Three.js 是 JavaScript 3D 库，让网页里的三维图形开发变得可行。",
-    "亮点：总星数超过十二万二、Fork 超过三万七，生态与示例极其丰富。",
-    "适合谁：做网页 3D、数据可视化、互动展示和游戏的开发者。",
-    "为什么火：今日涨星一百五十登上日榜，Web 3D 需求持续增长。"
+    "是什么：LiteLLM 是一个 AI 网关，Rust 核心加 Python SDK，用 OpenAI 格式（或原生格式）统一调用 100 多家大模型 API。",
+    "亮点：自带成本追踪、安全护栏、负载均衡与日志，覆盖 Bedrock、Azure、OpenAI、Anthropic、VertexAI、vLLM 等。",
+    "适合谁：需要多模型接入、统一计费与管控的 AI 应用团队。",
+    "为什么火：总星数超 6.5 万，多模型网关已成 AI 应用标配，持续上榜。"
    ]
   },
   {
-   "full_name": "evanw/esbuild",
-   "url": "https://github.com/evanw/esbuild",
-   "description": "An extremely fast bundler for the web",
-   "language": "Go",
-   "stars": 40380,
-   "forks": 1448,
-   "period_stars": 4,
-   "zh_desc": "极速的 Web 打包工具，前端构建性能利器",
+   "full_name": "fastrepl/anarlog",
+   "url": "https://github.com/fastrepl/anarlog",
+   "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+   "language": "Rust",
+   "stars": 13917,
+   "forks": 1042,
+   "period_stars": 378,
+   "zh_desc": "本地优先的开源 AI 会议记事本，注重隐私",
    "intro_zh": [
-    "是什么：esbuild 是为 Web 打造的极速打包工具（bundler）。",
-    "亮点：总星数超过四万，以速度快著称，常被其他工具链内嵌使用。",
-    "适合谁：在意构建速度的前端开发者与工具作者。",
-    "为什么火：今日登上日榜，构建性能一直是前端的痛点。"
+    "是什么：开源、本地优先的 AI 记事本，面向私密会议记录；无机器人入会，数据存本地 SQLite，支持自带 API Key（BYOK）。",
+    "亮点：用 Rust/GPUI 原生实现，定位为 Granola 的本地替代品，隐私友好。",
+    "适合谁：需要会议记录但不想让机器人进会、不想数据上云的用户。",
+    "为什么火：日榜与周榜双上榜，本地优先加隐私是明确卖点。"
    ],
    "intro": [
-    "是什么：esbuild 是为 Web 打造的极速打包工具（bundler）。",
-    "亮点：总星数超过四万，以速度快著称，常被其他工具链内嵌使用。",
-    "适合谁：在意构建速度的前端开发者与工具作者。",
-    "为什么火：今日登上日榜，构建性能一直是前端的痛点。"
+    "是什么：开源、本地优先的 AI 记事本，面向私密会议记录；无机器人入会，数据存本地 SQLite，支持自带 API Key（BYOK）。",
+    "亮点：用 Rust/GPUI 原生实现，定位为 Granola 的本地替代品，隐私友好。",
+    "适合谁：需要会议记录但不想让机器人进会、不想数据上云的用户。",
+    "为什么火：日榜与周榜双上榜，本地优先加隐私是明确卖点。"
+   ]
+  },
+  {
+   "full_name": "anthropics/skills",
+   "url": "https://github.com/anthropics/skills",
+   "description": "Public repository for Agent Skills",
+   "language": "Python",
+   "stars": 211529,
+   "forks": 24677,
+   "period_stars": 417,
+   "zh_desc": "Anthropic 官方 Agent Skills 公开仓库",
+   "intro_zh": [
+    "是什么：Anthropic 维护的 Agent Skills 公开仓库。",
+    "亮点：官方出品、总星数超过二十一万，是技能生态的源头之一。",
+    "适合谁：所有使用 Agent Skills 的开发者。",
+    "为什么火：月榜与 Skill 榜双上榜，官方背书无可替代。"
+   ],
+   "intro": [
+    "是什么：Anthropic 维护的 Agent Skills 公开仓库。",
+    "亮点：官方出品、总星数超过二十一万，是技能生态的源头之一。",
+    "适合谁：所有使用 Agent Skills 的开发者。",
+    "为什么火：月榜与 Skill 榜双上榜，官方背书无可替代。"
+   ]
+  },
+  {
+   "full_name": "pingdotgg/t3code",
+   "url": "https://github.com/pingdotgg/t3code",
+   "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+   "language": "TypeScript",
+   "stars": 110372,
+   "forks": 18265,
+   "period_stars": 1050,
+   "zh_desc": "在任意电脑或手机上控制 Claude Code 等工具",
+   "intro_zh": [
+    "是什么：宣称是在任意电脑或手机上控制 Claude Code、Codex 等工具的最佳方式。",
+    "亮点：月榜涨星超过三万九，远程控制编码 Agent 的需求被验证。",
+    "适合谁：想在手机上盯进度、远程指挥编码 Agent 的开发者。",
+    "为什么火：编码 Agent 全天候运行后，远程控制成为刚需。"
+   ],
+   "intro": [
+    "是什么：宣称是在任意电脑或手机上控制 Claude Code、Codex 等工具的最佳方式。",
+    "亮点：月榜涨星超过三万九，远程控制编码 Agent 的需求被验证。",
+    "适合谁：想在手机上盯进度、远程指挥编码 Agent 的开发者。",
+    "为什么火：编码 Agent 全天候运行后，远程控制成为刚需。"
+   ]
+  },
+  {
+   "full_name": "anthropics/sandbox-runtime",
+   "url": "https://github.com/anthropics/sandbox-runtime",
+   "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+   "language": "TypeScript",
+   "stars": 8111,
+   "forks": 738,
+   "period_stars": 429,
+   "zh_desc": "无需容器的轻量进程沙箱，限制文件与网络访问",
+   "intro_zh": [
+    "是什么：Anthropic 开源的轻量沙箱工具，在操作系统层面为任意进程强制文件系统与网络限制。",
+    "亮点：不用上容器就能隔离进程，适合给 Agent 执行命令时加一道安全边界。",
+    "适合谁：做 AI Agent、代码执行或自动化工具、需要安全隔离的开发者。",
+    "为什么火：日榜单日新增 429 星，Anthropic 出品加 Agent 安全话题正热。"
+   ],
+   "intro": [
+    "是什么：Anthropic 开源的轻量沙箱工具，在操作系统层面为任意进程强制文件系统与网络限制。",
+    "亮点：不用上容器就能隔离进程，适合给 Agent 执行命令时加一道安全边界。",
+    "适合谁：做 AI Agent、代码执行或自动化工具、需要安全隔离的开发者。",
+    "为什么火：日榜单日新增 429 星，Anthropic 出品加 Agent 安全话题正热。"
+   ]
+  },
+  {
+   "full_name": "pydantic/monty",
+   "url": "https://github.com/pydantic/monty",
+   "description": "A secure Python sandbox, written in Rust, for code written by AI.",
+   "language": "Rust",
+   "stars": 9742,
+   "forks": 576,
+   "period_stars": 124,
+   "zh_desc": "用 Rust 写的、给 AI 代码用的安全 Python 沙箱",
+   "intro_zh": [
+    "是什么：Monty 是 Pydantic 团队用 Rust 编写的安全 Python 沙箱，专门运行 AI 生成的代码。",
+    "亮点：Rust 实现兼顾性能与安全性，定位精准——就是给 AI 写出的代码一个受控的执行环境。",
+    "适合谁：做 AI 编程、代码解释器或 Agent 工具调用的开发者。",
+    "为什么火：日榜单日新增 124 星，AI 代码执行的安全问题越来越受重视。"
+   ],
+   "intro": [
+    "是什么：Monty 是 Pydantic 团队用 Rust 编写的安全 Python 沙箱，专门运行 AI 生成的代码。",
+    "亮点：Rust 实现兼顾性能与安全性，定位精准——就是给 AI 写出的代码一个受控的执行环境。",
+    "适合谁：做 AI 编程、代码解释器或 Agent 工具调用的开发者。",
+    "为什么火：日榜单日新增 124 星，AI 代码执行的安全问题越来越受重视。"
+   ]
+  },
+  {
+   "full_name": "x119/OpenIHU",
+   "url": "https://github.com/x119/OpenIHU",
+   "description": "Take control of your Volvo.",
+   "language": "Python",
+   "stars": 174,
+   "forks": 47,
+   "period_stars": 37,
+   "zh_desc": "面向沃尔沃车主的开源控制项目",
+   "intro_zh": [
+    "是什么：一个面向沃尔沃汽车的开源项目，口号是“接管你的沃尔沃”（Take control of your Volvo），用 Python 编写。",
+    "亮点：从描述看主打让车主对自己的车有更多控制权，具体功能请以仓库说明为准。",
+    "适合谁：爱折腾的沃尔沃车主与汽车极客。",
+    "为什么火：日榜单日新增 37 星，小众但话题性强。",
+    "注意：涉及车辆系统，改动前务必确认合规与安全，勿影响行车安全与质保。"
+   ],
+   "intro": [
+    "是什么：一个面向沃尔沃汽车的开源项目，口号是“接管你的沃尔沃”（Take control of your Volvo），用 Python 编写。",
+    "亮点：从描述看主打让车主对自己的车有更多控制权，具体功能请以仓库说明为准。",
+    "适合谁：爱折腾的沃尔沃车主与汽车极客。",
+    "为什么火：日榜单日新增 37 星，小众但话题性强。",
+    "注意：涉及车辆系统，改动前务必确认合规与安全，勿影响行车安全与质保。"
    ]
   }
  ],
@@ -518,14 +388,14 @@
    "url": "https://github.com/Sudhendra/pretrain-index",
    "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
    "language": "TypeScript",
-   "stars": 1785,
+   "stars": 1788,
    "forks": 470,
-   "period_stars": 393,
-   "age_days": 4.5,
-   "stars_per_day": 393,
+   "period_stars": 386,
+   "age_days": 4.6,
+   "stars_per_day": 386,
    "fork_ratio_pct": 26.3,
-   "pushed_days_ago": 0.4,
-   "potential_score": 91.2,
+   "pushed_days_ago": 0.5,
+   "potential_score": 91.0,
    "created_at": "2026-12-19T21:14:14Z",
    "topics": [
     "ai-agents",
@@ -550,7 +420,7 @@
     "是什么：以 Markdown 为核心的预训练知识库与轻量图谱，仓库称收录 354 份规格、1450 条关系边与 1104 个经核验的来源。",
     "亮点：把预训练资料做成可查询的结构化图谱，并提供 REST/Scalar API，不只是文档堆积。",
     "适合谁：做大模型预训练、数据工程或想系统补齐预训练知识的研究者与工程师。",
-    "潜力信号：建仓仅 4.5 天，日均涨星约 +393，Fork 率 26.3%，最近更新在 0.4 天前，潜力分 91.2。",
+    "潜力信号：建仓仅 4.6 天，日均涨星约 +386，Fork 率 26.3%，最近更新在 0.5 天前，潜力分 91.0。",
     "注意：新仓的功能声明未经本站验证，先看 README、Release 与 Issue 再决定是否采用；Fork 率异常高，也要留意刷量可能。"
    ]
   },
@@ -559,14 +429,14 @@
    "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
    "description": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
    "language": "C++",
-   "stars": 3597,
-   "forks": 538,
-   "period_stars": 459,
-   "age_days": 7.8,
-   "stars_per_day": 459,
+   "stars": 3610,
+   "forks": 540,
+   "period_stars": 455,
+   "age_days": 7.9,
+   "stars_per_day": 455,
    "fork_ratio_pct": 15.0,
-   "pushed_days_ago": 0.0,
-   "potential_score": 90.0,
+   "pushed_days_ago": 0.1,
+   "potential_score": 89.9,
    "created_at": "2026-12-16T14:12:21Z",
    "topics": [],
    "license": "NOASSERTION",
@@ -584,7 +454,7 @@
     "适合谁：爱折腾硬件与系统的极客，且能接受刷机风险的人。",
     "为什么火：新星潜力榜靠前，日均涨星四百多，跨界移植天然吸睛。",
     "注意：非官方移植涉及系统授权与保修问题，刷机前务必备份并评估变砖风险，功能声明未经本站验证。",
-    "潜力信号：建仓仅 7.8 天，日均涨星约 +459，Fork 率 15.0%，最近更新在 0.0 天前，潜力分 90.0。",
+    "潜力信号：建仓仅 7.9 天，日均涨星约 +455，Fork 率 15.0%，最近更新在 0.1 天前，潜力分 89.9。",
     "注意：新仓的功能声明未经本站验证，先看 README、Release 与 Issue 再决定是否采用。"
    ]
   },
@@ -593,14 +463,14 @@
    "url": "https://github.com/doorlessai/explainer-video",
    "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
    "language": "HTML",
-   "stars": 5991,
-   "forks": 943,
+   "stars": 6022,
+   "forks": 955,
    "period_stars": 334,
-   "age_days": 17.9,
+   "age_days": 18.0,
    "stars_per_day": 334,
-   "fork_ratio_pct": 15.7,
-   "pushed_days_ago": 0.3,
-   "potential_score": 88.9,
+   "fork_ratio_pct": 15.9,
+   "pushed_days_ago": 0.4,
+   "potential_score": 88.8,
    "created_at": "2026-12-06T11:32:02Z",
    "topics": [
     "agent-skills",
@@ -635,7 +505,7 @@
     "是什么：用纯 Three.js 与 Canvas 代码复刻 100 多个爆款 YouTube 科普与动画频道的视觉风格。",
     "亮点：把爆款视频的视觉语言拆成可复用的代码模板，做科普视频的人能直接借鉴。",
     "适合谁：知识类视频创作者、动效设计师与 Three.js 开发者。",
-    "潜力信号：建仓仅 17.9 天，日均涨星约 +334，Fork 率 15.7%，最近更新在 0.3 天前，潜力分 88.9。",
+    "潜力信号：建仓仅 18.0 天，日均涨星约 +334，Fork 率 15.9%，最近更新在 0.4 天前，潜力分 88.8。",
     "注意：新仓的功能声明未经本站验证，先看 README、Release 与 Issue 再决定是否采用。"
    ]
   },
@@ -644,14 +514,14 @@
    "url": "https://github.com/nexu-io/opentv",
    "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
    "language": "TypeScript",
-   "stars": 2409,
-   "forks": 478,
+   "stars": 2423,
+   "forks": 480,
    "period_stars": 247,
-   "age_days": 9.7,
+   "age_days": 9.8,
    "stars_per_day": 247,
    "fork_ratio_pct": 19.8,
    "pushed_days_ago": 0.0,
-   "potential_score": 87.6,
+   "potential_score": 87.5,
    "created_at": "2026-12-14T16:35:31Z",
    "topics": [
     "agent-skills",
@@ -686,42 +556,7 @@
     "是什么：开源的 Higgsfield 与 LibTV 替代品，主打 200 多个爆款短剧、动态漫模板和可一键复刻的工作流。",
     "亮点：把短剧生产拆成模板加工作流，面向 20 多种编码 Agent，适合批量试错选题。",
     "适合谁：做 AI 短剧、动态漫或想研究爆款视频结构的内容创作者。",
-    "潜力信号：建仓仅 9.7 天，日均涨星约 +247，Fork 率 19.8%，最近更新在 0.0 天前，潜力分 87.6。",
-    "注意：新仓的功能声明未经本站验证，先看 README、Release 与 Issue 再决定是否采用。"
-   ]
-  },
-  {
-   "full_name": "RitOnchain/opentick",
-   "url": "https://github.com/RitOnchain/opentick",
-   "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
-   "language": "HTML",
-   "stars": 1492,
-   "forks": 206,
-   "period_stars": 320,
-   "age_days": 4.7,
-   "stars_per_day": 320,
-   "fork_ratio_pct": 13.8,
-   "pushed_days_ago": 4.0,
-   "potential_score": 87.5,
-   "created_at": "2026-12-19T18:23:00Z",
-   "topics": [
-    "anthropic",
-    "rattle",
-    "self-hosted",
-    "tradingview-alternative"
-   ],
-   "license": "MIT",
-   "zh_desc": "单文件原生二进制的开源 TradingView 替代品，无需注册与 API Key",
-   "intro_zh": [
-    "是什么：开源的 TradingView 替代工具，声称打包为单个原生二进制，界面约 130KB、内存约 8MB、零依赖。",
-    "亮点：无需注册、无需 API Key 就能看行情图表，轻量是它最大的卖点。",
-    "适合谁：想要轻量看盘工具、又不想被平台账号和订阅绑住的交易者与开发者。"
-   ],
-   "intro": [
-    "是什么：开源的 TradingView 替代工具，声称打包为单个原生二进制，界面约 130KB、内存约 8MB、零依赖。",
-    "亮点：无需注册、无需 API Key 就能看行情图表，轻量是它最大的卖点。",
-    "适合谁：想要轻量看盘工具、又不想被平台账号和订阅绑住的交易者与开发者。",
-    "潜力信号：建仓仅 4.7 天，日均涨星约 +320，Fork 率 13.8%，最近更新在 4.0 天前，潜力分 87.5。",
+    "潜力信号：建仓仅 9.8 天，日均涨星约 +247，Fork 率 19.8%，最近更新在 0.0 天前，潜力分 87.5。",
     "注意：新仓的功能声明未经本站验证，先看 README、Release 与 Issue 再决定是否采用。"
    ]
   },
@@ -730,14 +565,14 @@
    "url": "https://github.com/qybaihe/skyphone",
    "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
    "language": "Rust",
-   "stars": 1037,
-   "forks": 159,
-   "period_stars": 278,
-   "age_days": 3.7,
-   "stars_per_day": 278,
-   "fork_ratio_pct": 15.3,
-   "pushed_days_ago": 0.0,
-   "potential_score": 87.5,
+   "stars": 1056,
+   "forks": 160,
+   "period_stars": 276,
+   "age_days": 3.8,
+   "stars_per_day": 276,
+   "fork_ratio_pct": 15.2,
+   "pushed_days_ago": 0.1,
+   "potential_score": 87.4,
    "created_at": "2026-12-20T16:38:28Z",
    "topics": [
     "adb",
@@ -767,7 +602,42 @@
     "是什么：用语音操作安卓手机的工具，单个 Rust 二进制通过 WebRTC 把手机屏幕串流到实时 computer-use 引擎。",
     "亮点：手机端不用装一堆东西，CLI 加串流的形态很适合 Agent 自动化实验。",
     "适合谁：研究手机 Agent、远程控制与 WebRTC 串流的开发者。",
-    "潜力信号：建仓仅 3.7 天，日均涨星约 +278，Fork 率 15.3%，最近更新在 0.0 天前，潜力分 87.5。",
+    "潜力信号：建仓仅 3.8 天，日均涨星约 +276，Fork 率 15.2%，最近更新在 0.1 天前，潜力分 87.4。",
+    "注意：新仓的功能声明未经本站验证，先看 README、Release 与 Issue 再决定是否采用。"
+   ]
+  },
+  {
+   "full_name": "RitOnchain/opentick",
+   "url": "https://github.com/RitOnchain/opentick",
+   "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
+   "language": "HTML",
+   "stars": 1501,
+   "forks": 206,
+   "period_stars": 316,
+   "age_days": 4.8,
+   "stars_per_day": 316,
+   "fork_ratio_pct": 13.7,
+   "pushed_days_ago": 4.1,
+   "potential_score": 87.3,
+   "created_at": "2026-12-19T18:23:00Z",
+   "topics": [
+    "anthropic",
+    "rattle",
+    "self-hosted",
+    "tradingview-alternative"
+   ],
+   "license": "MIT",
+   "zh_desc": "单文件原生二进制的开源 TradingView 替代品，无需注册与 API Key",
+   "intro_zh": [
+    "是什么：开源的 TradingView 替代工具，声称打包为单个原生二进制，界面约 130KB、内存约 8MB、零依赖。",
+    "亮点：无需注册、无需 API Key 就能看行情图表，轻量是它最大的卖点。",
+    "适合谁：想要轻量看盘工具、又不想被平台账号和订阅绑住的交易者与开发者。"
+   ],
+   "intro": [
+    "是什么：开源的 TradingView 替代工具，声称打包为单个原生二进制，界面约 130KB、内存约 8MB、零依赖。",
+    "亮点：无需注册、无需 API Key 就能看行情图表，轻量是它最大的卖点。",
+    "适合谁：想要轻量看盘工具、又不想被平台账号和订阅绑住的交易者与开发者。",
+    "潜力信号：建仓仅 4.8 天，日均涨星约 +316，Fork 率 13.7%，最近更新在 4.1 天前，潜力分 87.3。",
     "注意：新仓的功能声明未经本站验证，先看 README、Release 与 Issue 再决定是否采用。"
    ]
   },
@@ -776,14 +646,14 @@
    "url": "https://github.com/Misakago/langcore-live2d-studio",
    "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
    "language": "TypeScript",
-   "stars": 4001,
-   "forks": 464,
-   "period_stars": 268,
-   "age_days": 14.9,
-   "stars_per_day": 268,
+   "stars": 4007,
+   "forks": 465,
+   "period_stars": 267,
+   "age_days": 15.0,
+   "stars_per_day": 267,
    "fork_ratio_pct": 11.6,
    "pushed_days_ago": 0.0,
-   "potential_score": 87.2,
+   "potential_score": 87.1,
    "created_at": "2026-12-09T12:17:22Z",
    "topics": [
     "2d-animation",
@@ -816,7 +686,7 @@
     "是什么：开源的 WebGL2 动画与本地面部捕捉工作台，面向 Live2D 创作与直播场景。",
     "亮点：浏览器里就能做动画与面捕，本地运行对隐私和部署都友好。",
     "适合谁：虚拟主播、Live2D 创作者与 WebGL 开发者。",
-    "潜力信号：建仓仅 14.9 天，日均涨星约 +268，Fork 率 11.6%，最近更新在 0.0 天前，潜力分 87.2。",
+    "潜力信号：建仓仅 15.0 天，日均涨星约 +267，Fork 率 11.6%，最近更新在 0.0 天前，潜力分 87.1。",
     "注意：新仓的功能声明未经本站验证，先看 README、Release 与 Issue 再决定是否采用。"
    ]
   },
@@ -825,14 +695,14 @@
    "url": "https://github.com/sai2fast/zword",
    "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
    "language": "Rust",
-   "stars": 6248,
-   "forks": 772,
-   "period_stars": 365,
-   "age_days": 17.1,
-   "stars_per_day": 365,
+   "stars": 6275,
+   "forks": 777,
+   "period_stars": 364,
+   "age_days": 17.2,
+   "stars_per_day": 364,
    "fork_ratio_pct": 12.4,
-   "pushed_days_ago": 2.4,
-   "potential_score": 87.1,
+   "pushed_days_ago": 2.5,
+   "potential_score": 87.0,
    "created_at": "2026-12-07T06:58:03Z",
    "topics": [],
    "license": "Apache-2.0",
@@ -846,7 +716,7 @@
     "是什么：为 AI Agent 设计的逆向工程引擎，声称能在数秒内反编译整个二进制文件。",
     "亮点：每个结论都要求有原始字节作为证据，对 Agent 幻觉是个很好的约束设计。",
     "适合谁：安全研究、逆向工程师，以及想让 Agent 参与二进制分析的人。",
-    "潜力信号：建仓仅 17.1 天，日均涨星约 +365，Fork 率 12.4%，最近更新在 2.4 天前，潜力分 87.1。",
+    "潜力信号：建仓仅 17.2 天，日均涨星约 +364，Fork 率 12.4%，最近更新在 2.5 天前，潜力分 87.0。",
     "注意：新仓的功能声明未经本站验证，先看 README、Release 与 Issue 再决定是否采用。"
    ]
   },
@@ -855,14 +725,14 @@
    "url": "https://github.com/emberian/swarmholler",
    "description": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
    "language": "Python",
-   "stars": 2611,
-   "forks": 292,
-   "period_stars": 347,
-   "age_days": 7.5,
-   "stars_per_day": 347,
+   "stars": 2623,
+   "forks": 293,
+   "period_stars": 344,
+   "age_days": 7.6,
+   "stars_per_day": 344,
    "fork_ratio_pct": 11.2,
-   "pushed_days_ago": 0.5,
-   "potential_score": 86.7,
+   "pushed_days_ago": 0.6,
+   "potential_score": 86.5,
    "created_at": "2026-12-16T21:24:57Z",
    "topics": [],
    "license": "",
@@ -880,7 +750,7 @@
     "适合谁：需要检索学术文献与图书目录的研究者。",
     "为什么火：新星潜力榜在榜，日均涨星三百多，文献获取始终是刚需。",
     "注意：请只获取你有权使用的内容，优先开放获取渠道，遵守版权与所在地法规。",
-    "潜力信号：建仓仅 7.5 天，日均涨星约 +347，Fork 率 11.2%，最近更新在 0.5 天前，潜力分 86.7。",
+    "潜力信号：建仓仅 7.6 天，日均涨星约 +344，Fork 率 11.2%，最近更新在 0.6 天前，潜力分 86.5。",
     "注意：新仓的功能声明未经本站验证，先看 README、Release 与 Issue 再决定是否采用。"
    ]
   },
@@ -889,14 +759,14 @@
    "url": "https://github.com/whstudio123/ChipCell",
    "description": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.",
    "language": "C",
-   "stars": 1117,
-   "forks": 218,
-   "period_stars": 371,
-   "age_days": 3.0,
-   "stars_per_day": 371,
-   "fork_ratio_pct": 19.5,
-   "pushed_days_ago": 2.2,
-   "potential_score": 86.6,
+   "stars": 1126,
+   "forks": 221,
+   "period_stars": 363,
+   "age_days": 3.1,
+   "stars_per_day": 363,
+   "fork_ratio_pct": 19.6,
+   "pushed_days_ago": 2.3,
+   "potential_score": 86.4,
    "created_at": "2026-12-21T10:00:52Z",
    "topics": [],
    "license": "GPL-3.0",
@@ -912,7 +782,7 @@
     "亮点：把蜂窝基站压到单片机上，嵌入式与射频玩家很难不点进来看看。",
     "适合谁：嵌入式、通信协议与软件无线电方向的工程师和极客。",
     "注意：涉及蜂窝频段与基站功能，复现前先确认当地无线电法规与测试环境合规。",
-    "潜力信号：建仓仅 3.0 天，日均涨星约 +371，Fork 率 19.5%，最近更新在 2.2 天前，潜力分 86.6。",
+    "潜力信号：建仓仅 3.1 天，日均涨星约 +363，Fork 率 19.6%，最近更新在 2.3 天前，潜力分 86.4。",
     "注意：新仓的功能声明未经本站验证，先看 README、Release 与 Issue 再决定是否采用。"
    ]
   },
@@ -921,14 +791,14 @@
    "url": "https://github.com/SirilLM/siri-llm",
    "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
    "language": "JavaScript",
-   "stars": 2735,
-   "forks": 314,
-   "period_stars": 349,
-   "age_days": 7.8,
-   "stars_per_day": 349,
+   "stars": 2740,
+   "forks": 315,
+   "period_stars": 345,
+   "age_days": 7.9,
+   "stars_per_day": 345,
    "fork_ratio_pct": 11.5,
-   "pushed_days_ago": 4.3,
-   "potential_score": 86.2,
+   "pushed_days_ago": 4.4,
+   "potential_score": 86.1,
    "created_at": "2026-12-16T14:01:50Z",
    "topics": [],
    "license": "MIT",
@@ -946,7 +816,7 @@
     "适合谁：想改造 iPhone 助手体验、愿意动手配置的玩家与开发者。",
     "为什么火：新星潜力榜在榜，日均涨星三百多，Siri 换脑的话题自带流量。",
     "注意：涉及系统助手改造，先看清实现方式与账号、隐私风险再上手。",
-    "潜力信号：建仓仅 7.8 天，日均涨星约 +349，Fork 率 11.5%，最近更新在 4.3 天前，潜力分 86.2。",
+    "潜力信号：建仓仅 7.9 天，日均涨星约 +345，Fork 率 11.5%，最近更新在 4.4 天前，潜力分 86.1。",
     "注意：新仓的功能声明未经本站验证，先看 README、Release 与 Issue 再决定是否采用。"
    ]
   },
@@ -955,14 +825,14 @@
    "url": "https://github.com/PycKamil/skyfall",
    "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
    "language": "Swift",
-   "stars": 2336,
-   "forks": 134,
-   "period_stars": 522,
-   "age_days": 4.5,
-   "stars_per_day": 522,
-   "fork_ratio_pct": 5.7,
-   "pushed_days_ago": 0.0,
-   "potential_score": 83.8,
+   "stars": 2402,
+   "forks": 143,
+   "period_stars": 525,
+   "age_days": 4.6,
+   "stars_per_day": 525,
+   "fork_ratio_pct": 6.0,
+   "pushed_days_ago": 0.1,
+   "potential_score": 84.0,
    "created_at": "2026-12-19T22:45:06Z",
    "topics": [],
    "license": "MIT",
@@ -978,7 +848,45 @@
     "亮点：主打数据不发送到云端，在本机完成屏幕理解，Swift 实现、MIT 协议，和云端电脑操作方案形成鲜明对比。",
     "适合谁：关注隐私的 Mac 用户，以及想研究本地 computer-use Agent 如何落地的开发者。",
     "注意：这类工具涉及屏幕读取与操作建议，试用前先确认它申请的系统权限与实际执行范围。",
-    "潜力信号：建仓仅 4.5 天，日均涨星约 +522，Fork 率 5.7%，最近更新在 0.0 天前，潜力分 83.8。",
+    "潜力信号：建仓仅 4.6 天，日均涨星约 +525，Fork 率 6.0%，最近更新在 0.1 天前，潜力分 84.0。",
+    "注意：新仓的功能声明未经本站验证，先看 README、Release 与 Issue 再决定是否采用。"
+   ]
+  },
+  {
+   "full_name": "imetn/homelab-os",
+   "url": "https://github.com/imetn/homelab-os",
+   "description": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways",
+   "language": "Go",
+   "stars": 384,
+   "forks": 46,
+   "period_stars": 322,
+   "age_days": 1.2,
+   "stars_per_day": 322,
+   "fork_ratio_pct": 12.0,
+   "pushed_days_ago": 0.3,
+   "potential_score": 83.5,
+   "created_at": "2026-12-23T07:48:23Z",
+   "topics": [
+    "homelab",
+    "mihomo",
+    "openwrt",
+    "router",
+    "self-hosted"
+   ],
+   "license": "NOASSERTION",
+   "zh_desc": "为 OpenWrt 家用网关打造的自托管控制台，Go 实现",
+   "intro_zh": [
+    "是什么：一个自托管的 OpenWrt 家用网关控制台，面向 homelab 与家庭路由器场景，仓库主题包含 OpenWrt、router、self-hosted 与 mihomo。",
+    "亮点：用 Go 实现，定位是给家用网关一个统一的控制台入口，把网关管理收拢到自托管面板里。",
+    "适合谁：在家跑 OpenWrt 软路由或 homelab 网关、想自己掌控网关管理界面的人。",
+    "注意：网关与代理相关配置涉及网络访问合规与家庭网络安全，部署前先核对权限与暴露面、遵守当地法规，不要把管理面直接暴露到公网。"
+   ],
+   "intro": [
+    "是什么：一个自托管的 OpenWrt 家用网关控制台，面向 homelab 与家庭路由器场景，仓库主题包含 OpenWrt、router、self-hosted 与 mihomo。",
+    "亮点：用 Go 实现，定位是给家用网关一个统一的控制台入口，把网关管理收拢到自托管面板里。",
+    "适合谁：在家跑 OpenWrt 软路由或 homelab 网关、想自己掌控网关管理界面的人。",
+    "注意：网关与代理相关配置涉及网络访问合规与家庭网络安全，部署前先核对权限与暴露面、遵守当地法规，不要把管理面直接暴露到公网。",
+    "潜力信号：建仓仅 1.2 天，日均涨星约 +322，Fork 率 12.0%，最近更新在 0.3 天前，潜力分 83.5。",
     "注意：新仓的功能声明未经本站验证，先看 README、Release 与 Issue 再决定是否采用。"
    ]
   },
@@ -987,14 +895,14 @@
    "url": "https://github.com/nexu-io/opengame",
    "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
    "language": "TypeScript",
-   "stars": 7579,
+   "stars": 7591,
    "forks": 1141,
    "period_stars": 261,
-   "age_days": 29.0,
+   "age_days": 29.1,
    "stars_per_day": 261,
-   "fork_ratio_pct": 15.1,
-   "pushed_days_ago": 0,
-   "potential_score": 83.6,
+   "fork_ratio_pct": 15.0,
+   "pushed_days_ago": 0.0,
+   "potential_score": 83.5,
    "created_at": "2026-11-25T10:35:45Z",
    "topics": [
     "agent-skills",
@@ -1029,7 +937,7 @@
     "是什么：主打用 AI 做游戏的 Super Game Agent，支持 Unity 与 Unreal，面向 20 多种编码 Agent。",
     "亮点：仓库称内置 100 多个爆款游戏的模板与经验，卖点是从想法到可玩的完整链路。",
     "适合谁：独立游戏开发者，以及想用 Agent 快速验证游戏玩法的人。",
-    "潜力信号：建仓仅 29.0 天，日均涨星约 +261，Fork 率 15.1%，最近更新在 0 天前，潜力分 83.6。",
+    "潜力信号：建仓仅 29.1 天，日均涨星约 +261，Fork 率 15.0%，最近更新在 0.0 天前，潜力分 83.5。",
     "注意：新仓的功能声明未经本站验证，先看 README、Release 与 Issue 再决定是否采用。"
    ]
   },
@@ -1038,14 +946,14 @@
    "url": "https://github.com/petergpt/cpp-3d-styles",
    "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
    "language": "C++",
-   "stars": 2891,
-   "forks": 395,
-   "period_stars": 227,
-   "age_days": 12.7,
-   "stars_per_day": 227,
+   "stars": 2898,
+   "forks": 397,
+   "period_stars": 226,
+   "age_days": 12.8,
+   "stars_per_day": 226,
    "fork_ratio_pct": 13.7,
-   "pushed_days_ago": 4.0,
-   "potential_score": 83.4,
+   "pushed_days_ago": 4.1,
+   "potential_score": 83.3,
    "created_at": "2026-12-11T16:31:45Z",
    "topics": [],
    "license": "MIT",
@@ -1059,46 +967,42 @@
     "是什么：收录 630 种动画风格与 15 部较长短片的 C++ 项目，可以逐个研究镜头与动效实现。",
     "亮点：量大且成体系，适合当动效灵感库和学习材料翻。",
     "适合谁：图形程序员、动效设计师与做产品宣传片的人。",
-    "潜力信号：建仓仅 12.7 天，日均涨星约 +227，Fork 率 13.7%，最近更新在 4.0 天前，潜力分 83.4。",
+    "潜力信号：建仓仅 12.8 天，日均涨星约 +226，Fork 率 13.7%，最近更新在 4.1 天前，潜力分 83.3。",
     "注意：新仓的功能声明未经本站验证，先看 README、Release 与 Issue 再决定是否采用。"
    ]
   },
   {
-   "full_name": "imetn/homelab-os",
-   "url": "https://github.com/imetn/homelab-os",
-   "description": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways",
+   "full_name": "Reukix/Reloc2",
+   "url": "https://github.com/Reukix/Reloc2",
+   "description": "Reloc (SSL By Pass): CVE-2026-114015 + Apple network location rewriting proxy",
    "language": "Go",
-   "stars": 344,
-   "forks": 41,
-   "period_stars": 312,
-   "age_days": 1.1,
-   "stars_per_day": 312,
-   "fork_ratio_pct": 11.9,
-   "pushed_days_ago": 0.2,
-   "potential_score": 82.6,
-   "created_at": "2026-12-23T07:48:23Z",
-   "topics": [
-    "homelab",
-    "mihomo",
-    "openwrt",
-    "router",
-    "self-hosted"
-   ],
-   "license": "NOASSERTION",
-   "zh_desc": "为 OpenWrt 家用网关打造的自托管控制台，Go 实现",
+   "stars": 525,
+   "forks": 138,
+   "period_stars": 323,
+   "age_days": 1.6,
+   "stars_per_day": 323,
+   "fork_ratio_pct": 26.3,
+   "pushed_days_ago": 1.2,
+   "potential_score": 82.8,
+   "created_at": "2026-12-22T21:23:53Z",
+   "topics": [],
+   "license": "AGPL-3.0",
+   "zh_desc": "Go 实现的 Apple 网络定位改写代理，涉及 SSL 绕过与漏洞利用",
    "intro_zh": [
-    "是什么：一个自托管的 OpenWrt 家用网关控制台，面向 homelab 与家庭路由器场景，仓库主题包含 OpenWrt、router、self-hosted 与 mihomo。",
-    "亮点：用 Go 实现，定位是给家用网关一个统一的控制台入口，把网关管理收拢到自托管面板里。",
-    "适合谁：在家跑 OpenWrt 软路由或 homelab 网关、想自己掌控网关管理界面的人。",
-    "注意：网关与代理相关配置涉及网络访问合规与家庭网络安全，部署前先核对权限与暴露面、遵守当地法规，不要把管理面直接暴露到公网。"
+    "是什么：Reloc2 是一个用 Go 写的代理项目，英文描述称其可改写 Apple 的网络定位，并关联 SSL 绕过与编号 CVE-2026-114015 的漏洞。",
+    "亮点：仓库采用 AGPL-3.0 许可证，定位非常聚焦，就是围绕网络定位改写这一件事；具体实现方式需以仓库代码和文档为准，榜单描述未展开更多功能。",
+    "适合谁：只适合在自有设备和明确授权环境里做安全研究、复现与防御验证的人，不适合拿来日常改定位使用。",
+    "为什么火：它新建仅约一天就冲上新星潜力榜，累计三百多星、Fork 比例偏高，说明不少人在围观或复现这个新出现的绕过思路。",
+    "注意：SSL 绕过和定位改写可能违反平台服务条款，也可能触及法律法规；切勿用于欺骗定位、绕过风控或未经授权的访问，验证后应关注官方修复与证书校验等防御措施。"
    ],
    "intro": [
-    "是什么：一个自托管的 OpenWrt 家用网关控制台，面向 homelab 与家庭路由器场景，仓库主题包含 OpenWrt、router、self-hosted 与 mihomo。",
-    "亮点：用 Go 实现，定位是给家用网关一个统一的控制台入口，把网关管理收拢到自托管面板里。",
-    "适合谁：在家跑 OpenWrt 软路由或 homelab 网关、想自己掌控网关管理界面的人。",
-    "注意：网关与代理相关配置涉及网络访问合规与家庭网络安全，部署前先核对权限与暴露面、遵守当地法规，不要把管理面直接暴露到公网。",
-    "潜力信号：建仓仅 1.1 天，日均涨星约 +312，Fork 率 11.9%，最近更新在 0.2 天前，潜力分 82.6。",
-    "注意：新仓的功能声明未经本站验证，先看 README、Release 与 Issue 再决定是否采用。"
+    "是什么：Reloc2 是一个用 Go 写的代理项目，英文描述称其可改写 Apple 的网络定位，并关联 SSL 绕过与编号 CVE-2026-114015 的漏洞。",
+    "亮点：仓库采用 AGPL-3.0 许可证，定位非常聚焦，就是围绕网络定位改写这一件事；具体实现方式需以仓库代码和文档为准，榜单描述未展开更多功能。",
+    "适合谁：只适合在自有设备和明确授权环境里做安全研究、复现与防御验证的人，不适合拿来日常改定位使用。",
+    "为什么火：它新建仅约一天就冲上新星潜力榜，累计三百多星、Fork 比例偏高，说明不少人在围观或复现这个新出现的绕过思路。",
+    "注意：SSL 绕过和定位改写可能违反平台服务条款，也可能触及法律法规；切勿用于欺骗定位、绕过风控或未经授权的访问，验证后应关注官方修复与证书校验等防御措施。",
+    "潜力信号：建仓仅 1.6 天，日均涨星约 +323，Fork 率 26.3%，最近更新在 1.2 天前，潜力分 82.8。",
+    "注意：新仓的功能声明未经本站验证，先看 README、Release 与 Issue 再决定是否采用；Fork 率异常高，也要留意刷量可能。"
    ]
   },
   {
@@ -1106,14 +1010,14 @@
    "url": "https://github.com/TiElixir/blender-anything",
    "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
    "language": "Python",
-   "stars": 2120,
-   "forks": 168,
-   "period_stars": 269,
-   "age_days": 7.9,
-   "stars_per_day": 269,
+   "stars": 2126,
+   "forks": 169,
+   "period_stars": 266,
+   "age_days": 8.0,
+   "stars_per_day": 266,
    "fork_ratio_pct": 7.9,
-   "pushed_days_ago": 0.1,
-   "potential_score": 82.3,
+   "pushed_days_ago": 0.2,
+   "potential_score": 82.2,
    "created_at": "2026-12-16T12:56:18Z",
    "topics": [
     "3d-reconstruction",
@@ -1134,7 +1038,7 @@
     "是什么：用手机拍摄一个地方，就能在 Blender 里按真实尺寸还原的 Agent Skill。",
     "亮点：强调先测量、再标注猜测部分，空间还原里最怕的尺寸失真被正面处理。",
     "适合谁：三维建模、空间设计与 Blender 工作流玩家。",
-    "潜力信号：建仓仅 7.9 天，日均涨星约 +269，Fork 率 7.9%，最近更新在 0.1 天前，潜力分 82.3。",
+    "潜力信号：建仓仅 8.0 天，日均涨星约 +266，Fork 率 7.9%，最近更新在 0.2 天前，潜力分 82.2。",
     "注意：新仓的功能声明未经本站验证，先看 README、Release 与 Issue 再决定是否采用。"
    ]
   },
@@ -1143,10 +1047,10 @@
    "url": "https://github.com/stencil-hq/tern",
    "description": "⌥ Terminal with the workspace wired in. Built by Stencil Labs.",
    "language": "Rust",
-   "stars": 3111,
-   "forks": 308,
+   "stars": 3128,
+   "forks": 309,
    "period_stars": 201,
-   "age_days": 15.5,
+   "age_days": 15.6,
    "stars_per_day": 201,
    "fork_ratio_pct": 9.9,
    "pushed_days_ago": 0.0,
@@ -1174,42 +1078,8 @@
     "是什么：Stencil Labs 出品的终端工具，主打把整个工作区接进终端里操作。",
     "亮点：终端赛道很卷，新玩家敢进场通常有自己的交互想法，值得看它怎么做。",
     "适合谁：重度终端用户与开发者工具爱好者。",
-    "潜力信号：建仓仅 15.5 天，日均涨星约 +201，Fork 率 9.9%，最近更新在 0.0 天前，潜力分 82.1。",
+    "潜力信号：建仓仅 15.6 天，日均涨星约 +201，Fork 率 9.9%，最近更新在 0.0 天前，潜力分 82.1。",
     "注意：新仓的功能声明未经本站验证，先看 README、Release 与 Issue 再决定是否采用。"
-   ]
-  },
-  {
-   "full_name": "Reukix/Reloc2",
-   "url": "https://github.com/Reukix/Reloc2",
-   "description": "Reloc (SSL By Pass): CVE-2026-114015 + Apple network location rewriting proxy",
-   "language": "Go",
-   "stars": 469,
-   "forks": 126,
-   "period_stars": 305,
-   "age_days": 1.5,
-   "stars_per_day": 305,
-   "fork_ratio_pct": 26.9,
-   "pushed_days_ago": 1.1,
-   "potential_score": 82.0,
-   "created_at": "2026-12-22T21:23:53Z",
-   "topics": [],
-   "license": "AGPL-3.0",
-   "zh_desc": "Go 实现的 Apple 网络定位改写代理，涉及 SSL 绕过与漏洞利用",
-   "intro_zh": [
-    "是什么：Reloc2 是一个用 Go 写的代理项目，英文描述称其可改写 Apple 的网络定位，并关联 SSL 绕过与编号 CVE-2026-114015 的漏洞。",
-    "亮点：仓库采用 AGPL-3.0 许可证，定位非常聚焦，就是围绕网络定位改写这一件事；具体实现方式需以仓库代码和文档为准，榜单描述未展开更多功能。",
-    "适合谁：只适合在自有设备和明确授权环境里做安全研究、复现与防御验证的人，不适合拿来日常改定位使用。",
-    "为什么火：它新建仅约一天就冲上新星潜力榜，累计三百多星、Fork 比例偏高，说明不少人在围观或复现这个新出现的绕过思路。",
-    "注意：SSL 绕过和定位改写可能违反平台服务条款，也可能触及法律法规；切勿用于欺骗定位、绕过风控或未经授权的访问，验证后应关注官方修复与证书校验等防御措施。"
-   ],
-   "intro": [
-    "是什么：Reloc2 是一个用 Go 写的代理项目，英文描述称其可改写 Apple 的网络定位，并关联 SSL 绕过与编号 CVE-2026-114015 的漏洞。",
-    "亮点：仓库采用 AGPL-3.0 许可证，定位非常聚焦，就是围绕网络定位改写这一件事；具体实现方式需以仓库代码和文档为准，榜单描述未展开更多功能。",
-    "适合谁：只适合在自有设备和明确授权环境里做安全研究、复现与防御验证的人，不适合拿来日常改定位使用。",
-    "为什么火：它新建仅约一天就冲上新星潜力榜，累计三百多星、Fork 比例偏高，说明不少人在围观或复现这个新出现的绕过思路。",
-    "注意：SSL 绕过和定位改写可能违反平台服务条款，也可能触及法律法规；切勿用于欺骗定位、绕过风控或未经授权的访问，验证后应关注官方修复与证书校验等防御措施。",
-    "潜力信号：建仓仅 1.5 天，日均涨星约 +305，Fork 率 26.9%，最近更新在 1.1 天前，潜力分 82.0。",
-    "注意：新仓的功能声明未经本站验证，先看 README、Release 与 Issue 再决定是否采用；Fork 率异常高，也要留意刷量可能。"
    ]
   },
   {
@@ -1217,14 +1087,14 @@
    "url": "https://github.com/anshpay/simbox",
    "description": "Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.",
    "language": "Python",
-   "stars": 3771,
+   "stars": 3774,
    "forks": 341,
-   "period_stars": 237,
-   "age_days": 15.9,
-   "stars_per_day": 237,
+   "period_stars": 235,
+   "age_days": 16.0,
+   "stars_per_day": 235,
    "fork_ratio_pct": 9.0,
    "pushed_days_ago": 0.0,
-   "potential_score": 81.6,
+   "potential_score": 81.5,
    "created_at": "2026-12-08T11:49:20Z",
    "topics": [
     "apple",
@@ -1251,7 +1121,7 @@
     "是什么：开源的移动与苹果开发执行基础设施，覆盖 Linux x86sim/KVM/安卓，以及远程 Mac 与真机设备网格。",
     "亮点：把模拟器、虚拟化与真机调度收进一套执行层，CI 场景很对口。",
     "适合谁：做移动端 CI、云真机与开发基础设施的团队。",
-    "潜力信号：建仓仅 15.9 天，日均涨星约 +237，Fork 率 9.0%，最近更新在 0.0 天前，潜力分 81.6。",
+    "潜力信号：建仓仅 16.0 天，日均涨星约 +235，Fork 率 9.0%，最近更新在 0.0 天前，潜力分 81.5。",
     "注意：新仓的功能声明未经本站验证，先看 README、Release 与 Issue 再决定是否采用。"
    ]
   },
@@ -1260,14 +1130,14 @@
    "url": "https://github.com/MiG-NJU/MiniSkydive",
    "description": "✨✨MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
    "language": "Python",
-   "stars": 1098,
-   "forks": 133,
-   "period_stars": 135,
+   "stars": 1124,
+   "forks": 136,
+   "period_stars": 136,
    "age_days": 8.2,
-   "stars_per_day": 135,
+   "stars_per_day": 136,
    "fork_ratio_pct": 12.1,
-   "pushed_days_ago": 0.1,
-   "potential_score": 80.6,
+   "pushed_days_ago": 0.2,
+   "potential_score": 80.7,
    "created_at": "2026-12-16T06:32:18Z",
    "topics": [],
    "license": "Apache-2.0",
@@ -1281,7 +1151,7 @@
     "是什么：MiniSkydive 是一个开源探索项目，方向是面向实时电脑使用与交互的全双工（full-duplex）Agent，代码以 Python 为主，Apache-2.0 协议。",
     "亮点：它把重点放在“全双工”和“实时交互”上，探索 Agent 在操作电脑的同时如何持续与人交互，而不是只做单轮指令执行。",
     "适合谁：研究 computer-use Agent、实时人机交互，或想跟踪全双工 Agent 这一新方向的开发者与研究者。",
-    "潜力信号：建仓仅 8.2 天，日均涨星约 +135，Fork 率 12.1%，最近更新在 0.1 天前，潜力分 80.6。",
+    "潜力信号：建仓仅 8.2 天，日均涨星约 +136，Fork 率 12.1%，最近更新在 0.2 天前，潜力分 80.7。",
     "注意：新仓的功能声明未经本站验证，先看 README、Release 与 Issue 再决定是否采用。"
    ]
   }
@@ -1292,8 +1162,8 @@
    "url": "https://github.com/Leonxlnx/cinetic",
    "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
    "language": "TypeScript",
-   "stars": 11975,
-   "forks": 742,
+   "stars": 12045,
+   "forks": 750,
    "period_stars": 9219,
    "zh_desc": "由编码 Agent 导演、用代码制作电影级发布影片与动效",
    "intro_zh": [
@@ -1310,58 +1180,12 @@
    ]
   },
   {
-   "full_name": "openai/plugins",
-   "url": "https://github.com/openai/plugins",
-   "description": "OpenAI Plugins",
-   "language": "JavaScript",
-   "stars": 13007,
-   "forks": 1510,
-   "period_stars": 3459,
-   "zh_desc": "OpenAI 官方插件仓库，汇集其插件生态资源",
-   "intro_zh": [
-    "是什么：OpenAI 的 Plugins 仓库，周榜与月榜双上榜。",
-    "亮点：官方维护，插件生态的权威入口。",
-    "适合谁：关注 OpenAI 插件生态的开发者。",
-    "为什么火：月榜涨星近四千，官方仓库自带流量。",
-    "注意：榜单描述信息较少，具体内容请查阅仓库。"
-   ],
-   "intro": [
-    "是什么：OpenAI 的 Plugins 仓库，周榜与月榜双上榜。",
-    "亮点：官方维护，插件生态的权威入口。",
-    "适合谁：关注 OpenAI 插件生态的开发者。",
-    "为什么火：月榜涨星近四千，官方仓库自带流量。",
-    "注意：榜单描述信息较少，具体内容请查阅仓库。"
-   ]
-  },
-  {
-   "full_name": "shanraisshan/claude-code-best-practice",
-   "url": "https://github.com/shanraisshan/claude-code-best-practice",
-   "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-   "language": "HTML",
-   "stars": 75562,
-   "forks": 7310,
-   "period_stars": 4733,
-   "zh_desc": "从氛围编程到 Agent 工程的 Claude Code 最佳实践",
-   "intro_zh": [
-    "是什么：总结 Claude Code 最佳实践的仓库，主张从 vibe coding 走向 agentic engineering。",
-    "亮点：实践导向，总星数超过七万，是社区里流传很广的经验合集。",
-    "适合谁：重度使用 Claude Code、想提升工程化水平的开发者。",
-    "为什么火：周榜涨星近五千，Claude Code 用户基数大、经验类内容需求强。"
-   ],
-   "intro": [
-    "是什么：总结 Claude Code 最佳实践的仓库，主张从 vibe coding 走向 agentic engineering。",
-    "亮点：实践导向，总星数超过七万，是社区里流传很广的经验合集。",
-    "适合谁：重度使用 Claude Code、想提升工程化水平的开发者。",
-    "为什么火：周榜涨星近五千，Claude Code 用户基数大、经验类内容需求强。"
-   ]
-  },
-  {
    "full_name": "deepseek-ai/3FS",
    "url": "https://github.com/deepseek-ai/3FS",
    "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
    "language": "C++",
-   "stars": 12629,
-   "forks": 1324,
+   "stars": 12644,
+   "forks": 1325,
    "period_stars": 1847,
    "zh_desc": "为 AI 训练与推理负载设计的高性能分布式文件系统",
    "intro_zh": [
@@ -1382,8 +1206,8 @@
    "url": "https://github.com/fastrepl/anarlog",
    "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
    "language": "Rust",
-   "stars": 13886,
-   "forks": 1040,
+   "stars": 13917,
+   "forks": 1042,
    "period_stars": 3416,
    "zh_desc": "本地优先的开源 AI 会议记事本，注重隐私",
    "intro_zh": [
@@ -1400,71 +1224,25 @@
    ]
   },
   {
-   "full_name": "google-gemini/gemini-skills",
-   "url": "https://github.com/google-gemini/gemini-skills",
-   "description": "Skills for the Gemini API, SDK and model/agent interactions",
-   "language": "Python",
-   "stars": 7971,
-   "forks": 788,
-   "period_stars": 2498,
-   "zh_desc": "面向 Gemini API 与 SDK 的官方技能集合",
+   "full_name": "shanraisshan/claude-code-best-practice",
+   "url": "https://github.com/shanraisshan/claude-code-best-practice",
+   "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+   "language": "HTML",
+   "stars": 75581,
+   "forks": 7313,
+   "period_stars": 4733,
+   "zh_desc": "从氛围编程到 Agent 工程的 Claude Code 最佳实践",
    "intro_zh": [
-    "是什么：为 Gemini API、SDK 以及模型/Agent 交互准备的 Skills。",
-    "亮点：Google 官方维护，与 Gemini 生态对应。",
-    "适合谁：基于 Gemini 做开发、想给 Agent 装技能的开发者。",
-    "为什么火：周榜涨星两千二百余，官方技能仓库受追捧。"
+    "是什么：总结 Claude Code 最佳实践的仓库，主张从 vibe coding 走向 agentic engineering。",
+    "亮点：实践导向，总星数超过七万，是社区里流传很广的经验合集。",
+    "适合谁：重度使用 Claude Code、想提升工程化水平的开发者。",
+    "为什么火：周榜涨星近五千，Claude Code 用户基数大、经验类内容需求强。"
    ],
    "intro": [
-    "是什么：为 Gemini API、SDK 以及模型/Agent 交互准备的 Skills。",
-    "亮点：Google 官方维护，与 Gemini 生态对应。",
-    "适合谁：基于 Gemini 做开发、想给 Agent 装技能的开发者。",
-    "为什么火：周榜涨星两千二百余，官方技能仓库受追捧。"
-   ]
-  },
-  {
-   "full_name": "BitterSecurity/Decepticon",
-   "url": "https://github.com/BitterSecurity/Decepticon",
-   "description": "Autonomous Hacking Agent for Red Team",
-   "language": "Python",
-   "stars": 23361,
-   "forks": 3967,
-   "period_stars": 5794,
-   "zh_desc": "面向红队的自主黑客 Agent 安全工具",
-   "intro_zh": [
-    "是什么：为红队打造的自主 Hacking Agent。",
-    "亮点：把攻击流程 Agent 化，周榜涨星超过八千五，势头很猛。",
-    "适合谁：红队与进攻性安全研究者。",
-    "为什么火：自主攻击 Agent 是安全圈最热的方向之一。",
-    "注意：仅限授权测试与研究场景。"
-   ],
-   "intro": [
-    "是什么：为红队打造的自主 Hacking Agent。",
-    "亮点：把攻击流程 Agent 化，周榜涨星超过八千五，势头很猛。",
-    "适合谁：红队与进攻性安全研究者。",
-    "为什么火：自主攻击 Agent 是安全圈最热的方向之一。",
-    "注意：仅限授权测试与研究场景。"
-   ]
-  },
-  {
-   "full_name": "Ray-lea/Argus",
-   "url": "https://github.com/Ray-lea/Argus",
-   "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-   "language": "Rust",
-   "stars": 35419,
-   "forks": 1154,
-   "period_stars": 11651,
-   "zh_desc": "Rust 与 GPUI 打造的现代 Windows 任务管理器",
-   "intro_zh": [
-    "是什么：现代化的 Windows 任务管理器，用 Rust 和 GPUI Kit 构建。",
-    "亮点：原生性能加现代 UI，周榜涨星超过一万一，爆发力强。",
-    "适合谁：Windows 用户与 Rust 桌面应用开发者。",
-    "为什么火：系统工具做得好看又快，容易引发自来水传播。"
-   ],
-   "intro": [
-    "是什么：现代化的 Windows 任务管理器，用 Rust 和 GPUI Kit 构建。",
-    "亮点：原生性能加现代 UI，周榜涨星超过一万一，爆发力强。",
-    "适合谁：Windows 用户与 Rust 桌面应用开发者。",
-    "为什么火：系统工具做得好看又快，容易引发自来水传播。"
+    "是什么：总结 Claude Code 最佳实践的仓库，主张从 vibe coding 走向 agentic engineering。",
+    "亮点：实践导向，总星数超过七万，是社区里流传很广的经验合集。",
+    "适合谁：重度使用 Claude Code、想提升工程化水平的开发者。",
+    "为什么火：周榜涨星近五千，Claude Code 用户基数大、经验类内容需求强。"
    ]
   },
   {
@@ -1472,8 +1250,8 @@
    "url": "https://github.com/kalil0321/reverse-api-engineer",
    "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
    "language": "Python",
-   "stars": 9174,
-   "forks": 882,
+   "stars": 9307,
+   "forks": 890,
    "period_stars": 2748,
    "zh_desc": "把任意网站逆向成带类型 API 客户端的工具",
    "intro_zh": [
@@ -1492,27 +1270,71 @@
    ]
   },
   {
-   "full_name": "commaai/openpilot",
-   "url": "https://github.com/commaai/openpilot",
-   "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+   "full_name": "google-gemini/gemini-skills",
+   "url": "https://github.com/google-gemini/gemini-skills",
+   "description": "Skills for the Gemini API, SDK and model/agent interactions",
    "language": "Python",
-   "stars": 66701,
-   "forks": 11703,
-   "period_stars": 1937,
-   "zh_desc": "机器人操作系统，可升级三百余款车型的辅助驾驶",
+   "stars": 7985,
+   "forks": 793,
+   "period_stars": 2498,
+   "zh_desc": "面向 Gemini API 与 SDK 的官方技能集合",
    "intro_zh": [
-    "是什么：comma.ai 的 openpilot，定位为机器人操作系统，目前可升级 300+ 款支持车型的驾驶辅助系统。",
-    "亮点：开源自动驾驶的代表项目，总星数超过六万六。",
-    "适合谁：自动驾驶爱好者与机器人方向开发者。",
-    "为什么火：开源智驾长期话题，周榜仍在涨星。",
-    "注意：涉及行车安全，改装与使用需遵守当地法规。"
+    "是什么：为 Gemini API、SDK 以及模型/Agent 交互准备的 Skills。",
+    "亮点：Google 官方维护，与 Gemini 生态对应。",
+    "适合谁：基于 Gemini 做开发、想给 Agent 装技能的开发者。",
+    "为什么火：周榜涨星两千二百余，官方技能仓库受追捧。"
    ],
    "intro": [
-    "是什么：comma.ai 的 openpilot，定位为机器人操作系统，目前可升级 300+ 款支持车型的驾驶辅助系统。",
-    "亮点：开源自动驾驶的代表项目，总星数超过六万六。",
-    "适合谁：自动驾驶爱好者与机器人方向开发者。",
-    "为什么火：开源智驾长期话题，周榜仍在涨星。",
-    "注意：涉及行车安全，改装与使用需遵守当地法规。"
+    "是什么：为 Gemini API、SDK 以及模型/Agent 交互准备的 Skills。",
+    "亮点：Google 官方维护，与 Gemini 生态对应。",
+    "适合谁：基于 Gemini 做开发、想给 Agent 装技能的开发者。",
+    "为什么火：周榜涨星两千二百余，官方技能仓库受追捧。"
+   ]
+  },
+  {
+   "full_name": "openai/plugins",
+   "url": "https://github.com/openai/plugins",
+   "description": "OpenAI Plugins",
+   "language": "JavaScript",
+   "stars": 13018,
+   "forks": 1514,
+   "period_stars": 3459,
+   "zh_desc": "OpenAI 官方插件仓库，汇集其插件生态资源",
+   "intro_zh": [
+    "是什么：OpenAI 的 Plugins 仓库，周榜与月榜双上榜。",
+    "亮点：官方维护，插件生态的权威入口。",
+    "适合谁：关注 OpenAI 插件生态的开发者。",
+    "为什么火：月榜涨星近四千，官方仓库自带流量。",
+    "注意：榜单描述信息较少，具体内容请查阅仓库。"
+   ],
+   "intro": [
+    "是什么：OpenAI 的 Plugins 仓库，周榜与月榜双上榜。",
+    "亮点：官方维护，插件生态的权威入口。",
+    "适合谁：关注 OpenAI 插件生态的开发者。",
+    "为什么火：月榜涨星近四千，官方仓库自带流量。",
+    "注意：榜单描述信息较少，具体内容请查阅仓库。"
+   ]
+  },
+  {
+   "full_name": "Ray-lea/Argus",
+   "url": "https://github.com/Ray-lea/Argus",
+   "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+   "language": "Rust",
+   "stars": 35571,
+   "forks": 1156,
+   "period_stars": 11651,
+   "zh_desc": "Rust 与 GPUI 打造的现代 Windows 任务管理器",
+   "intro_zh": [
+    "是什么：现代化的 Windows 任务管理器，用 Rust 和 GPUI Kit 构建。",
+    "亮点：原生性能加现代 UI，周榜涨星超过一万一，爆发力强。",
+    "适合谁：Windows 用户与 Rust 桌面应用开发者。",
+    "为什么火：系统工具做得好看又快，容易引发自来水传播。"
+   ],
+   "intro": [
+    "是什么：现代化的 Windows 任务管理器，用 Rust 和 GPUI Kit 构建。",
+    "亮点：原生性能加现代 UI，周榜涨星超过一万一，爆发力强。",
+    "适合谁：Windows 用户与 Rust 桌面应用开发者。",
+    "为什么火：系统工具做得好看又快，容易引发自来水传播。"
    ]
   },
   {
@@ -1520,8 +1342,8 @@
    "url": "https://github.com/HKUDS/Vibe-Trading",
    "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
    "language": "Python",
-   "stars": 43274,
-   "forks": 6811,
+   "stars": 43294,
+   "forks": 6814,
    "period_stars": 2785,
    "zh_desc": "号称个人专属交易 Agent 的 AI 交易助手项目",
    "intro_zh": [
@@ -1544,8 +1366,8 @@
    "url": "https://github.com/sickn33/agentic-awesome-skills",
    "description": "3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
    "language": "Python",
-   "stars": 54810,
-   "forks": 7831,
+   "stars": 54826,
+   "forks": 7837,
    "period_stars": 2983,
    "zh_desc": "三千八百余个可复用 AI Agent 技能的大型集合库",
    "intro_zh": [
@@ -1566,8 +1388,8 @@
    "url": "https://github.com/0x4m4/hexstrike-ai",
    "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
    "language": "Python",
-   "stars": 16623,
-   "forks": 3380,
+   "stars": 16637,
+   "forks": 3383,
    "period_stars": 2008,
    "zh_desc": "让 AI Agent 自主调用一百五十余种安全工具的 MCP 服务",
    "intro_zh": [
@@ -1586,25 +1408,93 @@
    ]
   },
   {
-   "full_name": "mattpocock/skills",
-   "url": "https://github.com/mattpocock/skills",
-   "description": "Skills for Real Engineers. Straight from my .agents directory.",
-   "language": "Shell",
-   "stars": 356559,
-   "forks": 30195,
-   "period_stars": 7195,
-   "zh_desc": "来自真实工程师 .agents 目录的实战技能集",
+   "full_name": "anomalyco/rune",
+   "url": "https://github.com/anomalyco/rune",
+   "description": "Rune: Native UI framework",
+   "language": "Rust",
+   "stars": 14353,
+   "forks": 648,
+   "period_stars": 3396,
+   "zh_desc": "用 Rust 打造的原生 UI 框架",
    "intro_zh": [
-    "是什么：Matt Pocock 分享的 Skills，直接来自他自己的 .agents 目录，主打“给真正的工程师”。",
-    "亮点：总星数超过三十五万，Skill 榜头部项目，实战派口碑强。",
-    "适合谁：想参考高手如何配置 Agent 技能的开发者。",
-    "为什么火：周榜与 Skill 榜双上榜，个人品牌加实战内容双驱动。"
+    "是什么：Rune 是一个原生 UI 框架，用 Rust 编写。",
+    "亮点：原生 UI 路线意味着不依赖 Web 渲染层，追求更贴近系统的界面与性能。",
+    "适合谁：关注 Rust GUI 生态、想做原生桌面应用的开发者。",
+    "为什么火：周榜单周新增 3396 星，Rust 原生 UI 一直是社区热点。"
    ],
    "intro": [
-    "是什么：Matt Pocock 分享的 Skills，直接来自他自己的 .agents 目录，主打“给真正的工程师”。",
-    "亮点：总星数超过三十五万，Skill 榜头部项目，实战派口碑强。",
-    "适合谁：想参考高手如何配置 Agent 技能的开发者。",
-    "为什么火：周榜与 Skill 榜双上榜，个人品牌加实战内容双驱动。"
+    "是什么：Rune 是一个原生 UI 框架，用 Rust 编写。",
+    "亮点：原生 UI 路线意味着不依赖 Web 渲染层，追求更贴近系统的界面与性能。",
+    "适合谁：关注 Rust GUI 生态、想做原生桌面应用的开发者。",
+    "为什么火：周榜单周新增 3396 星，Rust 原生 UI 一直是社区热点。"
+   ]
+  },
+  {
+   "full_name": "commaai/openpilot",
+   "url": "https://github.com/commaai/openpilot",
+   "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+   "language": "Python",
+   "stars": 66710,
+   "forks": 11704,
+   "period_stars": 1937,
+   "zh_desc": "机器人操作系统，可升级三百余款车型的辅助驾驶",
+   "intro_zh": [
+    "是什么：comma.ai 的 openpilot，定位为机器人操作系统，目前可升级 300+ 款支持车型的驾驶辅助系统。",
+    "亮点：开源自动驾驶的代表项目，总星数超过六万六。",
+    "适合谁：自动驾驶爱好者与机器人方向开发者。",
+    "为什么火：开源智驾长期话题，周榜仍在涨星。",
+    "注意：涉及行车安全，改装与使用需遵守当地法规。"
+   ],
+   "intro": [
+    "是什么：comma.ai 的 openpilot，定位为机器人操作系统，目前可升级 300+ 款支持车型的驾驶辅助系统。",
+    "亮点：开源自动驾驶的代表项目，总星数超过六万六。",
+    "适合谁：自动驾驶爱好者与机器人方向开发者。",
+    "为什么火：开源智驾长期话题，周榜仍在涨星。",
+    "注意：涉及行车安全，改装与使用需遵守当地法规。"
+   ]
+  },
+  {
+   "full_name": "immich-app/immich",
+   "url": "https://github.com/immich-app/immich",
+   "description": "High performance self-hosted photo and video management solution.",
+   "language": "TypeScript",
+   "stars": 123807,
+   "forks": 8062,
+   "period_stars": 2189,
+   "zh_desc": "高性能的自托管照片与视频管理方案",
+   "intro_zh": [
+    "是什么：Immich 是高性能的自托管照片与视频管理方案，可理解为自己架的私有云相册。",
+    "亮点：数据放在自己服务器上，不依赖商业云相册；总星数已超 12 万，社区成熟。",
+    "适合谁：重视照片隐私、想替代商业云相册的个人与家庭用户。",
+    "为什么火：周榜单周新增 2189 星，自托管相册需求持续增长。"
+   ],
+   "intro": [
+    "是什么：Immich 是高性能的自托管照片与视频管理方案，可理解为自己架的私有云相册。",
+    "亮点：数据放在自己服务器上，不依赖商业云相册；总星数已超 12 万，社区成熟。",
+    "适合谁：重视照片隐私、想替代商业云相册的个人与家庭用户。",
+    "为什么火：周榜单周新增 2189 星，自托管相册需求持续增长。"
+   ]
+  },
+  {
+   "full_name": "NVIDIA/garak",
+   "url": "https://github.com/NVIDIA/garak",
+   "description": "the LLM vulnerability scanner",
+   "language": "Python",
+   "stars": 12948,
+   "forks": 1915,
+   "period_stars": 2364,
+   "zh_desc": "NVIDIA 出品的大语言模型漏洞扫描与安全检测工具",
+   "intro_zh": [
+    "是什么：NVIDIA 出品的 LLM 漏洞扫描器，用于检测大模型的安全弱点。",
+    "亮点：大厂维护、专注 LLM 安全评估，是模型上线前做红队测试的常用工具之一。",
+    "适合谁：做大模型安全、红队测试和合规评估的团队。",
+    "为什么火：日榜涨星破千，LLM 安全需求持续升温。"
+   ],
+   "intro": [
+    "是什么：NVIDIA 出品的 LLM 漏洞扫描器，用于检测大模型的安全弱点。",
+    "亮点：大厂维护、专注 LLM 安全评估，是模型上线前做红队测试的常用工具之一。",
+    "适合谁：做大模型安全、红队测试和合规评估的团队。",
+    "为什么火：日榜涨星破千，LLM 安全需求持续升温。"
    ]
   }
  ],
@@ -1614,8 +1504,8 @@
    "url": "https://github.com/BaaRai/ARTEX",
    "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
    "language": "Go",
-   "stars": 51183,
-   "forks": 18452,
+   "stars": 51271,
+   "forks": 18485,
    "period_stars": 33801,
    "zh_desc": "自托管、模型无关的 AI 自主渗透测试系统",
    "intro_zh": [
@@ -1634,36 +1524,12 @@
    ]
   },
   {
-   "full_name": "openai/plugins",
-   "url": "https://github.com/openai/plugins",
-   "description": "OpenAI Plugins",
-   "language": "JavaScript",
-   "stars": 13007,
-   "forks": 1510,
-   "period_stars": 4867,
-   "zh_desc": "OpenAI 官方插件仓库，汇集其插件生态资源",
-   "intro_zh": [
-    "是什么：OpenAI 的 Plugins 仓库，周榜与月榜双上榜。",
-    "亮点：官方维护，插件生态的权威入口。",
-    "适合谁：关注 OpenAI 插件生态的开发者。",
-    "为什么火：月榜涨星近四千，官方仓库自带流量。",
-    "注意：榜单描述信息较少，具体内容请查阅仓库。"
-   ],
-   "intro": [
-    "是什么：OpenAI 的 Plugins 仓库，周榜与月榜双上榜。",
-    "亮点：官方维护，插件生态的权威入口。",
-    "适合谁：关注 OpenAI 插件生态的开发者。",
-    "为什么火：月榜涨星近四千，官方仓库自带流量。",
-    "注意：榜单描述信息较少，具体内容请查阅仓库。"
-   ]
-  },
-  {
    "full_name": "p-e-w/heretic",
    "url": "https://github.com/p-e-w/heretic",
    "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
    "language": "Python",
-   "stars": 49782,
-   "forks": 11301,
+   "stars": 49791,
+   "forks": 11306,
    "period_stars": 7204,
    "zh_desc": "无需重新训练即可修改语言模型行为与输出倾向的工具",
    "intro_zh": [
@@ -1682,27 +1548,27 @@
    ]
   },
   {
-   "full_name": "elementalsouls/Claude-BugHunter",
-   "url": "https://github.com/elementalsouls/Claude-BugHunter",
-   "description": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-   "language": "Python",
-   "stars": 40671,
-   "forks": 3526,
-   "period_stars": 22094,
-   "zh_desc": "Claude Code 漏洞挖掘技能包，含八十八个技能",
+   "full_name": "openai/plugins",
+   "url": "https://github.com/openai/plugins",
+   "description": "OpenAI Plugins",
+   "language": "JavaScript",
+   "stars": 13018,
+   "forks": 1514,
+   "period_stars": 4867,
+   "zh_desc": "OpenAI 官方插件仓库，汇集其插件生态资源",
    "intro_zh": [
-    "是什么：面向漏洞挖掘与外部红队工作的 Claude Code 技能包，含 88 个技能、17 个斜杠命令。",
-    "亮点：整理了 681 种已披露报告模式，覆盖 24 个核心漏洞类别，并附企业身份与基础设施攻击矩阵。",
-    "适合谁：漏洞赏金猎人、红队与应用安全工程师。",
-    "为什么火：月榜涨星超过两万五，内容密度极高。",
-    "注意：仅限授权的安全研究与测试。"
+    "是什么：OpenAI 的 Plugins 仓库，周榜与月榜双上榜。",
+    "亮点：官方维护，插件生态的权威入口。",
+    "适合谁：关注 OpenAI 插件生态的开发者。",
+    "为什么火：月榜涨星近四千，官方仓库自带流量。",
+    "注意：榜单描述信息较少，具体内容请查阅仓库。"
    ],
    "intro": [
-    "是什么：面向漏洞挖掘与外部红队工作的 Claude Code 技能包，含 88 个技能、17 个斜杠命令。",
-    "亮点：整理了 681 种已披露报告模式，覆盖 24 个核心漏洞类别，并附企业身份与基础设施攻击矩阵。",
-    "适合谁：漏洞赏金猎人、红队与应用安全工程师。",
-    "为什么火：月榜涨星超过两万五，内容密度极高。",
-    "注意：仅限授权的安全研究与测试。"
+    "是什么：OpenAI 的 Plugins 仓库，周榜与月榜双上榜。",
+    "亮点：官方维护，插件生态的权威入口。",
+    "适合谁：关注 OpenAI 插件生态的开发者。",
+    "为什么火：月榜涨星近四千，官方仓库自带流量。",
+    "注意：榜单描述信息较少，具体内容请查阅仓库。"
    ]
   },
   {
@@ -1710,8 +1576,8 @@
    "url": "https://github.com/stablyai/orca",
    "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
    "language": "TypeScript",
-   "stars": 209484,
-   "forks": 13596,
+   "stars": 209756,
+   "forks": 13615,
    "period_stars": 74100,
    "zh_desc": "用自有 AI 订阅运行一支机器人舰队的多端调度平台",
    "intro_zh": [
@@ -1728,12 +1594,34 @@
    ]
   },
   {
+   "full_name": "langbot-app/LangBot",
+   "url": "https://github.com/langbot-app/LangBot",
+   "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+   "language": "Python",
+   "stars": 26845,
+   "forks": 2534,
+   "period_stars": 7733,
+   "zh_desc": "让 AI 在各类聊天平台里干活的 Agent 框架",
+   "intro_zh": [
+    "是什么：LangBot 是让 AI 在对话里干活的 Agent 框架，支持 Workflow、Agent、知识库与插件。",
+    "亮点：机器人可接入 Discord、Slack、LINE、Telegram、企业微信、飞书、钉钉、QQ、WhatsApp、Matrix 等，并集成 ChatGPT、DeepSeek、Dify、n8n、Claude、Gemini、Ollama 等众多模型与平台。",
+    "适合谁：想在现有聊天工具里部署 AI 助手的个人与团队。",
+    "为什么火：月榜单月新增 7733 星，多平台加多模型的组合正中需求。"
+   ],
+   "intro": [
+    "是什么：LangBot 是让 AI 在对话里干活的 Agent 框架，支持 Workflow、Agent、知识库与插件。",
+    "亮点：机器人可接入 Discord、Slack、LINE、Telegram、企业微信、飞书、钉钉、QQ、WhatsApp、Matrix 等，并集成 ChatGPT、DeepSeek、Dify、n8n、Claude、Gemini、Ollama 等众多模型与平台。",
+    "适合谁：想在现有聊天工具里部署 AI 助手的个人与团队。",
+    "为什么火：月榜单月新增 7733 星，多平台加多模型的组合正中需求。"
+   ]
+  },
+  {
    "full_name": "mvanhorn/last30days-skill",
    "url": "https://github.com/mvanhorn/last30days-skill",
    "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
    "language": "Python",
-   "stars": 87220,
-   "forks": 7757,
+   "stars": 87248,
+   "forks": 7759,
    "period_stars": 14246,
    "zh_desc": "跨十五余个来源做社交调研的 Agent 搜索技能",
    "intro_zh": [
@@ -1754,8 +1642,8 @@
    "url": "https://github.com/VoltAgent/awesome-design-md",
    "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
    "language": "",
-   "stars": 145440,
-   "forks": 15570,
+   "stars": 145500,
+   "forks": 15580,
    "period_stars": 16540,
    "zh_desc": "知名品牌设计系统 DESIGN.md 文件分析合集",
    "intro_zh": [
@@ -1776,8 +1664,8 @@
    "url": "https://github.com/google-gemini/gemini-skills",
    "description": "Skills for the Gemini API, SDK and model/agent interactions",
    "language": "Python",
-   "stars": 7971,
-   "forks": 788,
+   "stars": 7985,
+   "forks": 793,
    "period_stars": 3336,
    "zh_desc": "面向 Gemini API 与 SDK 的官方技能集合",
    "intro_zh": [
@@ -1794,12 +1682,36 @@
    ]
   },
   {
+   "full_name": "elementalsouls/Claude-BugHunter",
+   "url": "https://github.com/elementalsouls/Claude-BugHunter",
+   "description": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+   "language": "Python",
+   "stars": 40687,
+   "forks": 3526,
+   "period_stars": 22094,
+   "zh_desc": "Claude Code 漏洞挖掘技能包，含八十八个技能",
+   "intro_zh": [
+    "是什么：面向漏洞挖掘与外部红队工作的 Claude Code 技能包，含 88 个技能、17 个斜杠命令。",
+    "亮点：整理了 681 种已披露报告模式，覆盖 24 个核心漏洞类别，并附企业身份与基础设施攻击矩阵。",
+    "适合谁：漏洞赏金猎人、红队与应用安全工程师。",
+    "为什么火：月榜涨星超过两万五，内容密度极高。",
+    "注意：仅限授权的安全研究与测试。"
+   ],
+   "intro": [
+    "是什么：面向漏洞挖掘与外部红队工作的 Claude Code 技能包，含 88 个技能、17 个斜杠命令。",
+    "亮点：整理了 681 种已披露报告模式，覆盖 24 个核心漏洞类别，并附企业身份与基础设施攻击矩阵。",
+    "适合谁：漏洞赏金猎人、红队与应用安全工程师。",
+    "为什么火：月榜涨星超过两万五，内容密度极高。",
+    "注意：仅限授权的安全研究与测试。"
+   ]
+  },
+  {
    "full_name": "MengTo/Skills",
    "url": "https://github.com/MengTo/Skills",
    "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
    "language": "HTML",
-   "stars": 13810,
-   "forks": 1436,
+   "stars": 13824,
+   "forks": 1438,
    "period_stars": 5386,
    "zh_desc": "面向设计师与构建者的 Agent 技能集合",
    "intro_zh": [
@@ -1820,8 +1732,8 @@
    "url": "https://github.com/mksglu/context-mode",
    "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
    "language": "JavaScript",
-   "stars": 44240,
-   "forks": 2911,
+   "stars": 44257,
+   "forks": 2915,
    "period_stars": 9936,
    "zh_desc": "把工具输出挡在编码 Agent 上下文外的本地插件",
    "intro_zh": [
@@ -1842,8 +1754,8 @@
    "url": "https://github.com/cursor/plugins",
    "description": "Cursor plugin specification and official plugins",
    "language": "TypeScript",
-   "stars": 27490,
-   "forks": 3008,
+   "stars": 27508,
+   "forks": 3009,
    "period_stars": 8802,
    "zh_desc": "Cursor 编辑器的插件规范与官方插件集合仓库",
    "intro_zh": [
@@ -1860,12 +1772,56 @@
    ]
   },
   {
+   "full_name": "thesysdev/openui",
+   "url": "https://github.com/thesysdev/openui",
+   "description": "The Open Standard for Generative UI",
+   "language": "TypeScript",
+   "stars": 25151,
+   "forks": 1658,
+   "period_stars": 9639,
+   "zh_desc": "生成式 UI 的开放标准，为 AI 生成界面定规范",
+   "intro_zh": [
+    "是什么：OpenUI 自称生成式 UI（Generative UI）的开放标准。",
+    "亮点：总星数超过两万五，月榜涨星九千六百多，试图为 AI 生成界面定规范。",
+    "适合谁：做 AI 应用界面、Agent 前端的开发者。",
+    "为什么火：月榜在榜，生成式 UI 是今年 AI 应用层的新热点。"
+   ],
+   "intro": [
+    "是什么：OpenUI 自称生成式 UI（Generative UI）的开放标准。",
+    "亮点：总星数超过两万五，月榜涨星九千六百多，试图为 AI 生成界面定规范。",
+    "适合谁：做 AI 应用界面、Agent 前端的开发者。",
+    "为什么火：月榜在榜，生成式 UI 是今年 AI 应用层的新热点。"
+   ]
+  },
+  {
+   "full_name": "wondelai/skills",
+   "url": "https://github.com/wondelai/skills",
+   "description": "Wondel.ai Agent Skills — Business, Marketing, UX & Coding Frameworks from Bestselling Books. 50 skills + 12 guided journeys for Claude Code, Codex, Cursor & other agentskills.io agents.",
+   "language": "Python",
+   "stars": 3799,
+   "forks": 379,
+   "period_stars": 1007,
+   "zh_desc": "源自畅销书的商业、营销与编程 Agent 技能集",
+   "intro_zh": [
+    "是什么：Wondel.ai 的 Agent Skills 集，把畅销书里的商业、营销、用户体验与编程框架做成技能。",
+    "亮点：含 50 个技能与 12 条引导式路径，适配 Claude Code、Codex、Cursor 等支持 agentskills.io 的 Agent。",
+    "适合谁：想给 AI 编程助手补商业与产品方法论的独立开发者与创业者。",
+    "为什么火：月榜单月新增 1007 星，Agent 技能生态正处在爆发期。"
+   ],
+   "intro": [
+    "是什么：Wondel.ai 的 Agent Skills 集，把畅销书里的商业、营销、用户体验与编程框架做成技能。",
+    "亮点：含 50 个技能与 12 条引导式路径，适配 Claude Code、Codex、Cursor 等支持 agentskills.io 的 Agent。",
+    "适合谁：想给 AI 编程助手补商业与产品方法论的独立开发者与创业者。",
+    "为什么火：月榜单月新增 1007 星，Agent 技能生态正处在爆发期。"
+   ]
+  },
+  {
    "full_name": "pingdotgg/t3code",
    "url": "https://github.com/pingdotgg/t3code",
    "description": "The best way to control Claude Code, Codex and more from any computer or phone",
    "language": "TypeScript",
-   "stars": 110263,
-   "forks": 18253,
+   "stars": 110372,
+   "forks": 18265,
    "period_stars": 37026,
    "zh_desc": "在任意电脑或手机上控制 Claude Code 等工具",
    "intro_zh": [
@@ -1882,56 +1838,12 @@
    ]
   },
   {
-   "full_name": "HKUDS/CLI-Anything",
-   "url": "https://github.com/HKUDS/CLI-Anything",
-   "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-   "language": "Python",
-   "stars": 75676,
-   "forks": 6832,
-   "period_stars": 12567,
-   "zh_desc": "让所有软件都变得 Agent 原生的 CLI 化方案",
-   "intro_zh": [
-    "是什么：CLI-Anything，主张让一切软件 Agent-Native，并配套 CLI-Hub 站点。",
-    "亮点：把软件能力 CLI 化供 Agent 调用，月榜涨星超过一万三。",
-    "适合谁：想让 Agent 操作各类软件的开发者。",
-    "为什么火：Agent 操作软件是主流叙事，CLI 是最稳的接口形态。"
-   ],
-   "intro": [
-    "是什么：CLI-Anything，主张让一切软件 Agent-Native，并配套 CLI-Hub 站点。",
-    "亮点：把软件能力 CLI 化供 Agent 调用，月榜涨星超过一万三。",
-    "适合谁：想让 Agent 操作各类软件的开发者。",
-    "为什么火：Agent 操作软件是主流叙事，CLI 是最稳的接口形态。"
-   ]
-  },
-  {
-   "full_name": "lemomo-ai/lemo-opuscar",
-   "url": "https://github.com/lemomo-ai/lemo-opuscar",
-   "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
-   "language": "JavaScript",
-   "stars": 32748,
-   "forks": 4349,
-   "period_stars": 12417,
-   "zh_desc": "用代码做电影风格的工具箱，含九十九种现成风格",
-   "intro_zh": [
-    "是什么：为 Claude Code 准备的电影风格工具箱，99 种现成风格，也能自创；每种风格是风格提示词加一部完全用代码做的演示片，无视频模型参与。",
-    "亮点：纯代码出片、风格可复用，月榜涨星超过一万二。",
-    "适合谁：想用代码批量做风格化短片的创作者与开发者。",
-    "为什么火：AI 视频的新玩法，演示效果直观易传播。"
-   ],
-   "intro": [
-    "是什么：为 Claude Code 准备的电影风格工具箱，99 种现成风格，也能自创；每种风格是风格提示词加一部完全用代码做的演示片，无视频模型参与。",
-    "亮点：纯代码出片、风格可复用，月榜涨星超过一万二。",
-    "适合谁：想用代码批量做风格化短片的创作者与开发者。",
-    "为什么火：AI 视频的新玩法，演示效果直观易传播。"
-   ]
-  },
-  {
    "full_name": "google-labs-code/stitch-skills",
    "url": "https://github.com/google-labs-code/stitch-skills",
    "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
    "language": "TypeScript",
-   "stars": 18881,
-   "forks": 1651,
+   "stars": 18889,
+   "forks": 1652,
    "period_stars": 6836,
    "zh_desc": "配合 Stitch MCP 服务器使用的 Agent 技能库",
    "intro_zh": [
@@ -1948,33 +1860,11 @@
    ]
   },
   {
-   "full_name": "heygen-com/hyperframes",
-   "url": "https://github.com/heygen-com/hyperframes",
-   "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
-   "language": "TypeScript",
-   "stars": 113165,
-   "forks": 10670,
-   "period_stars": 24469,
-   "zh_desc": "开源 AI 视频编辑器，写 HTML 渲染出 MP4",
-   "intro_zh": [
-    "是什么：HeyGen 的开源 AI 视频编辑器，可用 Claude Code、Codex 或 HyperFrames Studio 应用剪辑、创作与复刻视频；写 HTML，渲染 MP4。",
-    "亮点：把视频编辑变成写网页，月榜涨星超过二万四。",
-    "适合谁：想用代码和 Agent 做视频的创作者与开发者。",
-    "为什么火：代码化视频编辑是热门新赛道，大厂开源加持。"
-   ],
-   "intro": [
-    "是什么：HeyGen 的开源 AI 视频编辑器，可用 Claude Code、Codex 或 HyperFrames Studio 应用剪辑、创作与复刻视频；写 HTML，渲染 MP4。",
-    "亮点：把视频编辑变成写网页，月榜涨星超过二万四。",
-    "适合谁：想用代码和 Agent 做视频的创作者与开发者。",
-    "为什么火：代码化视频编辑是热门新赛道，大厂开源加持。"
-   ]
-  },
-  {
    "full_name": "anthropics/skills",
    "url": "https://github.com/anthropics/skills",
    "description": "Public repository for Agent Skills",
    "language": "Python",
-   "stars": 211483,
+   "stars": 211529,
    "forks": 24677,
    "period_stars": 12468,
    "zh_desc": "Anthropic 官方 Agent Skills 公开仓库",
@@ -1992,25 +1882,25 @@
    ]
   },
   {
-   "full_name": "thesysdev/openui",
-   "url": "https://github.com/thesysdev/openui",
-   "description": "The Open Standard for Generative UI",
-   "language": "TypeScript",
-   "stars": 25128,
-   "forks": 1655,
-   "period_stars": 9639,
-   "zh_desc": "生成式 UI 的开放标准，为 AI 生成界面定规范",
+   "full_name": "lemomo-ai/lemo-opuscar",
+   "url": "https://github.com/lemomo-ai/lemo-opuscar",
+   "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
+   "language": "JavaScript",
+   "stars": 32786,
+   "forks": 4354,
+   "period_stars": 12417,
+   "zh_desc": "用代码做电影风格的工具箱，含九十九种现成风格",
    "intro_zh": [
-    "是什么：OpenUI 自称生成式 UI（Generative UI）的开放标准。",
-    "亮点：总星数超过两万五，月榜涨星九千六百多，试图为 AI 生成界面定规范。",
-    "适合谁：做 AI 应用界面、Agent 前端的开发者。",
-    "为什么火：月榜在榜，生成式 UI 是今年 AI 应用层的新热点。"
+    "是什么：为 Claude Code 准备的电影风格工具箱，99 种现成风格，也能自创；每种风格是风格提示词加一部完全用代码做的演示片，无视频模型参与。",
+    "亮点：纯代码出片、风格可复用，月榜涨星超过一万二。",
+    "适合谁：想用代码批量做风格化短片的创作者与开发者。",
+    "为什么火：AI 视频的新玩法，演示效果直观易传播。"
    ],
    "intro": [
-    "是什么：OpenUI 自称生成式 UI（Generative UI）的开放标准。",
-    "亮点：总星数超过两万五，月榜涨星九千六百多，试图为 AI 生成界面定规范。",
-    "适合谁：做 AI 应用界面、Agent 前端的开发者。",
-    "为什么火：月榜在榜，生成式 UI 是今年 AI 应用层的新热点。"
+    "是什么：为 Claude Code 准备的电影风格工具箱，99 种现成风格，也能自创；每种风格是风格提示词加一部完全用代码做的演示片，无视频模型参与。",
+    "亮点：纯代码出片、风格可复用，月榜涨星超过一万二。",
+    "适合谁：想用代码批量做风格化短片的创作者与开发者。",
+    "为什么火：AI 视频的新玩法，演示效果直观易传播。"
    ]
   }
  ],
@@ -2020,9 +1910,9 @@
    "url": "https://github.com/mattpocock/skills",
    "description": "Skills for Real Engineers. Straight from my .agents directory.",
    "language": "Shell",
-   "stars": 356560,
-   "forks": 30195,
-   "period_stars": 7195,
+   "stars": 356621,
+   "forks": 30199,
+   "period_stars": 0,
    "install": "codex plugin marketplace add mattpocock/skills",
    "zh_desc": "来自真实工程师 .agents 目录的实战技能集",
    "intro_zh": [
@@ -2043,8 +1933,8 @@
    "url": "https://github.com/obra/superpowers",
    "description": "An agentic skills framework & software development methodology that works.",
    "language": "Shell",
-   "stars": 343091,
-   "forks": 30372,
+   "stars": 343124,
+   "forks": 30375,
    "period_stars": 0,
    "install": "/plugin install superpowers@claude-plugins-official",
    "zh_desc": "行之有效的 Agent 技能框架与软件开发方法论",
@@ -2066,8 +1956,8 @@
    "url": "https://github.com/affaan-m/ECC",
    "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
    "language": "JavaScript",
-   "stars": 327644,
-   "forks": 47790,
+   "stars": 327674,
+   "forks": 47791,
    "period_stars": 0,
    "install": "/plugin marketplace add https://github.com/affaan-m/ECC\n/plugin install ecc@ecc",
    "zh_desc": "Agent 框架性能优化系统，覆盖技能与记忆安全",
@@ -2089,8 +1979,8 @@
    "url": "https://github.com/multica-ai/andrej-karpathy-skills",
    "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
    "language": "",
-   "stars": 242946,
-   "forks": 24180,
+   "stars": 242958,
+   "forks": 24181,
    "period_stars": 0,
    "install": "/plugin marketplace add forrestchang/andrej-karpathy-skills",
    "zh_desc": "源自 Karpathy 观察的单文件 CLAUDE.md 改进方案",
@@ -2112,7 +2002,7 @@
    "url": "https://github.com/anthropics/skills",
    "description": "Public repository for Agent Skills",
    "language": "Python",
-   "stars": 211483,
+   "stars": 211529,
    "forks": 24677,
    "period_stars": 12468,
    "install": "/plugin marketplace add anthropics/skills",
@@ -2135,9 +2025,9 @@
    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
    "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
    "language": "Python",
-   "stars": 169074,
-   "forks": 17640,
-   "period_stars": 1249,
+   "stars": 169186,
+   "forks": 17648,
+   "period_stars": 1267,
    "install": "/plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill\n/plugin install ui-ux-pro-max@ui-ux-pro-max-skill",
    "zh_desc": "为多平台专业 UI/UX 提供设计智能的 AI 技能",
    "intro_zh": [
@@ -2158,8 +2048,8 @@
    "url": "https://github.com/Graphify-Labs/graphify",
    "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
    "language": "Python",
-   "stars": 164509,
-   "forks": 15899,
+   "stars": 164551,
+   "forks": 15902,
    "period_stars": 0,
    "install": "pip install graphifyy       # may need PATH setup, see Troubleshooting below",
    "zh_desc": "把代码库与文档转成可查询知识图谱的 Agent 技能",
@@ -2181,8 +2071,8 @@
    "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
    "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
    "language": "Python",
-   "stars": 149211,
-   "forks": 22027,
+   "stars": 149223,
+   "forks": 22029,
    "period_stars": 0,
    "install": "npx skills add https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/agent_skills/project-graveyard",
    "zh_desc": "一百余个免费开源 AI Agent 与 RAG 应用合集",
@@ -2204,8 +2094,8 @@
    "url": "https://github.com/Leonxlnx/taste-skill",
    "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
    "language": "JavaScript",
-   "stars": 133092,
-   "forks": 9051,
+   "stars": 133113,
+   "forks": 9053,
    "period_stars": 0,
    "install": "npx skills add Leonxlnx/taste-skill --skill design-taste-frontend",
    "zh_desc": "给编码 Agent 品味的技能：艺术指导与浏览器检查",
@@ -2227,8 +2117,8 @@
    "url": "https://github.com/JuliusBrussee/caveman",
    "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
    "language": "Go",
-   "stars": 128532,
-   "forks": 7527,
+   "stars": 128546,
+   "forks": 7526,
    "period_stars": 0,
    "install": "npx skills add JuliusBrussee/caveman -g",
    "zh_desc": "让编码 Agent 少说废话省 token 的技能与本地代理",
@@ -2250,8 +2140,8 @@
    "url": "https://github.com/addyosmani/agent-skills",
    "description": "Production-grade engineering skills for AI coding agents.",
    "language": "JavaScript",
-   "stars": 126557,
-   "forks": 13163,
+   "stars": 126569,
+   "forks": 13160,
    "period_stars": 0,
    "install": "npx skills add addyosmani/agent-skills            # install all 26 skills\nnpx skills add addyosmani/agent-skills --list     # browse before installing",
    "zh_desc": "面向 AI 编码 Agent 的生产级工程技能集",
@@ -2273,8 +2163,8 @@
    "url": "https://github.com/tt-a1i/archify",
    "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
    "language": "JavaScript",
-   "stars": 113804,
-   "forks": 7817,
+   "stars": 113824,
+   "forks": 7818,
    "period_stars": 0,
    "install": "",
    "zh_desc": "把想法或代码库变成交互式图表的 Agent 技能",
@@ -2296,8 +2186,8 @@
    "url": "https://github.com/cloudflare/security-audit-skill",
    "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
    "language": "JavaScript",
-   "stars": 89945,
-   "forks": 6202,
+   "stars": 89970,
+   "forks": 6204,
    "period_stars": 0,
    "install": "git clone https://github.com/cloudflare/security-audit-skill.git ~/src/security-audit-skill",
    "zh_desc": "多阶段安全审计技能，产出机器可读的已验证发现",
@@ -2319,8 +2209,8 @@
    "url": "https://github.com/mvanhorn/last30days-skill",
    "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
    "language": "Python",
-   "stars": 87220,
-   "forks": 7757,
+   "stars": 87248,
+   "forks": 7759,
    "period_stars": 14246,
    "install": "/plugin marketplace add mvanhorn/last30days-skill\n/plugin install last30days",
    "zh_desc": "跨十五余个来源做社交调研的 Agent 搜索技能",
@@ -2342,8 +2232,8 @@
    "url": "https://github.com/blader/humanizer",
    "description": "Agent skill that removes signs of AI-generated writing from text",
    "language": "Python",
-   "stars": 84033,
-   "forks": 6702,
+   "stars": 84070,
+   "forks": 6703,
    "period_stars": 0,
    "install": "npx skills add blader/humanizer",
    "zh_desc": "去除文本中 AI 生成痕迹的 Agent 技能",
@@ -2365,8 +2255,8 @@
    "url": "https://github.com/Nutlope/hallmark",
    "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
    "language": "CSS",
-   "stars": 72449,
-   "forks": 4210,
+   "stars": 72465,
+   "forks": 4209,
    "period_stars": 0,
    "install": "npx skills add nutlope/hallmark -g",
    "zh_desc": "反对 AI 流水线式设计的技能，面向主流编码工具",
@@ -2388,8 +2278,8 @@
    "url": "https://github.com/coreyhaines31/marketingskills",
    "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
    "language": "JavaScript",
-   "stars": 68205,
-   "forks": 10221,
+   "stars": 68225,
+   "forks": 10225,
    "period_stars": 0,
    "install": "npx skills add coreyhaines31/marketingskills --all\nnpx skills add coreyhaines31/marketingskills\nnpx skills add coreyhaines31/marketingskills --skill cro copywriting",
    "zh_desc": "面向 Claude Code 与 AI Agent 的营销技能集",
@@ -2411,8 +2301,8 @@
    "url": "https://github.com/ayghri/i-have-adhd",
    "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
    "language": "Python",
-   "stars": 67632,
-   "forks": 3994,
+   "stars": 67643,
+   "forks": 3996,
    "period_stars": 0,
    "install": "Install the i-have-adhd skill/plugin from https://github.com/ayghri/i-have-adhd, refer to the repo's AGENTS.md for instructions.",
    "zh_desc": "让编码 Agent 别把答案埋起来的输出技能",
@@ -2434,8 +2324,8 @@
    "url": "https://github.com/Imbad0202/academic-research-skills",
    "description": "Academic Research Skills for Claude Code: research → write → review → revise → finalize",
    "language": "Python",
-   "stars": 61679,
-   "forks": 4675,
+   "stars": 61691,
+   "forks": 4676,
    "period_stars": 0,
    "install": "/plugin marketplace add Imbad0202/academic-research-skills\n/plugin install academic-research-skills",
    "zh_desc": "覆盖研究、写作到定稿全流程的学术研究技能集合",
@@ -2457,8 +2347,8 @@
    "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
    "description": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.",
    "language": "Python",
-   "stars": 61594,
-   "forks": 5361,
+   "stars": 61611,
+   "forks": 5363,
    "period_stars": 0,
    "install": "npx skills add K-Dense-AI/scientific-agent-skills",
    "zh_desc": "把 AI Agent 变成 AI 科学家的科学技能库",
@@ -2480,8 +2370,8 @@
    "url": "https://github.com/hesreallyhim/awesome-claude-code",
    "description": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top notch developer tooling, and also we have plugins",
    "language": "Python",
-   "stars": 60654,
-   "forks": 5115,
+   "stars": 60660,
+   "forks": 5116,
    "period_stars": 0,
    "install": "",
    "zh_desc": "人工精选的 Claude Code 资源大全合集",
@@ -2503,8 +2393,8 @@
    "url": "https://github.com/obsidianmd/obsidian-skills",
    "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
    "language": "Shell",
-   "stars": 59779,
-   "forks": 4146,
+   "stars": 59789,
+   "forks": 4147,
    "period_stars": 0,
    "install": "claude plugin marketplace add obsidianmd/obsidian-skills",
    "zh_desc": "教 Agent 使用 Obsidian 与开放格式的官方技能",
@@ -2526,8 +2416,8 @@
    "url": "https://github.com/sickn33/agentic-awesome-skills",
    "description": "3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
    "language": "Python",
-   "stars": 54810,
-   "forks": 7831,
+   "stars": 54826,
+   "forks": 7837,
    "period_stars": 2983,
    "install": "",
    "zh_desc": "三千八百余个可复用 AI Agent 技能的大型集合库",
@@ -2549,7 +2439,7 @@
    "url": "https://github.com/CherryHQ/cherry-studio",
    "description": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
    "language": "TypeScript",
-   "stars": 54767,
+   "stars": 54768,
    "forks": 5441,
    "period_stars": 0,
    "install": "",
@@ -2574,8 +2464,8 @@
    "url": "https://github.com/LibreChat-AI/LibreChat",
    "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
    "language": "TypeScript",
-   "stars": 48559,
-   "forks": 10013,
+   "stars": 48560,
+   "forks": 10014,
    "period_stars": 0,
    "install": "",
    "zh_desc": "开源自托管 AI 平台，统一接入各家大模型",
