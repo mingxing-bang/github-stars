@@ -1883,5 +1883,15 @@
       "为什么火：本月涨星三千余、登上月榜；“不用素材、打个技能名就出动画”正好踩中 AI 做短视频的热点，多种怀旧与知名风格又自带传播点。",
       "注意：生成的动画若涉及他人品牌或作品风格，发布前注意版权与平台规则，不要冒充官方出品。"
     ]
+  },
+  "andrew-babo/gflow4ai": {
+    "zh_desc": "让 Agent 用你的 Google Flow 账号生成图片和视频",
+    "intro": [
+      "是什么：GFlow for AI Agents 是一个免费开源的 Windows 工作室工具，让 Claude、ChatGPT、Cursor 或其他支持 MCP/REST 的 Agent，能用你自己的 Google Flow 账号创建图片和视频。",
+      "亮点：它把图片、视频生成接进 Agent 工作流，接口同时覆盖 MCP 与 REST，主题标签还涉及 Veo、视频生成与 Electron 桌面应用；主要语言为 TypeScript，采用 MIT 许可证。",
+      "适合谁：已经在用 Claude、ChatGPT 或 Cursor 等 Agent、又有 Google Flow 账号，想让 Agent 直接产出图片和视频素材的创作者与开发者。",
+      "为什么火：AI Agent 做图做视频是当下高频需求，它又打中了“用自己的账号、不另买一套生成服务”这个实际诉求，建仓不久就冲进新星潜力榜。",
+      "注意：它会用到你自己的 Google Flow 账号，接入前先确认这种自动化用法符合 Google Flow 的服务条款与账号规则，不要用于绕过额度或批量滥用，以免账号受限。"
+    ]
   }
 }
